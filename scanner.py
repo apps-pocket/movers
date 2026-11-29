@@ -655,8 +655,9 @@ def scorecard(P, dates, n=60, quiet=False):
         if len(df) < 10:
             continue
         sizes.append(len(df))
-        base += [dict(res[x], day=d) for x in df.symbol]
         info = df.set_index("symbol")[["today_ret", "sector"]]
+        mg = float(np.median([res[x]["gap"] for x in df.symbol]))
+        base += [dict(res[x], day=d, today_ret=float(info.loc[x, "today_ret"]), mgap=mg) for x in df.symbol]
         adv = float((df.today_ret > 0).mean() * 100)
         for key in keys:
             col = "score_" + (CFG["variant"] if key == "selected" else key)
@@ -762,6 +763,22 @@ def scorecard(P, dates, n=60, quiet=False):
     w("All liquid stocks:")
     w(gap_tab(base).to_string())
     w("   Uses the official opening price. Real fills at the open are usually worse, so treat small edges with care.")
+    gd = pd.DataFrame(base)
+    gd = gd[gd.gap <= -2]
+
+    def ostats(y):
+        return pd.Series({"stock-days": len(y), "avg open-to-close (%)": y.oc.mean(), "went up (%)": (y.oc > 0).mean() * 100,
+                          "long, net of 0.1% cost (%)": y.oc.mean() - 0.1, "avg day range (%)": y.range_pct.mean()}).round(2)
+    if len(gd) >= 30:
+        w("\n10b) Gap-downs of 2%+ among ALL liquid stocks, in more detail (official open to close)")
+        w(gd.groupby(pd.cut(gd.gap, [-100, -5, -3, -2], labels=["gap down 5%+", "gap down 3-5%", "gap down 2-3%"]),
+                     observed=True).apply(ostats).to_string())
+        w("... by how the whole market opened that day (median gap of liquid stocks)")
+        w(gd.groupby(pd.cut(gd.mgap, [-100, -0.5, 0.5, 100], labels=["market opened down", "normal", "market opened up"]),
+                     observed=True).apply(ostats).to_string())
+        w("... by how the stock moved the day before")
+        w(gd.groupby(pd.cut(gd.today_ret, [-100, -4, 0, 100], labels=["fell 4%+ the day before", "fell 0-4%", "rose"]),
+                     observed=True).apply(ostats).to_string())
     txt = "\n".join(L)
     OUT.mkdir(exist_ok=True)
     (OUT / "scorecard.txt").write_text(txt, encoding="utf-8")
@@ -785,7 +802,7 @@ FADE_STOPS = (1.0, 1.5, 2.0)
 
 def write_evaluation():
     """evaluation.txt = scorecard + fade test (this is what the run page shows)."""
-    parts = [(OUT / n).read_text(encoding="utf-8") for n in ("scorecard.txt", "fade_report.txt") if (OUT / n).exists()]
+    parts = [(OUT / n).read_text(encoding="utf-8") for n in ("scorecard.txt", "fade_report.txt", "bounce_report.txt") if (OUT / n).exists()]
     (OUT / "evaluation.txt").write_text("\n\n".join(parts), encoding="utf-8")
 
 
@@ -918,7 +935,96 @@ def fade_update(top=10):
     return txt
 
 
-SCORECARD_VERSION = "7"  # change this when the scorecard gets new sections, so it is recalculated once
+def bounce_update(P, dates, thr=-2.0):
+    """Gap-down bounce with real 1-minute prices: liquid stocks that opened `thr`% or lower vs the previous close."""
+    f = OUT / "bounce_events.csv"
+    old = pd.read_csv(f) if f.exists() else pd.DataFrame()
+    done = set(old.day.astype(str)) if len(old) else set()
+    ds = [str(d) for d in dates]
+    rows = []
+    for k in range(1, len(ds)):
+        day = date.fromisoformat(ds[k])
+        if str(day) in done or (date.today() - day).days > 28:
+            continue
+        feats = movers_features(P, ds[k - 1])  # the liquid universe as of the previous close
+        if feats.empty:
+            continue
+        res = mover_outcomes(P, feats[["symbol", "close"]].to_dict("records"), ds[k])
+        if len(res) < 30:
+            continue
+        gaps = pd.Series({s: r["gap"] for s, r in res.items()})
+        mgap = float(gaps.median())
+        pick = feats[feats.symbol.map(gaps) <= thr]
+        if pick.empty:
+            continue
+        data = fetch_1m(list(pick.symbol), day)
+        for r in pick.itertuples():
+            if r.symbol in data:
+                row = fade_row(r.symbol, data[r.symbol], day, r.official_close, 0, ds[k - 1])
+                if row:
+                    row.update(prev_ret=round(float(r.today_ret), 2), mgap=round(mgap, 2), sector=r.sector)
+                    rows.append(row)
+    ev = pd.concat([old, pd.DataFrame(rows)], ignore_index=True) if rows else old
+    if rows:
+        ev.to_csv(f, index=False)
+    txt = bounce_report(ev, thr)
+    (OUT / "bounce_report.txt").write_text(txt, encoding="utf-8")
+    write_evaluation()
+    print(txt.split("\n")[0])
+    return txt
+
+
+def bounce_report(ev, thr=-2.0):
+    cost = CFG.get("fade_cost", 0.1)
+    if ev is None or ev.empty:
+        return "BOUNCE TEST (real intraday prices): no gap-down cases yet."
+    L = []
+    w = L.append
+    w(f"BOUNCE TEST with real 1-minute prices: liquid Nifty 500 stocks (median Rs {CFG['min_median_turnover_cr']}+ crore a day) that opened {abs(thr):g}% or more "
+      f"BELOW the previous close. {len(ev)} stock-days on {ev.day.nunique()} trading days. Costs {cost}% per round trip.")
+    w("Long = buy at the entry time and sell at 15:15. This is for learning; the sample grows week by week (Yahoo keeps about 4 weeks of 1-minute data).")
+    rows = []
+    for e in FADE_ENTRIES:
+        c = f"r{e}"
+        if c in ev:
+            x = ev[c].dropna()
+            rows.append({"entry time": e + (" (official open)" if e == "09:15" else ""), "trades": len(x),
+                         "avg % (net)": x.mean() - cost, "median % (net)": x.median() - cost, "win %": ((x - cost) > 0).mean() * 100})
+    w("\n14) Does the bounce survive a realistic entry time?")
+    w(pd.DataFrame(rows).round(2).to_string(index=False))
+    rows = []
+    for e in ("09:20", "09:30"):
+        for k in FADE_STOPS:
+            c = f"l{e}_S{k}"
+            if c in ev:
+                g = ev[c].dropna()
+                rows.append({"entry": e, "stop %": k, "trades": len(g), "avg % (net)": (g - cost).mean(),
+                             "win %": ((g - cost) > 0).mean() * 100, "stopped out %": (g == -k).mean() * 100})
+    w("\n15) With a stop-loss below the entry")
+    w(pd.DataFrame(rows).round(2).to_string(index=False))
+    if "r09:20" in ev:
+        x = ev.dropna(subset=["r09:20"]).copy()
+
+        def st(y):
+            return pd.Series({"trades": len(y), "avg % (net)": (y["r09:20"] - cost).mean(),
+                              "win %": ((y["r09:20"] - cost) > 0).mean() * 100})
+        w("\n16) Long at 09:20, by how the whole market opened (median gap of liquid stocks that day)")
+        w(x.groupby(pd.cut(x.mgap, [-100, -0.5, 0.5, 100], labels=["market opened down", "normal", "market opened up"]),
+                    observed=True).apply(st).round(2).to_string())
+        w("\n17) Long at 09:20, by how the stock moved the day before")
+        w(x.groupby(pd.cut(x.prev_ret, [-100, -4, 0, 100], labels=["fell 4%+ the day before", "fell 0-4%", "rose"]),
+                    observed=True).apply(st).round(2).to_string())
+        days = sorted(x.day.unique())
+        if len(days) >= 6:
+            h = len(days) // 2
+            a_, b_ = x[x.day.isin(days[:h])]["r09:20"], x[x.day.isin(days[h:])]["r09:20"]
+            w(f"\nStability, long at 09:20 (net): first half of the days {(a_ - cost).mean():+.2f}% ({len(a_)} trades), "
+              f"second half {(b_ - cost).mean():+.2f}% ({len(b_)} trades)")
+    w("   Stocks that gap down on the same day often fall together, so the real number of independent cases is smaller than it looks.")
+    return "\n".join(L)
+
+
+SCORECARD_VERSION = "8"  # change this when the scorecard gets new sections, so it is recalculated once
 RULES = "movers-v5: Nifty 500, median traded value Rs 100 crore, score volatility+surge, max 3 per sector"
 
 
@@ -964,6 +1070,10 @@ def nightly(P, dates):
         fade_update()
     except Exception as e:
         print("Fade test skipped:", str(e)[:120])
+    try:
+        bounce_update(P, dates)
+    except Exception as e:
+        print("Bounce test skipped:", str(e)[:120])
 
 
 def backfill(P, dates, n):
@@ -1204,6 +1314,7 @@ if __name__ == "__main__":
     ap.add_argument("--close", choices=["last", "official"], default="last",
                     help="which closing price to use: last traded price (default) or NSE official close")
     ap.add_argument("--backfill", type=int, default=0, help="save movers lists for the last N past days (fills History)")
+    ap.add_argument("--bounce", action="store_true", help="test the gap-down bounce with real 1-minute prices")
     ap.add_argument("--fade", action="store_true", help="test the open-to-close fade with real 1-minute prices (needs saved lists)")
     ap.add_argument("--evaluate", type=int, default=0, help="scorecard: how the nightly lists did on the next day (last N days)")
     ap.add_argument("--study", action="store_true", help="research mode: which features predict next-day moves")
@@ -1229,7 +1340,9 @@ if __name__ == "__main__":
     P = prep(data)
     dates = sorted(data["date"].dt.date.unique())
     load_sectors(fetch=not a.offline)
-    if a.fade:
+    if a.bounce:
+        bounce_update(P, dates)
+    elif a.fade:
         fade_update()
     elif a.evaluate:
         scorecard(P, dates, a.evaluate)
