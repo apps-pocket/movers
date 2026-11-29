@@ -136,6 +136,25 @@ gap up 0.5-2%       13325.0                  -0.04        45.28                 
 gap up 2%+           1601.0                   0.05        49.72                       -0.05                        -0.15               4.26
    Uses the official opening price. Real fills at the open are usually worse, so treat small edges with care.
 
+10b) Gap-downs of 2%+ among ALL liquid stocks, in more detail (official open to close)
+               stock-days  avg open-to-close (%)  went up (%)  long, net of 0.1% cost (%)  avg day range (%)
+gap                                                                                                         
+gap down 5%+        145.0                   0.59        60.00                        0.49               6.35
+gap down 3-5%       394.0                   0.91        65.48                        0.81               4.42
+gap down 2-3%       885.0                   0.59        63.62                        0.49               3.81
+... by how the whole market opened that day (median gap of liquid stocks)
+                    stock-days  avg open-to-close (%)  went up (%)  long, net of 0.1% cost (%)  avg day range (%)
+mgap                                                                                                             
+market opened down       929.0                   1.05        71.69                        0.95               4.05
+normal                   471.0                   0.04        49.04                       -0.06               4.52
+market opened up          24.0                  -1.16        45.83                       -1.26               5.98
+... by how the stock moved the day before
+                         stock-days  avg open-to-close (%)  went up (%)  long, net of 0.1% cost (%)  avg day range (%)
+today_ret                                                                                                             
+fell 4%+ the day before        96.0                   1.07        67.71                        0.97               5.70
+fell 0-4%                     774.0                   0.93        68.35                        0.83               4.12
+rose                          554.0                   0.27        56.68                        0.17               4.14
+
 FADE TEST with real 1-minute prices: top 10 picks of each list, 20 trading days, 199 stock-days. Costs 0.1% per round trip. Everything is closed at 15:15.
 Short = sell at the entry time and buy back at 15:15. Long = buy and sell at 15:15. Yahoo keeps only about 4 weeks of 1-minute data, so this grows week by week.
 
@@ -173,3 +192,40 @@ gap up 2%+            8       1.48      87.50
 
 Stability, short at 09:20 (net): first half of the days -0.64% (100 trades), second half +0.25% (99 trades)
    A few weeks of data is a small sample. Stock-days on the same day move together, so treat this as a hint, not proof.
+
+BOUNCE TEST with real 1-minute prices: liquid Nifty 500 stocks (median Rs 100+ crore a day) that opened 2% or more BELOW the previous close. 59 stock-days on 14 trading days. Costs 0.1% per round trip.
+Long = buy at the entry time and sell at 15:15. This is for learning; the sample grows week by week (Yahoo keeps about 4 weeks of 1-minute data).
+
+14) Does the bounce survive a realistic entry time?
+           entry time  trades  avg % (net)  median % (net)  win %
+09:15 (official open)      59        -0.30            0.39  54.24
+                09:20      59         0.09            0.50  59.32
+                09:30      59         0.38            0.72  64.41
+                09:45      59         0.28            0.36  54.24
+                10:15      59         0.32            0.41  57.63
+
+15) With a stop-loss below the entry
+entry  stop %  trades  avg % (net)  win %  stopped out %
+09:20     1.0      59         0.29  45.76          49.15
+09:20     1.5      59         0.38  54.24          35.59
+09:20     2.0      59         0.39  59.32          27.12
+09:30     1.0      59         0.38  47.46          44.07
+09:30     1.5      59         0.38  52.54          33.90
+09:30     2.0      59         0.30  55.93          30.51
+
+16) Long at 09:20, by how the whole market opened (median gap of liquid stocks that day)
+                    trades  avg % (net)  win %
+mgap                                          
+market opened down    33.0         0.95  75.76
+normal                21.0        -1.07  38.10
+market opened up       5.0        -0.71  40.00
+
+17) Long at 09:20, by how the stock moved the day before
+                         trades  avg % (net)  win %
+prev_ret                                           
+fell 4%+ the day before     5.0         0.25  40.00
+fell 0-4%                  29.0        -0.17  62.07
+rose                       25.0         0.37  60.00
+
+Stability, long at 09:20 (net): first half of the days +0.80% (26 trades), second half -0.46% (33 trades)
+   Stocks that gap down on the same day often fall together, so the real number of independent cases is smaller than it looks.

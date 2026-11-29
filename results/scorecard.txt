@@ -135,3 +135,22 @@ flat                46469.0                  -0.09        45.30                 
 gap up 0.5-2%       13325.0                  -0.04        45.28                       -0.14                        -0.06               3.00
 gap up 2%+           1601.0                   0.05        49.72                       -0.05                        -0.15               4.26
    Uses the official opening price. Real fills at the open are usually worse, so treat small edges with care.
+
+10b) Gap-downs of 2%+ among ALL liquid stocks, in more detail (official open to close)
+               stock-days  avg open-to-close (%)  went up (%)  long, net of 0.1% cost (%)  avg day range (%)
+gap                                                                                                         
+gap down 5%+        145.0                   0.59        60.00                        0.49               6.35
+gap down 3-5%       394.0                   0.91        65.48                        0.81               4.42
+gap down 2-3%       885.0                   0.59        63.62                        0.49               3.81
+... by how the whole market opened that day (median gap of liquid stocks)
+                    stock-days  avg open-to-close (%)  went up (%)  long, net of 0.1% cost (%)  avg day range (%)
+mgap                                                                                                             
+market opened down       929.0                   1.05        71.69                        0.95               4.05
+normal                   471.0                   0.04        49.04                       -0.06               4.52
+market opened up          24.0                  -1.16        45.83                       -1.26               5.98
+... by how the stock moved the day before
+                         stock-days  avg open-to-close (%)  went up (%)  long, net of 0.1% cost (%)  avg day range (%)
+today_ret                                                                                                             
+fell 4%+ the day before        96.0                   1.07        67.71                        0.97               5.70
+fell 0-4%                     774.0                   0.93        68.35                        0.83               4.12
+rose                          554.0                   0.27        56.68                        0.17               4.14
