@@ -412,5 +412,170 @@
    "score": 67.24
   }
  ],
- "outcomes": null
+ "outcomes": {
+  "next_date": "2026-12-01",
+  "ref": "pc",
+  "rows": {
+   "VAML": {
+    "gap": -0.16,
+    "oc": 2.77,
+    "cc": 2.61,
+    "range_pct": 3.96,
+    "up": 3.77,
+    "down": -0.18
+   },
+   "NAM-INDIA": {
+    "gap": 0.19,
+    "oc": -0.74,
+    "cc": -0.55,
+    "range_pct": 2.55,
+    "up": 1.66,
+    "down": -0.9
+   },
+   "MEESHO": {
+    "gap": 0.87,
+    "oc": -0.49,
+    "cc": 0.38,
+    "range_pct": 2.44,
+    "up": 1.77,
+    "down": -0.69
+   },
+   "CUPID": {
+    "gap": 0.55,
+    "oc": 2.19,
+    "cc": 2.75,
+    "range_pct": 4.0,
+    "up": 2.87,
+    "down": -1.15
+   },
+   "COFORGE": {
+    "gap": -1.42,
+    "oc": 0.57,
+    "cc": -0.85,
+    "range_pct": 2.77,
+    "up": -0.12,
+    "down": -2.85
+   },
+   "ADANIGREEN": {
+    "gap": -0.45,
+    "oc": -4.26,
+    "cc": -4.69,
+    "range_pct": 5.49,
+    "up": -0.39,
+    "down": -5.86
+   },
+   "TECHM": {
+    "gap": 0.0,
+    "oc": -2.74,
+    "cc": -2.74,
+    "range_pct": 4.47,
+    "up": 0.21,
+    "down": -4.26
+   },
+   "ENRIN": {
+    "gap": -0.25,
+    "oc": -0.96,
+    "cc": -1.21,
+    "range_pct": 2.22,
+    "up": 0.65,
+    "down": -1.56
+   },
+   "ADANIENSOL": {
+    "gap": -0.02,
+    "oc": 0.89,
+    "cc": 0.87,
+    "range_pct": 5.4,
+    "up": 1.5,
+    "down": -3.91
+   },
+   "FORCEMOT": {
+    "gap": 1.36,
+    "oc": 0.82,
+    "cc": 2.19,
+    "range_pct": 2.33,
+    "up": 3.04,
+    "down": 0.68
+   },
+   "SYRMA": {
+    "gap": -0.26,
+    "oc": 0.58,
+    "cc": 0.32,
+    "range_pct": 2.99,
+    "up": 0.88,
+    "down": -2.1
+   },
+   "APLAPOLLO": {
+    "gap": 0.07,
+    "oc": -1.1,
+    "cc": -1.02,
+    "range_pct": 3.37,
+    "up": 0.2,
+    "down": -3.17
+   },
+   "ANGELONE": {
+    "gap": 0.39,
+    "oc": -0.5,
+    "cc": -0.12,
+    "range_pct": 3.04,
+    "up": 2.2,
+    "down": -0.84
+   },
+   "LODHA": {
+    "gap": 0.26,
+    "oc": -1.87,
+    "cc": -1.62,
+    "range_pct": 4.45,
+    "up": 2.84,
+    "down": -1.62
+   },
+   "MOTHERSON": {
+    "gap": -0.83,
+    "oc": -3.08,
+    "cc": -3.88,
+    "range_pct": 3.54,
+    "up": -0.37,
+    "down": -3.88
+   },
+   "MUTHOOTFIN": {
+    "gap": 0.16,
+    "oc": -0.98,
+    "cc": -0.83,
+    "range_pct": 2.4,
+    "up": 0.75,
+    "down": -1.66
+   },
+   "LENSKART": {
+    "gap": 0.63,
+    "oc": -1.73,
+    "cc": -1.11,
+    "range_pct": 3.72,
+    "up": 1.69,
+    "down": -2.06
+   },
+   "GMRAIRPORT": {
+    "gap": -1.52,
+    "oc": -1.35,
+    "cc": -2.85,
+    "range_pct": 2.67,
+    "up": -0.21,
+    "down": -2.85
+   },
+   "BHARATFORG": {
+    "gap": 0.28,
+    "oc": -0.96,
+    "cc": -0.68,
+    "range_pct": 2.55,
+    "up": 0.83,
+    "down": -1.72
+   },
+   "ACUTAAS": {
+    "gap": -0.37,
+    "oc": 1.11,
+    "cc": 0.73,
+    "range_pct": 2.36,
+    "up": 1.44,
+    "down": -0.91
+   }
+  }
+ }
 }
