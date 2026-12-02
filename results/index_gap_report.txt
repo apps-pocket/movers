@@ -1,13 +1,13 @@
 INDEX GAP TEST with many years of daily data (Yahoo): index opens below the previous close, then what happens from the open to the close?
 An index is the most liquid thing you can trade (futures / index ETFs), so a pattern here would be far easier to use than one in single stocks.
 
-Nifty 50: 3661 trading days from 2012-01-04 to 2026-12-02
+Nifty 50: 3660 trading days from 2012-01-04 to 2026-12-01
                    days  avg open-to-close (%)  went up (%)  avg day range (%)
 gap                                                                           
 gap down 1.5%+     50.0                   0.18        52.00               2.63
 gap down 1-1.5%    51.0                   0.14        62.75               1.66
 gap down 0.5-1%   220.0                   0.04        50.00               1.28
-flat             2774.0                  -0.08        45.49               1.03
+flat             2773.0                  -0.08        45.51               1.03
 gap up 0.5-1%     435.0                   0.03        53.79               1.20
 gap up 1%+        131.0                  -0.18        48.09               1.75
 Nifty 50: gap-downs of 0.5%+ year by year (is it steady?)
@@ -29,13 +29,13 @@ year
 2025           15.0                   0.34        73.33
 2026           34.0                   0.14        61.76
 
-Nifty Bank: 3671 trading days from 2012-01-03 to 2026-12-02
+Nifty Bank: 3670 trading days from 2012-01-03 to 2026-12-01
                    days  avg open-to-close (%)  went up (%)  avg day range (%)
 gap                                                                           
 gap down 1.5%+     74.0                   0.19        52.70               3.38
 gap down 1-1.5%   108.0                   0.18        53.70               2.10
 gap down 0.5-1%   258.0                  -0.03        48.84               1.78
-flat             2523.0                  -0.05        47.52               1.40
+flat             2522.0                  -0.05        47.54               1.40
 gap up 0.5-1%     495.0                   0.02        49.09               1.73
 gap up 1%+        213.0                  -0.15        50.23               2.53
 Nifty Bank: gap-downs of 0.5%+ year by year (is it steady?)
