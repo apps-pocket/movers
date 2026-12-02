@@ -137,23 +137,37 @@ gap up 2%+           1603.0                   0.06        49.78                 
    Uses the official opening price. Real fills at the open are usually worse, so treat small edges with care.
 
 10b) Gap-downs of 2%+ among ALL liquid stocks, in more detail (official open to close)
-               stock-days  avg open-to-close (%)  went up (%)  long, net of 0.1% cost (%)  avg day range (%)
-gap                                                                                                         
-gap down 5%+        144.0                   0.57        59.72                        0.47               6.36
-gap down 3-5%       393.0                   0.91        65.39                        0.81               4.42
-gap down 2-3%       887.0                   0.59        63.47                        0.49               3.81
+               stock-days  different days  avg open-to-close (%)  went up (%)  long, net of 0.1% cost (%)  avg day range (%)
+gap                                                                                                                         
+gap down 5%+        144.0            90.0                   0.57        59.72                        0.47               6.36
+gap down 3-5%       393.0           127.0                   0.91        65.39                        0.81               4.42
+gap down 2-3%       887.0           168.0                   0.59        63.47                        0.49               3.81
 ... by how the whole market opened that day (median gap of liquid stocks)
-                    stock-days  avg open-to-close (%)  went up (%)  long, net of 0.1% cost (%)  avg day range (%)
-mgap                                                                                                             
-market opened down       929.0                   1.05        71.69                        0.95               4.05
-normal                   470.0                   0.02        48.51                       -0.08               4.51
-market opened up          25.0                  -0.94        48.00                       -1.04               5.97
+                    stock-days  different days  avg open-to-close (%)  went up (%)  long, net of 0.1% cost (%)  avg day range (%)
+mgap                                                                                                                             
+market opened down       929.0            30.0                   1.05        71.69                        0.95               4.05
+normal                   470.0           194.0                   0.02        48.51                       -0.08               4.51
+market opened up          25.0            16.0                  -0.94        48.00                       -1.04               5.97
 ... by how the stock moved the day before
-                         stock-days  avg open-to-close (%)  went up (%)  long, net of 0.1% cost (%)  avg day range (%)
-today_ret                                                                                                             
-fell 4%+ the day before        96.0                   1.07        67.71                        0.97               5.70
-fell 0-4%                     775.0                   0.94        68.39                        0.84               4.12
-rose                          553.0                   0.25        56.24                        0.15               4.13
+                         stock-days  different days  avg open-to-close (%)  went up (%)  long, net of 0.1% cost (%)  avg day range (%)
+today_ret                                                                                                                             
+fell 4%+ the day before        96.0            37.0                   1.07        67.71                        0.97               5.70
+fell 0-4%                     775.0           158.0                   0.94        68.39                        0.84               4.12
+rose                          553.0           156.0                   0.25        56.24                        0.15               4.13
+
+10c) Days when the whole market opened DOWN (median gap under -0.5%): do stocks that gapped down 2%+ bounce more than the rest? (official open to close)
+                       all liquid stocks  stocks that gapped down 2%+  all other stocks
+stock-days                       5531.00                       910.00           4621.00
+different days                     30.00                        27.00             30.00
+avg open-to-close (%)               0.27                         1.12              0.10
+went up (%)                        56.30                        72.64             53.08
+
+10c) Days when a NORMAL market open (median gap between -0.5% and +0.5%): do stocks that gapped down 2%+ bounce more than the rest? (official open to close)
+                       all liquid stocks  stocks that gapped down 2%+  all other stocks
+stock-days                      59134.00                       489.00          58645.00
+different days                    334.00                       197.00            334.00
+avg open-to-close (%)              -0.11                        -0.07             -0.11
+went up (%)                        44.80                        47.65             44.77
 
 FADE TEST with real 1-minute prices: top 10 picks of each list, 22 trading days, 219 stock-days. Costs 0.1% per round trip. Everything is closed at 15:15.
 Short = sell at the entry time and buy back at 15:15. Long = buy and sell at 15:15. Yahoo keeps only about 4 weeks of 1-minute data, so this grows week by week.
@@ -229,3 +243,63 @@ rose                       27.0         0.34  59.26
 
 Stability, long at 09:20 (net): first half of the days +0.60% (29 trades), second half -0.29% (33 trades)
    Stocks that gap down on the same day often fall together, so the real number of independent cases is smaller than it looks.
+
+INDEX GAP TEST with many years of daily data (Yahoo): index opens below the previous close, then what happens from the open to the close?
+An index is the most liquid thing you can trade (futures / index ETFs), so a pattern here would be far easier to use than one in single stocks.
+
+Nifty 50: 3661 trading days from 2012-01-04 to 2026-12-02
+                   days  avg open-to-close (%)  went up (%)  avg day range (%)
+gap                                                                           
+gap down 1.5%+     50.0                   0.18        52.00               2.63
+gap down 1-1.5%    51.0                   0.14        62.75               1.66
+gap down 0.5-1%   220.0                   0.04        50.00               1.28
+flat             2774.0                  -0.08        45.49               1.03
+gap up 0.5-1%     435.0                   0.03        53.79               1.20
+gap up 1%+        131.0                  -0.18        48.09               1.75
+Nifty 50: gap-downs of 0.5%+ year by year (is it steady?)
+      gap-down days  avg open-to-close (%)  went up (%)
+year                                                   
+2012           30.0                   0.26        53.33
+2013           23.0                  -0.45        39.13
+2014           15.0                  -0.11        46.67
+2015           20.0                  -0.10        45.00
+2016           18.0                   0.36        61.11
+2017            6.0                   0.15        33.33
+2018           20.0                   0.04        50.00
+2019            7.0                  -0.33        28.57
+2020           35.0                   0.14        48.57
+2021           22.0                  -0.04        59.09
+2022           52.0                   0.14        51.92
+2023            9.0                   0.14        44.44
+2024           15.0                   0.15        60.00
+2025           15.0                   0.34        73.33
+2026           34.0                   0.14        61.76
+
+Nifty Bank: 3671 trading days from 2012-01-03 to 2026-12-02
+                   days  avg open-to-close (%)  went up (%)  avg day range (%)
+gap                                                                           
+gap down 1.5%+     74.0                   0.19        52.70               3.38
+gap down 1-1.5%   108.0                   0.18        53.70               2.10
+gap down 0.5-1%   258.0                  -0.03        48.84               1.78
+flat             2523.0                  -0.05        47.52               1.40
+gap up 0.5-1%     495.0                   0.02        49.09               1.73
+gap up 1%+        213.0                  -0.15        50.23               2.53
+Nifty Bank: gap-downs of 0.5%+ year by year (is it steady?)
+      gap-down days  avg open-to-close (%)  went up (%)
+year                                                   
+2012           36.0                   0.13        52.78
+2013           42.0                  -0.40        42.86
+2014           25.0                   0.14        56.00
+2015           26.0                  -0.08        46.15
+2016           28.0                   0.43        50.00
+2017           10.0                   0.10        50.00
+2018           23.0                   0.36        56.52
+2019           15.0                  -0.56        20.00
+2020           51.0                   0.17        52.94
+2021           32.0                   0.06        53.12
+2022           57.0                   0.17        52.63
+2023           14.0                  -0.05        35.71
+2024           25.0                  -0.12        60.00
+2025           21.0                   0.17        57.14
+2026           35.0                   0.10        54.29
+   Uses the official index opening value. Index futures trade with small costs, but fills at 9:15 can differ from the index open.
