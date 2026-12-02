@@ -412,5 +412,170 @@
    "score": 71.81
   }
  ],
- "outcomes": null
+ "outcomes": {
+  "next_date": "2026-12-02",
+  "ref": "pc",
+  "rows": {
+   "SWIGGY": {
+    "gap": 0.07,
+    "oc": 0.27,
+    "cc": 0.34,
+    "range_pct": 3.48,
+    "up": 1.89,
+    "down": -1.59
+   },
+   "PFOCUS": {
+    "gap": -0.99,
+    "oc": -2.41,
+    "cc": -3.37,
+    "range_pct": 5.57,
+    "up": 1.19,
+    "down": -4.33
+   },
+   "ADANIGREEN": {
+    "gap": 0.49,
+    "oc": -0.08,
+    "cc": 0.41,
+    "range_pct": 1.88,
+    "up": 1.89,
+    "down": 0.0
+   },
+   "WOCKPHARMA": {
+    "gap": -0.29,
+    "oc": -1.99,
+    "cc": -2.28,
+    "range_pct": 3.25,
+    "up": 0.61,
+    "down": -2.64
+   },
+   "KALYANKJIL": {
+    "gap": -0.06,
+    "oc": 1.06,
+    "cc": 0.99,
+    "range_pct": 2.95,
+    "up": 1.22,
+    "down": -1.73
+   },
+   "ADANIENSOL": {
+    "gap": 0.48,
+    "oc": 0.91,
+    "cc": 1.4,
+    "range_pct": 2.46,
+    "up": 1.95,
+    "down": -0.52
+   },
+   "TECHM": {
+    "gap": -1.35,
+    "oc": -0.6,
+    "cc": -1.94,
+    "range_pct": 1.97,
+    "up": -0.7,
+    "down": -2.64
+   },
+   "AZAD": {
+    "gap": 0.0,
+    "oc": -0.05,
+    "cc": -0.05,
+    "range_pct": 2.58,
+    "up": 0.93,
+    "down": -1.65
+   },
+   "LODHA": {
+    "gap": 0.34,
+    "oc": -2.1,
+    "cc": -1.77,
+    "range_pct": 5.47,
+    "up": 3.72,
+    "down": -1.77
+   },
+   "APARINDS": {
+    "gap": 0.21,
+    "oc": 2.8,
+    "cc": 3.02,
+    "range_pct": 5.62,
+    "up": 5.01,
+    "down": -0.62
+   },
+   "CUPID": {
+    "gap": 0.5,
+    "oc": -0.39,
+    "cc": 0.1,
+    "range_pct": 3.14,
+    "up": 1.73,
+    "down": -1.43
+   },
+   "POWERINDIA": {
+    "gap": 0.75,
+    "oc": -3.38,
+    "cc": -2.65,
+    "range_pct": 4.97,
+    "up": 1.21,
+    "down": -3.8
+   },
+   "GESHIP": {
+    "gap": 0.47,
+    "oc": 1.52,
+    "cc": 2.0,
+    "range_pct": 4.22,
+    "up": 4.1,
+    "down": -0.14
+   },
+   "LAURUSLABS": {
+    "gap": 0.39,
+    "oc": 1.68,
+    "cc": 2.07,
+    "range_pct": 2.71,
+    "up": 2.16,
+    "down": -0.57
+   },
+   "CHENNPETRO": {
+    "gap": 0.82,
+    "oc": -2.28,
+    "cc": -1.47,
+    "range_pct": 3.6,
+    "up": 1.86,
+    "down": -1.78
+   },
+   "VAML": {
+    "gap": -0.51,
+    "oc": 1.99,
+    "cc": 1.47,
+    "range_pct": 3.18,
+    "up": 2.54,
+    "down": -0.62
+   },
+   "MFSL": {
+    "gap": -0.31,
+    "oc": -1.42,
+    "cc": -1.73,
+    "range_pct": 1.88,
+    "up": 0.0,
+    "down": -1.87
+   },
+   "GLENMARK": {
+    "gap": -0.36,
+    "oc": 0.27,
+    "cc": -0.09,
+    "range_pct": 1.49,
+    "up": 0.55,
+    "down": -0.94
+   },
+   "TVSMOTOR": {
+    "gap": -0.55,
+    "oc": 1.93,
+    "cc": 1.37,
+    "range_pct": 2.77,
+    "up": 1.9,
+    "down": -0.85
+   },
+   "PATANJALI": {
+    "gap": 0.53,
+    "oc": -1.0,
+    "cc": -0.48,
+    "range_pct": 2.26,
+    "up": 1.23,
+    "down": -1.05
+   }
+  }
+ }
 }
