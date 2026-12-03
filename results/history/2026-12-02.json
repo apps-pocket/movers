@@ -412,5 +412,170 @@
    "score": 65.52
   }
  ],
- "outcomes": null
+ "outcomes": {
+  "next_date": "2026-12-03",
+  "ref": "pc",
+  "rows": {
+   "AEGISLOG": {
+    "gap": 0.45,
+    "oc": 1.56,
+    "cc": 2.02,
+    "range_pct": 4.58,
+    "up": 4.26,
+    "down": -0.34
+   },
+   "APLAPOLLO": {
+    "gap": 0.93,
+    "oc": -3.67,
+    "cc": -2.78,
+    "range_pct": 3.67,
+    "up": 0.93,
+    "down": -2.78
+   },
+   "APARINDS": {
+    "gap": 0.53,
+    "oc": 4.05,
+    "cc": 4.6,
+    "range_pct": 4.83,
+    "up": 4.79,
+    "down": -0.07
+   },
+   "MTARTECH": {
+    "gap": 0.04,
+    "oc": -0.5,
+    "cc": -0.46,
+    "range_pct": 3.01,
+    "up": 0.67,
+    "down": -2.34
+   },
+   "LODHA": {
+    "gap": 1.33,
+    "oc": -1.58,
+    "cc": -0.27,
+    "range_pct": 4.32,
+    "up": 2.93,
+    "down": -1.44
+   },
+   "FORCEMOT": {
+    "gap": 0.11,
+    "oc": 0.75,
+    "cc": 0.86,
+    "range_pct": 4.84,
+    "up": 2.79,
+    "down": -2.05
+   },
+   "GESHIP": {
+    "gap": 0.2,
+    "oc": -1.38,
+    "cc": -1.18,
+    "range_pct": 4.13,
+    "up": 0.76,
+    "down": -3.38
+   },
+   "SWIGGY": {
+    "gap": 0.12,
+    "oc": -5.95,
+    "cc": -5.83,
+    "range_pct": 7.85,
+    "up": 1.22,
+    "down": -6.64
+   },
+   "PAYTM": {
+    "gap": 0.06,
+    "oc": 0.8,
+    "cc": 0.86,
+    "range_pct": 1.49,
+    "up": 0.86,
+    "down": -0.64
+   },
+   "GODREJPROP": {
+    "gap": 0.34,
+    "oc": -1.57,
+    "cc": -1.24,
+    "range_pct": 2.22,
+    "up": 0.92,
+    "down": -1.31
+   },
+   "NAM-INDIA": {
+    "gap": 0.42,
+    "oc": 0.42,
+    "cc": 0.84,
+    "range_pct": 2.25,
+    "up": 2.1,
+    "down": -0.16
+   },
+   "PFOCUS": {
+    "gap": 0.79,
+    "oc": 3.6,
+    "cc": 4.42,
+    "range_pct": 5.48,
+    "up": 5.46,
+    "down": -0.07
+   },
+   "HYUNDAI": {
+    "gap": 0.18,
+    "oc": 0.13,
+    "cc": 0.31,
+    "range_pct": 1.56,
+    "up": 0.91,
+    "down": -0.65
+   },
+   "TECHM": {
+    "gap": 0.5,
+    "oc": -1.65,
+    "cc": -1.16,
+    "range_pct": 3.05,
+    "up": 0.86,
+    "down": -2.21
+   },
+   "LTM": {
+    "gap": 0.51,
+    "oc": -1.33,
+    "cc": -0.83,
+    "range_pct": 3.28,
+    "up": 1.69,
+    "down": -1.61
+   },
+   "KALYANKJIL": {
+    "gap": -0.55,
+    "oc": -2.41,
+    "cc": -2.95,
+    "range_pct": 5.47,
+    "up": 1.61,
+    "down": -3.83
+   },
+   "CUPID": {
+    "gap": 0.66,
+    "oc": -1.06,
+    "cc": -0.41,
+    "range_pct": 5.38,
+    "up": 0.78,
+    "down": -4.64
+   },
+   "IFCI": {
+    "gap": 0.68,
+    "oc": 0.27,
+    "cc": 0.95,
+    "range_pct": 1.68,
+    "up": 1.75,
+    "down": 0.05
+   },
+   "WOCKPHARMA": {
+    "gap": 0.42,
+    "oc": -0.63,
+    "cc": -0.21,
+    "range_pct": 2.27,
+    "up": 0.63,
+    "down": -1.65
+   },
+   "BRITANNIA": {
+    "gap": 0.6,
+    "oc": -1.3,
+    "cc": -0.71,
+    "range_pct": 1.98,
+    "up": 0.6,
+    "down": -1.39
+   }
+  }
+ }
 }
