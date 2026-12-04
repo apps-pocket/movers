@@ -412,5 +412,170 @@
    "score": 75.41
   }
  ],
- "outcomes": null
+ "outcomes": {
+  "next_date": "2026-12-04",
+  "ref": "pc",
+  "rows": {
+   "SWIGGY": {
+    "gap": 0.13,
+    "oc": -2.55,
+    "cc": -2.42,
+    "range_pct": 4.55,
+    "up": 0.35,
+    "down": -4.21
+   },
+   "KAYNES": {
+    "gap": 0.09,
+    "oc": -6.65,
+    "cc": -6.56,
+    "range_pct": 7.27,
+    "up": 0.37,
+    "down": -6.9
+   },
+   "MEESHO": {
+    "gap": -1.06,
+    "oc": 2.12,
+    "cc": 1.04,
+    "range_pct": 4.71,
+    "up": 1.93,
+    "down": -2.74
+   },
+   "APARINDS": {
+    "gap": 0.62,
+    "oc": -1.47,
+    "cc": -0.85,
+    "range_pct": 4.61,
+    "up": 1.1,
+    "down": -3.53
+   },
+   "VAML": {
+    "gap": 0.39,
+    "oc": 2.34,
+    "cc": 2.74,
+    "range_pct": 3.64,
+    "up": 3.16,
+    "down": -0.5
+   },
+   "FORCEMOT": {
+    "gap": 0.35,
+    "oc": -0.24,
+    "cc": 0.11,
+    "range_pct": 2.48,
+    "up": 0.7,
+    "down": -1.79
+   },
+   "NETWEB": {
+    "gap": -0.63,
+    "oc": -1.24,
+    "cc": -1.86,
+    "range_pct": 3.37,
+    "up": 0.82,
+    "down": -2.53
+   },
+   "ENRIN": {
+    "gap": 0.0,
+    "oc": -1.7,
+    "cc": -1.7,
+    "range_pct": 3.32,
+    "up": 0.21,
+    "down": -3.11
+   },
+   "LODHA": {
+    "gap": -0.05,
+    "oc": -0.03,
+    "cc": -0.08,
+    "range_pct": 4.3,
+    "up": -0.05,
+    "down": -4.35
+   },
+   "AEGISLOG": {
+    "gap": 0.0,
+    "oc": 1.94,
+    "cc": 1.94,
+    "range_pct": 3.96,
+    "up": 2.7,
+    "down": -1.27
+   },
+   "MANAPPURAM": {
+    "gap": 0.98,
+    "oc": -0.28,
+    "cc": 0.7,
+    "range_pct": 3.64,
+    "up": 2.42,
+    "down": -1.26
+   },
+   "KALYANKJIL": {
+    "gap": -0.07,
+    "oc": -1.74,
+    "cc": -1.81,
+    "range_pct": 3.67,
+    "up": 0.6,
+    "down": -3.07
+   },
+   "PVRINOX": {
+    "gap": 0.86,
+    "oc": -0.18,
+    "cc": 0.68,
+    "range_pct": 3.79,
+    "up": 2.17,
+    "down": -1.66
+   },
+   "TECHM": {
+    "gap": 1.26,
+    "oc": 0.73,
+    "cc": 2.0,
+    "range_pct": 2.31,
+    "up": 3.24,
+    "down": 0.89
+   },
+   "MPHASIS": {
+    "gap": 0.45,
+    "oc": -0.95,
+    "cc": -0.5,
+    "range_pct": 4.26,
+    "up": 1.19,
+    "down": -3.08
+   },
+   "MOTHERSON": {
+    "gap": 0.06,
+    "oc": -2.38,
+    "cc": -2.32,
+    "range_pct": 2.93,
+    "up": 0.35,
+    "down": -2.58
+   },
+   "UPL": {
+    "gap": -0.33,
+    "oc": -1.61,
+    "cc": -1.93,
+    "range_pct": 2.56,
+    "up": 0.35,
+    "down": -2.2
+   },
+   "MCX": {
+    "gap": -0.54,
+    "oc": 1.59,
+    "cc": 1.04,
+    "range_pct": 1.9,
+    "up": 1.23,
+    "down": -0.66
+   },
+   "PFOCUS": {
+    "gap": -0.57,
+    "oc": -1.42,
+    "cc": -1.98,
+    "range_pct": 3.79,
+    "up": -0.12,
+    "down": -3.88
+   },
+   "MAHABANK": {
+    "gap": 0.34,
+    "oc": 2.03,
+    "cc": 2.38,
+    "range_pct": 3.03,
+    "up": 2.39,
+    "down": -0.66
+   }
+  }
+ }
 }
