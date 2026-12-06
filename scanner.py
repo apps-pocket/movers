@@ -836,7 +836,41 @@ def _mins(t):
     return int(h) * 60 + int(m)
 
 
-def fade_row(sym, d1, day, official_close, rank, list_date):
+MANAGE_RULES = [("t1", "t", 1), ("t2", "t", 2), ("t3", "t", 3), ("t4", "t", 4), ("bk", "bk", 1),
+                ("tr1", "tr", 1.0), ("tr05", "tr", 0.5), ("hold", "t", 99)]
+
+
+def _manage(side, entry, stop, H, L, exit_p, kind, p1):
+    """Gross % result of one trade on 1-minute candles. Inside one candle the stop is assumed to be hit before the target (cautious).
+    t = fixed target of p1 x R, bk = move the stop to break-even after +1R (target 3R), tr = stop follows p1 x R behind the best price."""
+    R = abs(entry - stop)
+    if R <= 0:
+        return np.nan
+    cur, best, active = stop, entry, False
+    for h, l in zip(H, L):
+        if (side == 1 and l <= cur) or (side == -1 and h >= cur):
+            return side * (cur - entry) / entry * 100
+        if kind == "t":
+            tgt = entry + side * p1 * R
+            if (side == 1 and h >= tgt) or (side == -1 and l <= tgt):
+                return side * (tgt - entry) / entry * 100
+        elif kind == "bk":
+            tgt = entry + side * 3 * R
+            if (side == 1 and h >= tgt) or (side == -1 and l <= tgt):
+                return side * (tgt - entry) / entry * 100
+            if not active and ((side == 1 and h >= entry + R) or (side == -1 and l <= entry - R)):
+                cur, active = entry, True
+        elif kind == "tr":
+            if side == 1:
+                best = max(best, h)
+                cur = max(cur, best - p1 * R)
+            else:
+                best = min(best, l)
+                cur = min(cur, best + p1 * R)
+    return side * (exit_p - entry) / entry * 100
+
+
+def fade_row(sym, d1, day, official_close, rank, list_date, side=0):
     d = d1.copy()
     d.index = pd.to_datetime(d.index)
     if d.index.tz is not None:
@@ -865,6 +899,32 @@ def fade_row(sym, d1, day, official_close, rank, list_date):
             for k in FADE_STOPS:  # gross results (costs are taken off in the report); a stop counts as hit if price reaches it
                 row[f"s{e}_S{k}"] = -k if Hh >= entry * (1 + k / 100) else round(float(-raw), 3)
                 row[f"l{e}_S{k}"] = -k if Ll <= entry * (1 - k / 100) else round(float(raw), 3)
+    if side:  # trade management on the real path: stops, targets, break-even, trailing, earlier exits
+        for e in ("09:20", "09:30"):
+            idx = np.where(mm >= _mins(e))[0]
+            if not len(idx) or idx[0] < 1 or idx[0] >= exit_i - 5:
+                continue
+            i = idx[0]
+            entry = op[i]
+            H, L = hi[i:exit_i + 1], lo[i:exit_i + 1]
+            if side == 1:
+                st_struct = max(min(lo[:i].min() * 0.999, entry * 0.997), entry * 0.97)   # below the morning low, 0.3% to 3% away
+                row[f"mfe{e}"] = round(float((H.max() / entry - 1) * 100), 3)
+                row[f"mae{e}"] = round(float((L.min() / entry - 1) * 100), 3)
+                row[f"tmax{e}"] = int(mm[i + int(np.argmax(H))] - 555)
+            else:
+                st_struct = min(max(hi[:i].max() * 1.001, entry * 1.003), entry * 1.03)
+                row[f"mfe{e}"] = round(float((1 - L.min() / entry) * 100), 3)
+                row[f"mae{e}"] = round(float((1 - H.max() / entry) * 100), 3)
+                row[f"tmax{e}"] = int(mm[i + int(np.argmin(L))] - 555)
+            stops = {"S": st_struct, "F1": entry * (1 - side * 0.01), "F15": entry * (1 - side * 0.015)}
+            for sk, st in stops.items():
+                row[f"risk{e}_{sk}"] = round(abs(entry - st) / entry * 100, 3)
+                for rk, kind, p1 in MANAGE_RULES:
+                    row[f"m{e}_{sk}_{rk}"] = round(float(_manage(side, entry, st, H, L, exit_p, kind, p1)), 3)
+            for hhmm in ("11:00", "12:00", "13:00", "14:00"):
+                j = np.where(mm <= _mins(hhmm))[0][-1]
+                row[f"x{e}_{hhmm}"] = round(float(side * (cl[j] / entry - 1) * 100), 3)
     return row
 
 
@@ -948,13 +1008,16 @@ def bounce_update(P, dates, thr=-2.0):
     """Gap-down bounce with real 1-minute prices: liquid stocks that opened `thr`% or lower vs the previous close."""
     f = OUT / "bounce_events.csv"
     old = pd.read_csv(f) if f.exists() else pd.DataFrame()
-    done = set(old.day.astype(str)) if len(old) else set()
+    have = "m09:30_S_t2" in old.columns if len(old) else False
+    done = set(old[old["m09:30_S_t2"].notna()].day.astype(str)) if have else set()
     ds = [str(d) for d in dates]
     rows = []
+    redo = set()
     for k in range(1, len(ds)):
         day = date.fromisoformat(ds[k])
         if str(day) in done or (date.today() - day).days > 28:
             continue
+        redo.add(str(day))
         feats = movers_features(P, ds[k - 1])  # the liquid universe as of the previous close
         if feats.empty:
             continue
@@ -969,10 +1032,12 @@ def bounce_update(P, dates, thr=-2.0):
         data = fetch_1m(list(pick.symbol), day)
         for r in pick.itertuples():
             if r.symbol in data:
-                row = fade_row(r.symbol, data[r.symbol], day, r.official_close, 0, ds[k - 1])
+                row = fade_row(r.symbol, data[r.symbol], day, r.official_close, 0, ds[k - 1], side=1)
                 if row:
                     row.update(prev_ret=round(float(r.today_ret), 2), mgap=round(mgap, 2), sector=r.sector)
                     rows.append(row)
+    if rows and len(old):
+        old = old[~old.day.astype(str).isin({r["day"] for r in rows})]
     ev = pd.concat([old, pd.DataFrame(rows)], ignore_index=True) if rows else old
     if rows:
         ev.to_csv(f, index=False)
@@ -1029,6 +1094,43 @@ def bounce_report(ev, thr=-2.0):
             a_, b_ = x[x.day.isin(days[:h])]["r09:20"], x[x.day.isin(days[h:])]["r09:20"]
             w(f"\nStability, long at 09:20 (net): first half of the days {(a_ - cost).mean():+.2f}% ({len(a_)} trades), "
               f"second half {(b_ - cost).mean():+.2f}% ({len(b_)} trades)")
+    if "m09:30_S_t2" in ev:
+        md = ev[ev.mgap < -0.5]
+        for e in ("09:30", "09:20"):
+            if f"mfe{e}" not in ev:
+                continue
+            rows = {}
+            for lab, x in (("all gap-down cases", ev), ("market opened down", md)):
+                x = x.dropna(subset=[f"mfe{e}"])
+                if not len(x):
+                    continue
+                r_ = {"cases": len(x), "best point reached (avg %)": x[f"mfe{e}"].mean(), "worst point reached (avg %)": x[f"mae{e}"].mean()}
+                for hhmm in ("11:00", "12:00", "13:00", "14:00"):
+                    r_[f"result if sold at {hhmm} (avg % net)"] = x[f"x{e}_{hhmm}"].mean() - cost
+                r_["result if sold at 15:15 (avg % net)"] = x[f"r{e}"].mean() - cost
+                r_["day's high came before 11:00 (%)"] = (x[f"tmax{e}"] <= 105).mean() * 100
+                r_["median minutes after the open when the high came"] = x[f"tmax{e}"].median()
+                rows[lab] = pd.Series(r_)
+            w(f"\n18) How much of the bounce do you keep? Long entered at {e}, sold at different times")
+            w(pd.DataFrame(rows).round(2).to_string())
+        for e in ("09:30", "09:20"):
+            if f"m{e}_S_t2" not in ev:
+                continue
+            rows = []
+            for stop_lab, sk in (("below the morning low", "S"), ("fixed 1%", "F1"), ("fixed 1.5%", "F15")):
+                for rule_lab, rk in (("target 1R", "t1"), ("target 2R", "t2"), ("target 3R", "t3"), ("target 4R", "t4"),
+                                     ("stop to break-even after +1R, target 3R", "bk"), ("trail 1R behind the high", "tr1"),
+                                     ("trail 0.5R behind the high", "tr05"), ("no target, sell at 15:15", "hold")):
+                    c = f"m{e}_{sk}_{rk}"
+                    g = ev[c].dropna() - cost
+                    gd = ev.loc[ev.mgap < -0.5, c].dropna() - cost
+                    rows.append({"stop": stop_lab, "rule": rule_lab, "cases": len(g), "avg % net": g.mean(), "win %": (g > 0).mean() * 100,
+                                 "market-down cases": len(gd), "avg % net (mkt down)": gd.mean() if len(gd) else np.nan,
+                                 "win % (mkt down)": (gd > 0).mean() * 100 if len(gd) else np.nan})
+            risk = ev[f"risk{e}_S"].median()
+            w(f"\n19) Stops, targets and trailing, long entered at {e}. R = distance from entry to the stop. "
+              f"Typical R for 'below the morning low' is {risk:.2f}% of the price (fixed stops: 1% and 1.5%).")
+            w(pd.DataFrame(rows).round(2).to_string(index=False))
     w("   Stocks that gap down on the same day often fall together, so the real number of independent cases is smaller than it looks.")
     return "\n".join(L)
 
