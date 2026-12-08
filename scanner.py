@@ -618,6 +618,26 @@ def _metrics(rows):
         "average close vs prev close (%)": x.cc.mean()}).round(2)
 
 
+def _daily_exit_table(gd, cost=0.1):
+    """Stops and targets measured from the official open, using each day's high, low and close (idealised: assumes you buy at the open).
+    If both the stop and the target were reached on the same day, the stop is assumed to come first (cautious)."""
+    hi_o = ((1 + gd.up / 100) / (1 + gd.gap / 100) - 1) * 100
+    lo_o = ((1 + gd.down / 100) / (1 + gd.gap / 100) - 1) * 100
+    oc = gd.oc
+    rows = [{"stop %": "none", "target %": "none (sell at close)", "avg % net": oc.mean() - cost, "win %": ((oc - cost) > 0).mean() * 100,
+             "hit target %": np.nan, "stopped %": np.nan}]
+    for s_ in (1, 1.5, 2, 3):
+        for t_ in (1, 2, 3, 4, 6):
+            stop_hit, tgt_hit = lo_o <= -s_, hi_o >= t_
+            r = np.where(stop_hit, -s_, np.where(tgt_hit, t_, oc)) - cost
+            rows.append({"stop %": s_, "target %": t_, "avg % net": r.mean(), "win %": (r > 0).mean() * 100,
+                         "hit target %": ((~stop_hit) & tgt_hit).mean() * 100, "stopped %": stop_hit.mean() * 100})
+    head = (f"average best point after the open +{hi_o.mean():.2f}%, average worst point {lo_o.mean():.2f}%, "
+            f"reached +1%: {(hi_o >= 1).mean() * 100:.0f}%, +2%: {(hi_o >= 2).mean() * 100:.0f}%, +3%: {(hi_o >= 3).mean() * 100:.0f}%; "
+            f"fell 1%: {(lo_o <= -1).mean() * 100:.0f}%, 2%: {(lo_o <= -2).mean() * 100:.0f}%")
+    return head, pd.DataFrame(rows)
+
+
 def _gap_stats(rows):
     """Open-to-close results by size of the opening gap (feeds the dashboard's Gap lookup)."""
     x = pd.DataFrame(rows)
@@ -788,6 +808,13 @@ def scorecard(P, dates, n=60, quiet=False):
             grp = {"all liquid stocks": sub, "stocks that gapped down 2%+": sub[sub.gap <= -2], "all other stocks": sub[sub.gap > -2]}
             w(pd.DataFrame({k: pd.Series({"stock-days": len(v), "different days": v.day.nunique(), "avg open-to-close (%)": v.oc.mean(),
                                           "went up (%)": (v.oc > 0).mean() * 100}).round(2) for k, v in grp.items() if len(v)}).to_string())
+    gdm = bd[(bd.mgap < -0.5) & (bd.gap <= -2)]
+    if len(gdm) >= 100:
+        head, tb = _daily_exit_table(gdm)
+        w(f"\n10d) Where could you exit? Stocks that gapped down 2%+ on days the whole market opened down ({len(gdm)} stock-days on "
+          f"{gdm.day.nunique()} days), bought at the official open (idealised), using each day's high, low and close")
+        w("   " + head)
+        w(tb.round(2).to_string(index=False))
     txt = "\n".join(L)
     OUT.mkdir(exist_ok=True)
     (OUT / "scorecard.txt").write_text(txt, encoding="utf-8")
@@ -1184,7 +1211,7 @@ def index_update():
     return txt
 
 
-SCORECARD_VERSION = "9"  # change this when the scorecard gets new sections, so it is recalculated once
+SCORECARD_VERSION = "10"  # change this when the scorecard gets new sections, so it is recalculated once
 RULES = "movers-v5: Nifty 500, median traded value Rs 100 crore, score volatility+surge, max 3 per sector"
 
 
