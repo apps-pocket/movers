@@ -638,6 +638,40 @@ def _daily_exit_table(gd, cost=0.1):
     return head, pd.DataFrame(rows)
 
 
+def _nifty_gap_by_day():
+    """Nifty 50 opening gap (%) for each trading day, from Yahoo daily data (None if unavailable)."""
+    try:
+        import yfinance as yf
+        nd = yf.download("^NSEI", period="4y", interval="1d", auto_adjust=False, progress=False)
+        if isinstance(nd.columns, pd.MultiIndex):
+            nd.columns = nd.columns.get_level_values(0)
+        nd = nd.dropna(subset=["Open", "Close"])
+        ng = (nd.Open / nd.Close.shift(1) - 1) * 100
+        ng.index = [str(x.date()) for x in nd.index]
+        return ng.dropna()
+    except Exception as e:
+        print("Nifty gap data not available:", str(e)[:80])
+        return None
+
+
+def _nifty_rule_table(bd, ng, cost=0.1):
+    """Stocks that gapped down 2%+: results by how far the NIFTY opened below its previous close (visible at 9:15)."""
+    x = bd[bd.gap <= -2].copy()
+    x["ngap"] = x.outday.map(ng)
+    x = x.dropna(subset=["ngap"])
+    rows = []
+    for lab, m in (("Nifty opened 1.5%+ down", x.ngap <= -1.5), ("Nifty opened 1%+ down", x.ngap <= -1.0),
+                   ("Nifty opened 0.75%+ down", x.ngap <= -0.75), ("Nifty opened 0.5%+ down", x.ngap <= -0.5),
+                   ("Nifty opened 0.25%+ down", x.ngap <= -0.25), ("Nifty opened between -0.25% and +0.25%", x.ngap.abs() < 0.25),
+                   ("Nifty opened 0.25%+ up", x.ngap >= 0.25)):
+        y = x[m]
+        if len(y):
+            rows.append({"rule (known at 9:15)": lab, "stock-days": len(y), "different days": y.outday.nunique(),
+                         "avg open-to-close (%)": y.oc.mean(), "went up (%)": (y.oc > 0).mean() * 100,
+                         "net of cost (%)": y.oc.mean() - cost})
+    return pd.DataFrame(rows).round(2)
+
+
 def _gap_stats(rows):
     """Open-to-close results by size of the opening gap (feeds the dashboard's Gap lookup)."""
     x = pd.DataFrame(rows)
@@ -677,7 +711,7 @@ def scorecard(P, dates, n=60, quiet=False):
         sizes.append(len(df))
         info = df.set_index("symbol")[["today_ret", "sector"]]
         mg = float(np.median([res[x]["gap"] for x in df.symbol]))
-        base += [dict(res[x], day=d, today_ret=float(info.loc[x, "today_ret"]), mgap=mg) for x in df.symbol]
+        base += [dict(res[x], day=d, outday=nd, today_ret=float(info.loc[x, "today_ret"]), mgap=mg) for x in df.symbol]
         adv = float((df.today_ret > 0).mean() * 100)
         for key in keys:
             col = "score_" + (CFG["variant"] if key == "selected" else key)
@@ -815,6 +849,13 @@ def scorecard(P, dates, n=60, quiet=False):
           f"{gdm.day.nunique()} days), bought at the official open (idealised), using each day's high, low and close")
         w("   " + head)
         w(tb.round(2).to_string(index=False))
+    ng = _nifty_gap_by_day()
+    if ng is not None and len(gdm) >= 100:
+        tb = _nifty_rule_table(bd, ng)
+        if len(tb):
+            w("\n10e) A rule you can see at 9:15: stocks that gapped down 2%+, by how far the NIFTY itself opened below its previous close (official open to close)")
+            w(tb.to_string(index=False))
+            w("   Compare with the rule used above (the median stock gap), which you cannot see as easily.")
     txt = "\n".join(L)
     OUT.mkdir(exist_ok=True)
     (OUT / "scorecard.txt").write_text(txt, encoding="utf-8")
@@ -1211,7 +1252,7 @@ def index_update():
     return txt
 
 
-SCORECARD_VERSION = "10"  # change this when the scorecard gets new sections, so it is recalculated once
+SCORECARD_VERSION = "11"  # change this when the scorecard gets new sections, so it is recalculated once
 RULES = "movers-v5: Nifty 500, median traded value Rs 100 crore, score volatility+surge, max 3 per sector"
 
 
