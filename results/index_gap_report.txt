@@ -35,7 +35,7 @@ gap
 gap down 1.5%+     74.0                   0.19        52.70               3.38
 gap down 1-1.5%   108.0                   0.18        53.70               2.10
 gap down 0.5-1%   258.0                  -0.03        48.84               1.78
-flat             2529.0                  -0.05        47.57               1.40
+flat             2529.0                  -0.05        47.53               1.40
 gap up 0.5-1%     495.0                   0.02        49.09               1.73
 gap up 1%+        213.0                  -0.15        50.23               2.53
 Nifty Bank: gap-downs of 0.5%+ year by year (is it steady?)

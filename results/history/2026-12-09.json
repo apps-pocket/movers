@@ -412,5 +412,170 @@
    "score": 75.41
   }
  ],
- "outcomes": null
+ "outcomes": {
+  "next_date": "2026-12-10",
+  "ref": "pc",
+  "rows": {
+   "SWIGGY": {
+    "gap": 2.02,
+    "oc": 3.66,
+    "cc": 5.75,
+    "range_pct": 7.81,
+    "up": 7.72,
+    "down": -0.24
+   },
+   "CUPID": {
+    "gap": -0.11,
+    "oc": 0.3,
+    "cc": 0.19,
+    "range_pct": 3.89,
+    "up": 1.17,
+    "down": -2.72
+   },
+   "DIXON": {
+    "gap": -0.35,
+    "oc": -2.33,
+    "cc": -2.68,
+    "range_pct": 2.88,
+    "up": 0.19,
+    "down": -2.68
+   },
+   "ADANIENSOL": {
+    "gap": 0.84,
+    "oc": 2.07,
+    "cc": 2.93,
+    "range_pct": 3.9,
+    "up": 4.45,
+    "down": 0.52
+   },
+   "DATAPATTNS": {
+    "gap": 0.91,
+    "oc": -1.4,
+    "cc": -0.5,
+    "range_pct": 4.65,
+    "up": 3.58,
+    "down": -1.11
+   },
+   "MOTILALOFS": {
+    "gap": 0.0,
+    "oc": 0.27,
+    "cc": 0.27,
+    "range_pct": 1.83,
+    "up": 0.37,
+    "down": -1.46
+   },
+   "UPL": {
+    "gap": -0.51,
+    "oc": 0.09,
+    "cc": -0.42,
+    "range_pct": 2.1,
+    "up": 1.2,
+    "down": -0.9
+   },
+   "VAML": {
+    "gap": 0.97,
+    "oc": -3.43,
+    "cc": -2.5,
+    "range_pct": 5.16,
+    "up": 2.35,
+    "down": -2.86
+   },
+   "GODREJPROP": {
+    "gap": -0.48,
+    "oc": -1.27,
+    "cc": -1.75,
+    "range_pct": 3.43,
+    "up": 1.39,
+    "down": -2.02
+   },
+   "NAM-INDIA": {
+    "gap": 0.06,
+    "oc": -0.6,
+    "cc": -0.53,
+    "range_pct": 2.59,
+    "up": 0.26,
+    "down": -2.33
+   },
+   "POLICYBZR": {
+    "gap": 0.5,
+    "oc": -0.78,
+    "cc": -0.28,
+    "range_pct": 4.64,
+    "up": 3.12,
+    "down": -1.54
+   },
+   "AZAD": {
+    "gap": 0.21,
+    "oc": 0.02,
+    "cc": 0.24,
+    "range_pct": 3.13,
+    "up": 3.02,
+    "down": -0.11
+   },
+   "FORCEMOT": {
+    "gap": 0.96,
+    "oc": -0.35,
+    "cc": 0.6,
+    "range_pct": 2.78,
+    "up": 2.37,
+    "down": -0.44
+   },
+   "TECHM": {
+    "gap": -0.55,
+    "oc": -0.96,
+    "cc": -1.5,
+    "range_pct": 2.03,
+    "up": -0.06,
+    "down": -2.07
+   },
+   "GESHIP": {
+    "gap": -0.63,
+    "oc": -5.25,
+    "cc": -5.85,
+    "range_pct": 6.09,
+    "up": -0.31,
+    "down": -6.36
+   },
+   "MOTHERSON": {
+    "gap": 0.54,
+    "oc": -3.35,
+    "cc": -2.83,
+    "range_pct": 5.68,
+    "up": 2.77,
+    "down": -2.94
+   },
+   "NAVINFLUOR": {
+    "gap": 0.0,
+    "oc": -0.5,
+    "cc": -0.5,
+    "range_pct": 2.12,
+    "up": 0.96,
+    "down": -1.16
+   },
+   "MPHASIS": {
+    "gap": -1.49,
+    "oc": -1.1,
+    "cc": -2.57,
+    "range_pct": 2.53,
+    "up": -1.46,
+    "down": -3.96
+   },
+   "PFOCUS": {
+    "gap": 0.82,
+    "oc": -2.34,
+    "cc": -1.54,
+    "range_pct": 4.81,
+    "up": 2.74,
+    "down": -2.11
+   },
+   "REDINGTON": {
+    "gap": 0.0,
+    "oc": -2.22,
+    "cc": -2.22,
+    "range_pct": 3.06,
+    "up": 0.31,
+    "down": -2.75
+   }
+  }
+ }
 }
