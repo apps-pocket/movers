@@ -1,12 +1,12 @@
 INDEX GAP TEST with many years of daily data (Yahoo): index opens below the previous close, then what happens from the open to the close?
 An index is the most liquid thing you can trade (futures / index ETFs), so a pattern here would be far easier to use than one in single stocks.
 
-Nifty 50: 3667 trading days from 2012-01-04 to 2026-12-10
+Nifty 50: 3668 trading days from 2012-01-04 to 2026-12-11
                    days  avg open-to-close (%)  went up (%)  avg day range (%)
 gap                                                                           
 gap down 1.5%+     50.0                   0.18        52.00               2.63
 gap down 1-1.5%    51.0                   0.14        62.75               1.66
-gap down 0.5-1%   220.0                   0.04        50.00               1.28
+gap down 0.5-1%   221.0                   0.04        50.23               1.28
 flat             2780.0                  -0.08        45.54               1.03
 gap up 0.5-1%     435.0                   0.03        53.79               1.20
 gap up 1%+        131.0                  -0.18        48.09               1.75
@@ -27,14 +27,14 @@ year
 2023            9.0                   0.14        44.44
 2024           15.0                   0.15        60.00
 2025           15.0                   0.34        73.33
-2026           34.0                   0.14        61.76
+2026           35.0                   0.18        62.86
 
-Nifty Bank: 3677 trading days from 2012-01-03 to 2026-12-10
+Nifty Bank: 3678 trading days from 2012-01-03 to 2026-12-11
                    days  avg open-to-close (%)  went up (%)  avg day range (%)
 gap                                                                           
 gap down 1.5%+     74.0                   0.19        52.70               3.38
 gap down 1-1.5%   108.0                   0.18        53.70               2.10
-gap down 0.5-1%   258.0                  -0.03        48.84               1.78
+gap down 0.5-1%   259.0                  -0.02        49.03               1.78
 flat             2529.0                  -0.05        47.53               1.40
 gap up 0.5-1%     495.0                   0.02        49.09               1.73
 gap up 1%+        213.0                  -0.15        50.23               2.53
@@ -55,5 +55,5 @@ year
 2023           14.0                  -0.05        35.71
 2024           25.0                  -0.12        60.00
 2025           21.0                   0.17        57.14
-2026           35.0                   0.10        54.29
+2026           36.0                   0.14        55.56
    Uses the official index opening value. Index futures trade with small costs, but fills at 9:15 can differ from the index open.
