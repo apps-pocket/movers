@@ -412,5 +412,170 @@
    "score": 71.39
   }
  ],
- "outcomes": null
+ "outcomes": {
+  "next_date": "2026-12-11",
+  "ref": "pc",
+  "rows": {
+   "SWIGGY": {
+    "gap": -0.21,
+    "oc": 12.91,
+    "cc": 12.67,
+    "range_pct": 14.67,
+    "up": 13.96,
+    "down": -0.67
+   },
+   "SYRMA": {
+    "gap": -0.29,
+    "oc": 0.36,
+    "cc": 0.07,
+    "range_pct": 2.42,
+    "up": 0.96,
+    "down": -1.45
+   },
+   "HFCL": {
+    "gap": -2.64,
+    "oc": 1.08,
+    "cc": -1.59,
+    "range_pct": 5.52,
+    "up": 0.38,
+    "down": -5.0
+   },
+   "MOTHERSON": {
+    "gap": -0.24,
+    "oc": 2.82,
+    "cc": 2.58,
+    "range_pct": 3.19,
+    "up": 2.61,
+    "down": -0.58
+   },
+   "DATAPATTNS": {
+    "gap": 0.0,
+    "oc": 2.31,
+    "cc": 2.31,
+    "range_pct": 4.91,
+    "up": 3.75,
+    "down": -1.16
+   },
+   "GESHIP": {
+    "gap": -1.48,
+    "oc": -0.87,
+    "cc": -2.34,
+    "range_pct": 4.19,
+    "up": 0.87,
+    "down": -3.26
+   },
+   "VAML": {
+    "gap": -1.25,
+    "oc": -0.17,
+    "cc": -1.43,
+    "range_pct": 3.8,
+    "up": 0.73,
+    "down": -3.02
+   },
+   "APARINDS": {
+    "gap": -0.94,
+    "oc": -2.64,
+    "cc": -3.55,
+    "range_pct": 3.41,
+    "up": -0.46,
+    "down": -3.84
+   },
+   "ADANIENSOL": {
+    "gap": -0.16,
+    "oc": -0.13,
+    "cc": -0.29,
+    "range_pct": 2.11,
+    "up": 0.39,
+    "down": -1.72
+   },
+   "WOCKPHARMA": {
+    "gap": -0.9,
+    "oc": -0.99,
+    "cc": -1.88,
+    "range_pct": 2.09,
+    "up": -0.06,
+    "down": -2.14
+   },
+   "CUPID": {
+    "gap": -0.23,
+    "oc": -0.71,
+    "cc": -0.95,
+    "range_pct": 2.3,
+    "up": 0.62,
+    "down": -1.68
+   },
+   "PFOCUS": {
+    "gap": -0.2,
+    "oc": 5.18,
+    "cc": 4.97,
+    "range_pct": 6.89,
+    "up": 5.85,
+    "down": -1.02
+   },
+   "CGCL": {
+    "gap": -1.24,
+    "oc": 3.67,
+    "cc": 2.38,
+    "range_pct": 6.14,
+    "up": 3.68,
+    "down": -2.38
+   },
+   "POLICYBZR": {
+    "gap": -1.18,
+    "oc": 1.63,
+    "cc": 0.42,
+    "range_pct": 2.85,
+    "up": 1.62,
+    "down": -1.19
+   },
+   "DIXON": {
+    "gap": -0.8,
+    "oc": -0.23,
+    "cc": -1.03,
+    "range_pct": 2.62,
+    "up": -0.02,
+    "down": -2.61
+   },
+   "SAIL": {
+    "gap": -0.94,
+    "oc": -0.22,
+    "cc": -1.16,
+    "range_pct": 1.8,
+    "up": -0.07,
+    "down": -1.85
+   },
+   "CHENNPETRO": {
+    "gap": 0.32,
+    "oc": -2.25,
+    "cc": -1.94,
+    "range_pct": 6.09,
+    "up": 3.67,
+    "down": -2.45
+   },
+   "RBLBANK": {
+    "gap": -0.84,
+    "oc": 1.71,
+    "cc": 0.86,
+    "range_pct": 2.19,
+    "up": 0.93,
+    "down": -1.24
+   },
+   "ADANIPOWER": {
+    "gap": -0.26,
+    "oc": -0.27,
+    "cc": -0.53,
+    "range_pct": 1.53,
+    "up": 0.21,
+    "down": -1.31
+   },
+   "MPHASIS": {
+    "gap": 0.19,
+    "oc": -2.54,
+    "cc": -2.36,
+    "range_pct": 2.54,
+    "up": 0.19,
+    "down": -2.36
+   }
+  }
+ }
 }
