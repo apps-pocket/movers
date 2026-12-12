@@ -672,6 +672,18 @@ def _nifty_rule_table(bd, ng, cost=0.1):
     return pd.DataFrame(rows).round(2)
 
 
+def _nifty_rule_by_quarter(bd, ng, thr=-0.5, cost=0.1):
+    x = bd[bd.gap <= -2].copy()
+    x["ngap"] = x.outday.map(ng)
+    x = x[x.ngap <= thr]
+    if len(x) < 30:
+        return None
+    q = pd.PeriodIndex(pd.to_datetime(x.outday), freq="Q").astype(str)
+    return x.groupby(q).apply(lambda y: pd.Series({"stock-days": len(y), "different days": y.outday.nunique(),
+                                                    "avg open-to-close (%)": y.oc.mean(), "went up (%)": (y.oc > 0).mean() * 100,
+                                                    "net of cost (%)": y.oc.mean() - cost})).round(2)
+
+
 def _gap_stats(rows):
     """Open-to-close results by size of the opening gap (feeds the dashboard's Gap lookup)."""
     x = pd.DataFrame(rows)
@@ -856,6 +868,10 @@ def scorecard(P, dates, n=60, quiet=False):
             w("\n10e) A rule you can see at 9:15: stocks that gapped down 2%+, by how far the NIFTY itself opened below its previous close (official open to close)")
             w(tb.to_string(index=False))
             w("   Compare with the rule used above (the median stock gap), which you cannot see as easily.")
+            qt = _nifty_rule_by_quarter(bd, ng)
+            if qt is not None:
+                w("\n10f) Is the 9:15 rule steady? Nifty opened 0.5%+ down, stock gapped down 2%+, by quarter (official open to close)")
+                w(qt.to_string())
     txt = "\n".join(L)
     OUT.mkdir(exist_ok=True)
     (OUT / "scorecard.txt").write_text(txt, encoding="utf-8")
@@ -879,7 +895,7 @@ FADE_STOPS = (1.0, 1.5, 2.0)
 
 def write_evaluation():
     """evaluation.txt = scorecard + fade test (this is what the run page shows)."""
-    parts = [(OUT / n).read_text(encoding="utf-8") for n in ("scorecard.txt", "fade_report.txt", "bounce_report.txt", "index_gap_report.txt") if (OUT / n).exists()]
+    parts = [(OUT / n).read_text(encoding="utf-8") for n in ("scorecard.txt", "fade_report.txt", "bounce_report.txt", "orb_report.txt", "index_gap_report.txt") if (OUT / n).exists()]
     (OUT / "evaluation.txt").write_text("\n\n".join(parts), encoding="utf-8")
 
 
@@ -1252,7 +1268,149 @@ def index_update():
     return txt
 
 
-SCORECARD_VERSION = "11"  # change this when the scorecard gets new sections, so it is recalculated once
+ORB_LENS = (15, 30)
+
+
+def _minute_arrays(d1, day):
+    d = d1.copy()
+    d.index = pd.to_datetime(d.index)
+    if d.index.tz is not None:
+        d.index = d.index.tz_convert("Asia/Kolkata").tz_localize(None)
+    d = d[np.array([x == day for x in d.index.date])]
+    mm = np.asarray(d.index.hour * 60 + d.index.minute)
+    keep = (mm >= 555) & (mm <= 930)
+    d, mm = d[keep], mm[keep]
+    if len(d) < 200:
+        return None
+    return d.Open.values, d.High.values, d.Low.values, d.Close.values, mm
+
+
+def orb_row(sym, d1, day, prev_close, rank, list_date):
+    """Opening range breakout on real 1-minute prices: after the first 15 / 30 minutes, go with the first 1-minute close beyond the range."""
+    arr = _minute_arrays(d1, day)
+    if arr is None:
+        return None
+    op, hi, lo, cl, mm = arr
+    exit_i = np.where(mm <= _mins("15:15"))[0][-1]
+    row = dict(list_date=list_date, day=str(day), symbol=sym, rank=rank, open=round(float(op[0]), 2),
+               gap=round(float((op[0] / prev_close - 1) * 100), 2) if prev_close else np.nan)
+    for n in ORB_LENS:
+        or_end = 555 + n
+        m_or = mm < or_end
+        if m_or.sum() < n - 3:
+            continue
+        orh, orl = hi[m_or].max(), lo[m_or].min()
+        row[f"orpct{n}"] = round(float((orh / orl - 1) * 100), 3)
+        if row[f"orpct{n}"] < 0.3:
+            continue
+        side, j0 = 0, None
+        for j in np.where((mm >= or_end) & (mm <= _mins("14:30")))[0]:
+            if cl[j] > orh:
+                side, j0 = 1, j
+                break
+            if cl[j] < orl:
+                side, j0 = -1, j
+                break
+        if side == 0 or j0 + 1 >= exit_i - 3:
+            continue
+        i = j0 + 1
+        entry = op[i]
+        H, L = hi[i:exit_i + 1], lo[i:exit_i + 1]
+        row.update({f"side{n}": side, f"entry{n}": round(float(entry), 2), f"tb{n}": int(mm[i] - 555)})
+        for sk, st in (("opp", orl if side == 1 else orh), ("mid", (orh + orl) / 2)):
+            if (side == 1 and st >= entry) or (side == -1 and st <= entry):
+                continue
+            row[f"risk{n}_{sk}"] = round(float(abs(entry - st) / entry * 100), 3)
+            for rk, kind, p1 in MANAGE_RULES:
+                row[f"o{n}_{sk}_{rk}"] = round(float(_manage(side, entry, st, H, L, cl[exit_i], kind, p1)), 3)
+    return row
+
+
+def orb_report(ev):
+    cost = CFG.get("fade_cost", 0.1)
+    if ev is None or ev.empty:
+        return "OPENING RANGE BREAKOUT TEST (real intraday prices): no data yet."
+    L = []
+    w = L.append
+    w(f"OPENING RANGE BREAKOUT TEST with real 1-minute prices: top 20 picks of each list, {ev.day.nunique()} trading days, {len(ev)} stock-days.")
+    w("Rule: wait for the first 15 (or 30) minutes. Then go WITH the first 1-minute close beyond the range high (buy) or range low (sell short), "
+      f"entering at the next minute's open. Stop at the other side of the range (or its middle). R = entry-to-stop distance. Costs {cost}% per trade.")
+    for n in ORB_LENS:
+        c = f"side{n}"
+        if c not in ev:
+            continue
+        x = ev[ev[c].notna()]
+        if len(x) < 10:
+            continue
+        w(f"\n20) Opening range of {n} minutes: {len(x)} breakouts in {len(ev)} stock-days ({100 * len(x) / len(ev):.0f}%); "
+          f"buy breakouts {int((x[c] == 1).sum())}, sell breakouts {int((x[c] == -1).sum())}; typical range {x[f'orpct{n}'].median():.1f}% of price")
+        rows = []
+        for sk, sl in (("opp", "other side of the range"), ("mid", "middle of the range")):
+            for rk, rl in (("t1", "target 1R"), ("t2", "target 2R"), ("t3", "target 3R"), ("t4", "target 4R"),
+                           ("bk", "break-even after +1R, target 3R"), ("tr1", "trail 1R behind the high"),
+                           ("tr05", "trail 0.5R behind the high"), ("hold", "no target, sell at 15:15")):
+                col = f"o{n}_{sk}_{rk}"
+                if col not in x:
+                    continue
+                g = x[col].dropna() - cost
+                rows.append({"stop at": sl, "rule": rl, "trades": len(g), "avg % net": g.mean(), "win %": (g > 0).mean() * 100,
+                             "buy trades avg %": (x.loc[x[c] == 1, col].dropna() - cost).mean(),
+                             "sell trades avg %": (x.loc[x[c] == -1, col].dropna() - cost).mean()})
+        w(pd.DataFrame(rows).round(2).to_string(index=False))
+        w(f"   Typical R with the stop at the other side of the range: {x[f'risk{n}_opp'].median():.2f}% of the price")
+    n = 15
+    col = f"o{n}_opp_t2"
+    if f"side{n}" in ev and col in ev:
+        x = ev[ev[f"side{n}"].notna()].copy()
+        x["aligned"] = x[f"side{n}"] * x.gap
+        w("\n21) 15-minute breakouts (stop at the other side, target 2R): does the opening gap help?")
+        t = x.groupby(pd.cut(x.aligned, [-100, -0.5, 0.5, 100], labels=["breakout AGAINST the gap", "no real gap", "breakout WITH the gap"]),
+                      observed=True)[col].agg(trades="count", avg=lambda v: (v - cost).mean(), win=lambda v: ((v - cost) > 0).mean() * 100)
+        w(t.round(2).to_string())
+        w("   ... by time of the breakout")
+        t = x.groupby(pd.cut(x[f"tb{n}"], [0, 75, 150, 400], labels=["before 10:30", "10:30 to 11:45", "after 11:45"]),
+                      observed=True)[col].agg(trades="count", avg=lambda v: (v - cost).mean(), win=lambda v: ((v - cost) > 0).mean() * 100)
+        w(t.round(2).to_string())
+        days = sorted(x.day.unique())
+        if len(days) >= 6:
+            h = len(days) // 2
+            a_, b_ = x[x.day.isin(days[:h])][col].dropna() - cost, x[x.day.isin(days[h:])][col].dropna() - cost
+            w(f"\nStability (15-minute range, target 2R): first half of the days {a_.mean():+.2f}% ({len(a_)} trades), "
+              f"second half {b_.mean():+.2f}% ({len(b_)} trades)")
+    w("   A few weeks of data is a small sample; stocks on the same day move together. Treat this as a first look.")
+    return "\n".join(L)
+
+
+def orb_update(top=20):
+    """Opening range breakout test; remembers earlier days (Yahoo only keeps about 30 days of 1-minute data)."""
+    hist = [json.loads(f.read_text()) for f in sorted((OUT / "history").glob("*.json"))]
+    hist = [h for h in hist if "movers" in h]
+    f = OUT / "orb_events.csv"
+    old = pd.read_csv(f) if f.exists() else pd.DataFrame()
+    done = set(old.day.astype(str)) if len(old) else set()
+    rows = []
+    for a, b in zip(hist[:-1], hist[1:]):
+        day = date.fromisoformat(b["asof"])
+        if str(day) in done or (date.today() - day).days > 28:
+            continue
+        picks = a["movers"][:top]
+        data = fetch_1m([m["symbol"] for m in picks], day)
+        for rank, m in enumerate(picks, 1):
+            if m["symbol"] in data:
+                r = orb_row(m["symbol"], data[m["symbol"]], day, m.get("official_close") or m.get("close"), rank, a["asof"])
+                if r:
+                    rows.append(r)
+    ev = pd.concat([old, pd.DataFrame(rows)], ignore_index=True) if rows else old
+    if rows:
+        ev.to_csv(f, index=False)
+    txt = orb_report(ev)
+    (OUT / "orb_report.txt").write_text(txt, encoding="utf-8")
+    write_evaluation()
+    print(txt.split("\n")[0][:110])
+    return txt
+
+
+SCORECARD_VERSION = "12"  # change this when the scorecard gets new sections, so it is recalculated once
 RULES = "movers-v5: Nifty 500, median traded value Rs 100 crore, score volatility+surge, max 3 per sector"
 
 
@@ -1302,6 +1460,10 @@ def nightly(P, dates):
         bounce_update(P, dates)
     except Exception as e:
         print("Bounce test skipped:", str(e)[:120])
+    try:
+        orb_update()
+    except Exception as e:
+        print("Opening range test skipped:", str(e)[:120])
     try:
         index_update()
     except Exception as e:
@@ -1546,6 +1708,7 @@ if __name__ == "__main__":
     ap.add_argument("--close", choices=["last", "official"], default="last",
                     help="which closing price to use: last traded price (default) or NSE official close")
     ap.add_argument("--backfill", type=int, default=0, help="save movers lists for the last N past days (fills History)")
+    ap.add_argument("--orb", action="store_true", help="opening range breakout test with real 1-minute prices")
     ap.add_argument("--index", action="store_true", help="index gap test with many years of daily data")
     ap.add_argument("--bounce", action="store_true", help="test the gap-down bounce with real 1-minute prices")
     ap.add_argument("--fade", action="store_true", help="test the open-to-close fade with real 1-minute prices (needs saved lists)")
@@ -1573,7 +1736,9 @@ if __name__ == "__main__":
     P = prep(data)
     dates = sorted(data["date"].dt.date.unique())
     load_sectors(fetch=not a.offline)
-    if a.index:
+    if a.orb:
+        orb_update()
+    elif a.index:
         index_update()
     elif a.bounce:
         bounce_update(P, dates)
