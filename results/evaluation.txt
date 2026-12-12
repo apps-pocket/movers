@@ -205,6 +205,16 @@ Nifty opened between -0.25% and +0.25%         291             127              
                 Nifty opened 0.25%+ up          68              39                  -0.80        45.59            -0.90
    Compare with the rule used above (the median stock gap), which you cannot see as easily.
 
+10f) Is the 9:15 rule steady? Nifty opened 0.5%+ down, stock gapped down 2%+, by quarter (official open to close)
+        stock-days  different days  avg open-to-close (%)  went up (%)  net of cost (%)
+outday                                                                                 
+2025Q2       231.0             3.0                   2.55        95.67             2.45
+2025Q3        20.0             1.0                   0.53        55.00             0.43
+2026Q1       423.0            12.0                   0.43        59.81             0.33
+2026Q2       205.0            11.0                   1.16        76.59             1.06
+2026Q3        42.0             7.0                  -0.55        47.62            -0.65
+2026Q4        26.0             3.0                   0.76        65.38             0.66
+
 FADE TEST with real 1-minute prices: top 10 picks of each list, 30 trading days, 298 stock-days. Costs 0.1% per round trip. Everything is closed at 15:15.
 Short = sell at the entry time and buy back at 15:15. Long = buy and sell at 15:15. Yahoo keeps only about 4 weeks of 1-minute data, so this grows week by week.
 
@@ -359,6 +369,65 @@ below the morning low                no target, sell at 15:15     52       0.25 
            fixed 1.5%              trail 0.5R behind the high     52       0.33  55.77                 16                  0.63             62.50
            fixed 1.5%                no target, sell at 15:15     52       0.12  48.08                 16                  0.59             68.75
    Stocks that gap down on the same day often fall together, so the real number of independent cases is smaller than it looks.
+
+OPENING RANGE BREAKOUT TEST with real 1-minute prices: top 20 picks of each list, 19 trading days, 380 stock-days.
+Rule: wait for the first 15 (or 30) minutes. Then go WITH the first 1-minute close beyond the range high (buy) or range low (sell short), entering at the next minute's open. Stop at the other side of the range (or its middle). R = entry-to-stop distance. Costs 0.1% per trade.
+
+20) Opening range of 15 minutes: 357 breakouts in 380 stock-days (94%); buy breakouts 156, sell breakouts 201; typical range 1.6% of price
+                stop at                            rule  trades  avg % net  win %  buy trades avg %  sell trades avg %
+other side of the range                       target 1R     357      -0.01  53.78             -0.16               0.11
+other side of the range                       target 2R     357       0.04  52.10             -0.13               0.18
+other side of the range                       target 3R     357       0.07  52.10             -0.09               0.19
+other side of the range                       target 4R     357       0.07  52.10             -0.06               0.18
+other side of the range break-even after +1R, target 3R     357       0.04  48.18             -0.09               0.14
+other side of the range        trail 1R behind the high     357       0.08  47.90             -0.07               0.18
+other side of the range      trail 0.5R behind the high     357       0.04  43.14             -0.04               0.10
+other side of the range        no target, sell at 15:15     357       0.07  52.10             -0.07               0.18
+    middle of the range                       target 1R     357       0.02  57.42             -0.02               0.06
+    middle of the range                       target 2R     357       0.03  45.38             -0.07               0.10
+    middle of the range                       target 3R     357       0.07  43.70             -0.06               0.17
+    middle of the range                       target 4R     357       0.09  43.70             -0.03               0.18
+    middle of the range break-even after +1R, target 3R     357       0.11  38.10              0.01               0.19
+    middle of the range        trail 1R behind the high     357       0.06  42.30             -0.04               0.13
+    middle of the range      trail 0.5R behind the high     357      -0.02  35.29             -0.03              -0.02
+    middle of the range        no target, sell at 15:15     357       0.10  43.70              0.01               0.18
+   Typical R with the stop at the other side of the range: 1.70% of the price
+
+20) Opening range of 30 minutes: 336 breakouts in 380 stock-days (88%); buy breakouts 138, sell breakouts 198; typical range 1.9% of price
+                stop at                            rule  trades  avg % net  win %  buy trades avg %  sell trades avg %
+other side of the range                       target 1R     336       0.04  52.68             -0.09               0.13
+other side of the range                       target 2R     336       0.08  50.89             -0.06               0.18
+other side of the range                       target 3R     336       0.10  50.89             -0.02               0.18
+other side of the range                       target 4R     336       0.09  50.89             -0.02               0.17
+other side of the range break-even after +1R, target 3R     336       0.10  49.70             -0.01               0.17
+other side of the range        trail 1R behind the high     336       0.08  47.92              0.02               0.12
+other side of the range      trail 0.5R behind the high     336       0.05  42.86             -0.01               0.10
+other side of the range        no target, sell at 15:15     336       0.09  50.89             -0.02               0.17
+    middle of the range                       target 1R     336       0.01  53.57             -0.07               0.07
+    middle of the range                       target 2R     336       0.02  44.05             -0.08               0.09
+    middle of the range                       target 3R     336       0.04  42.86             -0.09               0.12
+    middle of the range                       target 4R     336       0.07  42.86             -0.07               0.16
+    middle of the range break-even after +1R, target 3R     336       0.06  38.39             -0.03               0.11
+    middle of the range        trail 1R behind the high     336       0.05  41.67             -0.01               0.09
+    middle of the range      trail 0.5R behind the high     336      -0.05  30.95             -0.09              -0.02
+    middle of the range        no target, sell at 15:15     336       0.07  42.86             -0.03               0.15
+   Typical R with the stop at the other side of the range: 1.96% of the price
+
+21) 15-minute breakouts (stop at the other side, target 2R): does the opening gap help?
+                          trades   avg    win
+aligned                                      
+breakout AGAINST the gap     118  0.27  55.93
+no real gap                  150 -0.02  50.67
+breakout WITH the gap         89 -0.15  49.44
+   ... by time of the breakout
+                trades   avg    win
+tb15                               
+before 10:30       297  0.02  51.18
+10:30 to 11:45      33  0.18  54.55
+after 11:45         27  0.09  59.26
+
+Stability (15-minute range, target 2R): first half of the days +0.22% (164 trades), second half -0.11% (193 trades)
+   A few weeks of data is a small sample; stocks on the same day move together. Treat this as a first look.
 
 INDEX GAP TEST with many years of daily data (Yahoo): index opens below the previous close, then what happens from the open to the close?
 An index is the most liquid thing you can trade (futures / index ETFs), so a pattern here would be far easier to use than one in single stocks.
