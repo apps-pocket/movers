@@ -672,6 +672,22 @@ def _nifty_rule_table(bd, ng, cost=0.1):
     return pd.DataFrame(rows).round(2)
 
 
+def _nifty_up_table(bd, ng, cost=0.1):
+    """Mirror image: stocks that gapped UP 2%+, by how far the Nifty opened ABOVE its previous close. Short = sell at the open, buy back at the close."""
+    x = bd[bd.gap >= 2].copy()
+    x["ngap"] = x.outday.map(ng)
+    x = x.dropna(subset=["ngap"])
+    rows = []
+    for lab, m in (("Nifty opened 1%+ up", x.ngap >= 1.0), ("Nifty opened 0.75%+ up", x.ngap >= 0.75), ("Nifty opened 0.5%+ up", x.ngap >= 0.5),
+                   ("Nifty opened 0.25%+ up", x.ngap >= 0.25), ("Nifty opened between -0.25% and +0.25%", x.ngap.abs() < 0.25),
+                   ("Nifty opened 0.25%+ down", x.ngap <= -0.25)):
+        y = x[m]
+        if len(y):
+            rows.append({"rule (known at 9:15)": lab, "stock-days": len(y), "different days": y.outday.nunique(),
+                         "avg open-to-close (%)": y.oc.mean(), "went DOWN (%)": (y.oc < 0).mean() * 100, "short, net of cost (%)": -y.oc.mean() - cost})
+    return pd.DataFrame(rows).round(2)
+
+
 def _nifty_rule_by_quarter(bd, ng, thr=-0.5, cost=0.1):
     x = bd[bd.gap <= -2].copy()
     x["ngap"] = x.outday.map(ng)
@@ -868,6 +884,10 @@ def scorecard(P, dates, n=60, quiet=False):
             w("\n10e) A rule you can see at 9:15: stocks that gapped down 2%+, by how far the NIFTY itself opened below its previous close (official open to close)")
             w(tb.to_string(index=False))
             w("   Compare with the rule used above (the median stock gap), which you cannot see as easily.")
+            up = _nifty_up_table(bd, ng)
+            if len(up):
+                w("\n10g) The mirror image: stocks that gapped UP 2%+, by how far the Nifty opened ABOVE its previous close. Does a euphoric open fade? (official open to close)")
+                w(up.to_string(index=False))
             qt = _nifty_rule_by_quarter(bd, ng)
             if qt is not None:
                 w("\n10f) Is the 9:15 rule steady? Nifty opened 0.5%+ down, stock gapped down 2%+, by quarter (official open to close)")
@@ -895,7 +915,7 @@ FADE_STOPS = (1.0, 1.5, 2.0)
 
 def write_evaluation():
     """evaluation.txt = scorecard + fade test (this is what the run page shows)."""
-    parts = [(OUT / n).read_text(encoding="utf-8") for n in ("scorecard.txt", "fade_report.txt", "bounce_report.txt", "orb_report.txt", "index_gap_report.txt") if (OUT / n).exists()]
+    parts = [(OUT / n).read_text(encoding="utf-8") for n in ("scorecard.txt", "fade_report.txt", "bounce_report.txt", "orb_report.txt", "vwap_report.txt", "index_gap_report.txt") if (OUT / n).exists()]
     (OUT / "evaluation.txt").write_text("\n\n".join(parts), encoding="utf-8")
 
 
@@ -1282,7 +1302,7 @@ def _minute_arrays(d1, day):
     d, mm = d[keep], mm[keep]
     if len(d) < 200:
         return None
-    return d.Open.values, d.High.values, d.Low.values, d.Close.values, mm
+    return d.Open.values, d.High.values, d.Low.values, d.Close.values, mm, d.Volume.values
 
 
 def orb_row(sym, d1, day, prev_close, rank, list_date):
@@ -1290,7 +1310,7 @@ def orb_row(sym, d1, day, prev_close, rank, list_date):
     arr = _minute_arrays(d1, day)
     if arr is None:
         return None
-    op, hi, lo, cl, mm = arr
+    op, hi, lo, cl, mm, _vol = arr
     exit_i = np.where(mm <= _mins("15:15"))[0][-1]
     row = dict(list_date=list_date, day=str(day), symbol=sym, rank=rank, open=round(float(op[0]), 2),
                gap=round(float((op[0] / prev_close - 1) * 100), 2) if prev_close else np.nan)
@@ -1410,7 +1430,119 @@ def orb_update(top=20):
     return txt
 
 
-SCORECARD_VERSION = "12"  # change this when the scorecard gets new sections, so it is recalculated once
+VWAP_DEVS = (1.0, 1.5, 2.0)
+
+
+def vwap_row(sym, d1, day, prev_close, rank, list_date):
+    """VWAP stretch: price moves 1% / 1.5% / 2% away from the day's VWAP after 09:45. Trade back towards VWAP."""
+    arr = _minute_arrays(d1, day)
+    if arr is None:
+        return None
+    op, hi, lo, cl, mm, vol = arr
+    exit_i = np.where(mm <= _mins("15:15"))[0][-1]
+    tp = (hi + lo + cl) / 3
+    cv = np.cumsum(vol)
+    vw = np.cumsum(tp * vol) / np.where(cv > 0, cv, np.nan)
+    row = dict(list_date=list_date, day=str(day), symbol=sym, rank=rank,
+               gap=round(float((op[0] / prev_close - 1) * 100), 2) if prev_close else np.nan)
+    for k in VWAP_DEVS:
+        side, j0 = 0, None
+        for j in np.where((mm >= _mins("09:45")) & (mm <= _mins("14:00")))[0]:
+            if not np.isfinite(vw[j]):
+                continue
+            dev = (cl[j] / vw[j] - 1) * 100
+            if abs(dev) >= k:
+                side, j0 = (-1 if dev > 0 else 1), j
+                break
+        if side == 0 or j0 + 1 >= exit_i - 3:
+            continue
+        i = j0 + 1
+        entry = op[i]
+        dist = abs(entry - vw[j0])
+        if dist / entry * 100 < 0.5 * k:  # price already snapped back at the next open
+            continue
+        H, L = hi[i:exit_i + 1], lo[i:exit_i + 1]
+        row.update({f"side{k}": side, f"tb{k}": int(mm[i] - 555), f"dev{k}": round(float(dist / entry * 100), 3)})
+        for sm in (1.0, 1.5):
+            stop = entry - side * sm * dist
+            for tf in (0.5, 1.0):
+                row[f"v{k}_s{sm}_t{tf}"] = round(float(_manage(side, entry, stop, H, L, cl[exit_i], "t", tf / sm)), 3)
+            row[f"v{k}_s{sm}_hold"] = round(float(_manage(side, entry, stop, H, L, cl[exit_i], "t", 99)), 3)
+    return row
+
+
+def vwap_report(ev):
+    cost = CFG.get("fade_cost", 0.1)
+    if ev is None or ev.empty:
+        return "VWAP STRETCH TEST (real intraday prices): no data yet."
+    L = []
+    w = L.append
+    w(f"VWAP STRETCH TEST with real 1-minute prices: top 20 picks of each list, {ev.day.nunique()} trading days, {len(ev)} stock-days.")
+    w("Rule: after 09:45, when price is 1% / 1.5% / 2% above (below) the day's VWAP, SELL (BUY) at the next minute's open, aiming back towards VWAP. "
+      f"The stop is 1x or 1.5x the stretch beyond the entry. Target = half of the way back or all the way back to VWAP. Costs {cost}% per trade.")
+    for k in VWAP_DEVS:
+        c = f"side{k}"
+        if c not in ev:
+            continue
+        x = ev[ev[c].notna()]
+        if len(x) < 10:
+            continue
+        w(f"\n22) Stretch of {k}% from VWAP: {len(x)} trades in {len(ev)} stock-days; sells (price above VWAP) {int((x[c] == -1).sum())}, "
+          f"buys (price below VWAP) {int((x[c] == 1).sum())}; the distance back to VWAP is typically {x[f'dev{k}'].median():.2f}% of the price")
+        rows = []
+        for sm in (1.0, 1.5):
+            for tf, tl in ((0.5, "target halfway back"), (1.0, "target VWAP"), (None, "no target, sell at 15:15")):
+                col = f"v{k}_s{sm}_t{tf}" if tf else f"v{k}_s{sm}_hold"
+                if col not in x:
+                    continue
+                g = x[col].dropna() - cost
+                rows.append({"stop": f"{sm}x the stretch", "rule": tl, "trades": len(g), "avg % net": g.mean(), "win %": (g > 0).mean() * 100,
+                             "buy trades avg %": (x.loc[x[c] == 1, col].dropna() - cost).mean(),
+                             "sell trades avg %": (x.loc[x[c] == -1, col].dropna() - cost).mean()})
+        w(pd.DataFrame(rows).round(2).to_string(index=False))
+    k = 1.5
+    col = f"v{k}_s1.5_t1.0"
+    if f"side{k}" in ev and col in ev:
+        x = ev[ev[f"side{k}"].notna()]
+        days = sorted(x.day.unique())
+        if len(days) >= 6:
+            h = len(days) // 2
+            a_, b_ = x[x.day.isin(days[:h])][col].dropna() - cost, x[x.day.isin(days[h:])][col].dropna() - cost
+            w(f"\nStability (1.5% stretch, stop 1.5x, target VWAP): first half of the days {a_.mean():+.2f}% ({len(a_)} trades), "
+              f"second half {b_.mean():+.2f}% ({len(b_)} trades)")
+    w("   A few weeks of data is a small sample; stocks on the same day move together. Treat this as a first look.")
+    return "\n".join(L)
+
+
+def vwap_update(top=20):
+    hist = [json.loads(f.read_text()) for f in sorted((OUT / "history").glob("*.json"))]
+    hist = [h for h in hist if "movers" in h]
+    f = OUT / "vwap_events.csv"
+    old = pd.read_csv(f) if f.exists() else pd.DataFrame()
+    done = set(old.day.astype(str)) if len(old) else set()
+    rows = []
+    for a, b in zip(hist[:-1], hist[1:]):
+        day = date.fromisoformat(b["asof"])
+        if str(day) in done or (date.today() - day).days > 28:
+            continue
+        picks = a["movers"][:top]
+        data = fetch_1m([m["symbol"] for m in picks], day)
+        for rank, m in enumerate(picks, 1):
+            if m["symbol"] in data:
+                r = vwap_row(m["symbol"], data[m["symbol"]], day, m.get("official_close") or m.get("close"), rank, a["asof"])
+                if r:
+                    rows.append(r)
+    ev = pd.concat([old, pd.DataFrame(rows)], ignore_index=True) if rows else old
+    if rows:
+        ev.to_csv(f, index=False)
+    txt = vwap_report(ev)
+    (OUT / "vwap_report.txt").write_text(txt, encoding="utf-8")
+    write_evaluation()
+    print(txt.split("\n")[0][:110])
+    return txt
+
+
+SCORECARD_VERSION = "13"  # change this when the scorecard gets new sections, so it is recalculated once
 RULES = "movers-v5: Nifty 500, median traded value Rs 100 crore, score volatility+surge, max 3 per sector"
 
 
@@ -1464,6 +1596,10 @@ def nightly(P, dates):
         orb_update()
     except Exception as e:
         print("Opening range test skipped:", str(e)[:120])
+    try:
+        vwap_update()
+    except Exception as e:
+        print("VWAP test skipped:", str(e)[:120])
     try:
         index_update()
     except Exception as e:
@@ -1708,6 +1844,7 @@ if __name__ == "__main__":
     ap.add_argument("--close", choices=["last", "official"], default="last",
                     help="which closing price to use: last traded price (default) or NSE official close")
     ap.add_argument("--backfill", type=int, default=0, help="save movers lists for the last N past days (fills History)")
+    ap.add_argument("--vwap", action="store_true", help="VWAP stretch test with real 1-minute prices")
     ap.add_argument("--orb", action="store_true", help="opening range breakout test with real 1-minute prices")
     ap.add_argument("--index", action="store_true", help="index gap test with many years of daily data")
     ap.add_argument("--bounce", action="store_true", help="test the gap-down bounce with real 1-minute prices")
@@ -1736,7 +1873,9 @@ if __name__ == "__main__":
     P = prep(data)
     dates = sorted(data["date"].dt.date.unique())
     load_sectors(fetch=not a.offline)
-    if a.orb:
+    if a.vwap:
+        vwap_update()
+    elif a.orb:
         orb_update()
     elif a.index:
         index_update()
