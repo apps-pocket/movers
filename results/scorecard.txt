@@ -205,6 +205,15 @@ Nifty opened between -0.25% and +0.25%         291             127              
                 Nifty opened 0.25%+ up          68              39                  -0.80        45.59            -0.90
    Compare with the rule used above (the median stock gap), which you cannot see as easily.
 
+10g) The mirror image: stocks that gapped UP 2%+, by how far the Nifty opened ABOVE its previous close. Does a euphoric open fade? (official open to close)
+                  rule (known at 9:15)  stock-days  different days  avg open-to-close (%)  went DOWN (%)  short, net of cost (%)
+                   Nifty opened 1%+ up         966              14                   0.13          48.65                   -0.23
+                Nifty opened 0.75%+ up        1018              21                   0.11          49.12                   -0.21
+                 Nifty opened 0.5%+ up        1113              38                   0.14          48.61                   -0.24
+                Nifty opened 0.25%+ up        1198              81                   0.13          48.91                   -0.23
+Nifty opened between -0.25% and +0.25%         341             151                  -0.23          52.20                    0.13
+              Nifty opened 0.25%+ down          74              46                   0.11          54.05                   -0.21
+
 10f) Is the 9:15 rule steady? Nifty opened 0.5%+ down, stock gapped down 2%+, by quarter (official open to close)
         stock-days  different days  avg open-to-close (%)  went up (%)  net of cost (%)
 outday                                                                                 

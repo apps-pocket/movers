@@ -205,6 +205,15 @@ Nifty opened between -0.25% and +0.25%         291             127              
                 Nifty opened 0.25%+ up          68              39                  -0.80        45.59            -0.90
    Compare with the rule used above (the median stock gap), which you cannot see as easily.
 
+10g) The mirror image: stocks that gapped UP 2%+, by how far the Nifty opened ABOVE its previous close. Does a euphoric open fade? (official open to close)
+                  rule (known at 9:15)  stock-days  different days  avg open-to-close (%)  went DOWN (%)  short, net of cost (%)
+                   Nifty opened 1%+ up         966              14                   0.13          48.65                   -0.23
+                Nifty opened 0.75%+ up        1018              21                   0.11          49.12                   -0.21
+                 Nifty opened 0.5%+ up        1113              38                   0.14          48.61                   -0.24
+                Nifty opened 0.25%+ up        1198              81                   0.13          48.91                   -0.23
+Nifty opened between -0.25% and +0.25%         341             151                  -0.23          52.20                    0.13
+              Nifty opened 0.25%+ down          74              46                   0.11          54.05                   -0.21
+
 10f) Is the 9:15 rule steady? Nifty opened 0.5%+ down, stock gapped down 2%+, by quarter (official open to close)
         stock-days  different days  avg open-to-close (%)  went up (%)  net of cost (%)
 outday                                                                                 
@@ -427,6 +436,39 @@ before 10:30       297  0.02  51.18
 after 11:45         27  0.09  59.26
 
 Stability (15-minute range, target 2R): first half of the days +0.22% (164 trades), second half -0.11% (193 trades)
+   A few weeks of data is a small sample; stocks on the same day move together. Treat this as a first look.
+
+VWAP STRETCH TEST with real 1-minute prices: top 20 picks of each list, 19 trading days, 380 stock-days.
+Rule: after 09:45, when price is 1% / 1.5% / 2% above (below) the day's VWAP, SELL (BUY) at the next minute's open, aiming back towards VWAP. The stop is 1x or 1.5x the stretch beyond the entry. Target = half of the way back or all the way back to VWAP. Costs 0.1% per trade.
+
+22) Stretch of 1.0% from VWAP: 277 trades in 380 stock-days; sells (price above VWAP) 111, buys (price below VWAP) 166; the distance back to VWAP is typically 1.09% of the price
+            stop                     rule  trades  avg % net  win %  buy trades avg %  sell trades avg %
+1.0x the stretch      target halfway back     277      -0.15  61.01             -0.15              -0.14
+1.0x the stretch              target VWAP     277      -0.16  48.74             -0.20              -0.12
+1.0x the stretch no target, sell at 15:15     277      -0.14  41.16             -0.18              -0.08
+1.5x the stretch      target halfway back     277      -0.09  65.70             -0.15              -0.02
+1.5x the stretch              target VWAP     277      -0.15  53.07             -0.21              -0.06
+1.5x the stretch no target, sell at 15:15     277      -0.14  45.49             -0.21              -0.05
+
+22) Stretch of 1.5% from VWAP: 153 trades in 380 stock-days; sells (price above VWAP) 64, buys (price below VWAP) 89; the distance back to VWAP is typically 1.57% of the price
+            stop                     rule  trades  avg % net  win %  buy trades avg %  sell trades avg %
+1.0x the stretch      target halfway back     153      -0.15  58.82             -0.29               0.05
+1.0x the stretch              target VWAP     153      -0.16  47.71             -0.32               0.06
+1.0x the stretch no target, sell at 15:15     153      -0.09  44.44             -0.24               0.12
+1.5x the stretch      target halfway back     153      -0.15  60.13             -0.27               0.00
+1.5x the stretch              target VWAP     153      -0.22  48.37             -0.32              -0.07
+1.5x the stretch no target, sell at 15:15     153      -0.15  45.10             -0.24              -0.02
+
+22) Stretch of 2.0% from VWAP: 69 trades in 380 stock-days; sells (price above VWAP) 24, buys (price below VWAP) 45; the distance back to VWAP is typically 2.09% of the price
+            stop                     rule  trades  avg % net  win %  buy trades avg %  sell trades avg %
+1.0x the stretch      target halfway back      69      -0.32  47.83             -0.32              -0.33
+1.0x the stretch              target VWAP      69      -0.49  36.23             -0.30              -0.85
+1.0x the stretch no target, sell at 15:15      69      -0.47  34.78             -0.36              -0.67
+1.5x the stretch      target halfway back      69      -0.40  47.83             -0.38              -0.42
+1.5x the stretch              target VWAP      69      -0.63  36.23             -0.38              -1.09
+1.5x the stretch no target, sell at 15:15      69      -0.59  34.78             -0.43              -0.91
+
+Stability (1.5% stretch, stop 1.5x, target VWAP): first half of the days -0.37% (76 trades), second half -0.07% (77 trades)
    A few weeks of data is a small sample; stocks on the same day move together. Treat this as a first look.
 
 INDEX GAP TEST with many years of daily data (Yahoo): index opens below the previous close, then what happens from the open to the close?
