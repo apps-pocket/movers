@@ -46,6 +46,8 @@ CFG = dict(
     use_nifty500=True,          # keep only Nifty 500 members when the list can be fetched
     variant="volatility+surge", # which score ranks the movers (see VARIANTS); chosen from the scorecard
     sector_cap=3,               # at most this many picks from one sector in the top list (0 = no limit)
+    sector_min_median_turnover_cr=50,  # sector picks: genuinely traded stocks of ALL NSE (not only Nifty 500)
+    sector_cap_new=5,                  # at most this many sector picks from one sector
     eval_history=600,           # trading days of NSE data kept, so the scorecard can look back about 18 months
 )
 
@@ -371,12 +373,13 @@ DEFAULT_STATS = {  # from the first 3-year study; `--study` replaces these with 
 
 
 SECTORS = {}
+SECTORS_ALL = {}  # Nifty 500 + Microcap 250 with industry (labels for the sector picks)
 VARIANTS = ("current", "volatility", "volatility+surge", "activity")
 
 
 def load_sectors(fetch=True):
     """Nifty 500 members with their industry. Saved in results/sectors.csv, used as a quality filter and for sector tags."""
-    global SECTORS
+    global SECTORS, SECTORS_ALL
     f = OUT / "sectors.csv"
     if fetch:
         try:
@@ -392,6 +395,31 @@ def load_sectors(fetch=True):
         d = pd.read_csv(f)
         SECTORS = dict(zip(d["Symbol"].astype(str).str.strip(), d["Industry"].astype(str)))
     print(f"Nifty 500 list: {len(SECTORS)} stocks." if SECTORS else "Nifty 500 list not available: using the liquidity filters only.")
+    fa = OUT / "sectors_all.csv"
+    if fetch:
+        hdr = {"User-Agent": "Mozilla/5.0"}
+        base = "https://www.niftyindices.com/IndexConstituent/"
+        try:
+            r = requests.get(base + "ind_niftytotalmarket_list.csv", headers=hdr, timeout=20)
+            df = pd.read_csv(io.StringIO(r.text))
+            if len(df) > 500 and {"Symbol", "Industry"} <= set(df.columns):
+                df[["Symbol", "Industry"]].to_csv(fa, index=False)
+        except Exception as e:
+            print("Could not fetch the Nifty Total Market list:", str(e)[:80])
+        if not fa.exists() and f.exists():
+            try:
+                r = requests.get(base + "ind_niftymicrocap250_list.csv", headers=hdr, timeout=20)
+                df = pd.read_csv(io.StringIO(r.text))
+                if len(df) > 100 and {"Symbol", "Industry"} <= set(df.columns):
+                    pd.concat([pd.read_csv(f), df[["Symbol", "Industry"]]]).drop_duplicates("Symbol").to_csv(fa, index=False)
+            except Exception as e:
+                print("Could not fetch the Nifty Microcap 250 list:", str(e)[:80])
+    if fa.exists():
+        d = pd.read_csv(fa)
+        SECTORS_ALL = dict(zip(d["Symbol"].astype(str).str.strip(), d["Industry"].astype(str)))
+    else:
+        SECTORS_ALL = dict(SECTORS)
+    print(f"Sector labels for {len(SECTORS_ALL)} stocks.")
 
 
 def at_price_limit(c, h, l, ret):
@@ -578,6 +606,7 @@ def build_dashboard(latest, B):
         rows = [{"symbol": m["symbol"], "score": m["score"], **res.get(m["symbol"], {})} for m in d["movers"]]
         hist.append({"date": d["asof"], "mood": d["market"].get("mood", "-"), "rows": rows})
     data = {"asof": latest["asof"], "market": latest["market"], "movers": latest["movers"], "stats": stats,
+            "sector": {"picks": latest.get("sector_picks", []), "top": latest.get("sector_top", []), "note": latest.get("sector_note", {})},
             "history": hist, "breadth": [{"date": str(ix.date()), "above": int(r.above), "below": int(r.below),
                                           "pct": round(float(r.pct), 1)} for ix, r in B.tail(150).iterrows()]}
     salt, iv = os.urandom(16), os.urandom(12)
@@ -981,7 +1010,7 @@ FADE_STOPS = (1.0, 1.5, 2.0)
 
 def write_evaluation():
     """evaluation.txt = scorecard + fade test (this is what the run page shows)."""
-    parts = [(OUT / n).read_text(encoding="utf-8") for n in ("scorecard.txt", "fade_report.txt", "bounce_report.txt", "orb_report.txt", "vwap_report.txt", "bigmoves_report.txt", "index_gap_report.txt") if (OUT / n).exists()]
+    parts = [(OUT / n).read_text(encoding="utf-8") for n in ("scorecard.txt", "fade_report.txt", "bounce_report.txt", "orb_report.txt", "vwap_report.txt", "bigmoves_report.txt", "sector_report.txt", "index_gap_report.txt") if (OUT / n).exists()]
     (OUT / "evaluation.txt").write_text("\n\n".join(parts), encoding="utf-8")
 
 
@@ -1809,6 +1838,266 @@ def bigmoves(P, dates, n=400):
     return txt
 
 
+def _sec_panel(P, tier_min=25):
+    """Every NSE stock-day with genuine trading (median traded value at least tier_min crore, enough trades), plus its sector label."""
+    frames = []
+    for sym, a in P.items():
+        if len(a["c"]) < 150 or any(w in sym for w in CFG["exclude_words"]):
+            continue
+        d = pd.DataFrame({k: a[k] for k in ("o", "h", "l", "c", "v", "tv", "pc", "nt", "dl", "c_off")})
+        pc = d.pc.where(d.pc > 0, d.c.shift(1))
+        ret = ((d.c / pc - 1) * 100).where(lambda x: x.abs() <= 45)
+        rng = d.h - d.l
+        avg_rng = rng.rolling(20).mean()
+        med_tv = d.tv.rolling(CFG["median_days"], min_periods=40).median()
+        trades = d.nt.rolling(20, min_periods=10).mean()
+        avg_pct = avg_rng / d.c * 100
+        ok = (d.c >= CFG["min_price"]) & (avg_pct >= CFG["min_avg_range_pct"]) & ((trades >= CFG["min_trades"]) | trades.isna()) & (med_tv >= tier_min)
+        if not ok.any():
+            continue
+        f = pd.DataFrame({"symbol": sym, "date": pd.to_datetime(a["date"])})
+        f["sector"] = SECTORS_ALL.get(sym)
+        f["ret"], f["gap"], f["oc"] = ret, (d.o / pc - 1) * 100, (d.c / d.o - 1) * 100
+        f["open"], f["high"], f["low"], f["close"], f["prev_close"], f["official_close"], f["volume"] = d.o, d.h, d.l, d.c, pc, d.c_off, d.v
+        f["med_tv"], f["trades"], f["avg_range_pct"] = med_tv, trades, avg_pct
+        f["range_today_pct"] = rng / d.c * 100
+        f["vol_ratio"] = d.v / d.v.rolling(20).mean().shift(1)
+        f["range_ratio"] = rng / avg_rng
+        f["tight6"] = (d.h.rolling(6).max() - d.l.rolling(6).min()) / d.c * 100
+        f["delivery_ratio"] = d.dl / d.dl.rolling(20).mean().shift(1)
+        near = ((ret.abs() - 5).abs() <= 0.35) | ((ret.abs() - 10).abs() <= 0.35) | ((ret.abs() - 20).abs() <= 0.35)
+        f["atlim"] = (near & (((ret > 0) & (d.c >= d.h * 0.9995)) | ((ret < 0) & (d.c <= d.l * 1.0005)))).astype(bool)
+        f["n_ret"], f["n_gap"], f["n_oc"] = ret.shift(-1), f.gap.shift(-1), f.oc.shift(-1)
+        f["n_range"] = ((d.h - d.l) / d.o * 100).shift(-1)
+        frames.append(f[ok])
+    return pd.concat(frames, ignore_index=True)
+
+
+def _sector_frame(pn, tier, min_peers=4):
+    """Rows of genuinely traded, sector-labelled stocks, with what the OTHER stocks of the same sector did that day."""
+    u = pn[(pn.med_tv >= tier) & pn.ret.notna() & pn.sector.notna()].copy()
+    if u.empty:
+        return u
+    u["rc"] = u.ret.clip(-15, 15)
+    u["vr"] = u.vol_ratio.clip(0, 6).fillna(1)
+    u["rr"] = u.range_ratio.clip(0, 5).fillna(1)
+    u["up1"] = (u.rc >= 1).astype(int)
+    u["dn1"] = (u.rc <= -1).astype(int)
+    g = u.groupby(["date", "sector"])
+    n = g.rc.transform("size")
+    for c in ("rc", "vr", "rr", "up1", "dn1"):
+        u["s_" + c] = g[c].transform("sum")
+    m = (n - 1).where(n > 1)
+    u["n_sec"], u["n_peers"] = n, n - 1
+    u["peer_ret"] = (u.s_rc - u.rc) / m
+    u["peer_vr"] = (u.s_vr - u.vr) / m
+    u["peer_rr"] = (u.s_rr - u.rr) / m
+    same = np.where(u.ret > 0, u.s_up1 - u.up1, np.where(u.ret < 0, u.s_dn1 - u.dn1, np.nan))
+    u["same_n"] = same
+    u["share_same"] = same / m
+    u["sgn"] = np.sign(u.ret)
+    u["aligned"] = u.peer_ret * u.sgn
+    u["sec_ret"] = u.s_rc / n
+    u["absret"] = u.ret.abs()
+    u["d_n_ret"], u["d_oc"], u["d_gap"] = u.n_ret * u.sgn, u.n_oc * u.sgn, u.n_gap * u.sgn
+    return u[u.n_peers >= min_peers]
+
+
+def _cand(u, relax=False):
+    a, al, sh = (2.0, 0.3, 0.3) if relax else (3.0, 0.5, 0.4)
+    return u[(u.absret >= a) & (u.aligned >= al) & (u.share_same >= sh) & ~u.atlim].copy()
+
+
+def _sector_score(c):
+    g = c.groupby("date")
+    r = lambda col: g[col].rank(pct=True)
+    return (2 * r("avg_range_pct") + r("vol_ratio") + r("range_ratio") + 2 * r("aligned") + r("share_same")) / 7 * 100
+
+
+def _top_per_day(c, score, top):
+    c = c.assign(_s=score)
+    c["_r"] = c.groupby("date")["_s"].rank(ascending=False, method="first")
+    return c[c._r <= top]
+
+
+def _clean(v):
+    if isinstance(v, (np.floating, float)):
+        return None if not np.isfinite(v) else round(float(v), 3)
+    if isinstance(v, (np.integer,)):
+        return int(v)
+    return v
+
+
+def sector_pick(pn, asof, top=20):
+    """Tonight's list: stocks that moved today AND whose sector peers moved the same way."""
+    tier = CFG["sector_min_median_turnover_cr"]
+    day = pn[pn.date == pd.Timestamp(asof)]
+    u = _sector_frame(day, tier)
+    out = {"sector_picks": [], "sector_top": []}
+    if u.empty:
+        return out
+    c, relaxed = _cand(u), False
+    if len(c) < 8:
+        c, relaxed = _cand(u, relax=True), True
+    c = c.assign(score=_sector_score(c)).sort_values("score", ascending=False)
+    picks, per = [], {}
+    for _, r in c.iterrows():
+        if per.get(r.sector, 0) >= CFG["sector_cap_new"]:
+            continue
+        per[r.sector] = per.get(r.sector, 0) + 1
+        d = {k: _clean(r[k]) for k in ("symbol", "sector", "close", "open", "high", "low", "prev_close", "official_close", "volume", "vol_ratio",
+                                       "range_today_pct", "avg_range_pct", "tight6", "delivery_ratio", "trades", "n_peers", "score")}
+        d["today_ret"] = _clean(r.ret)
+        d["median_turnover_cr"] = _clean(r.med_tv)
+        d["peer_ret"] = _clean(r.peer_ret)
+        d["same_n"], d["peers"] = int(r.same_n), int(r.n_peers)
+        way = "up" if r.ret > 0 else "down"
+        d["peer_txt"] = f"{int(r.same_n)} of {int(r.n_peers)} sector peers also {way} 1%+ (average peer move {r.peer_ret:+.1f}%)"
+        picks.append(d)
+        if len(picks) >= top:
+            break
+    sec = u.groupby("sector").agg(n=("rc", "size"), sec_ret=("rc", "mean"), up=("up1", "sum"), down=("dn1", "sum"), surge=("vr", "mean"))
+    sec = sec[sec.n >= 6]
+    sec = sec.reindex(sec.sec_ret.abs().sort_values(ascending=False).index).head(6)
+    cnt = pd.Series([p["sector"] for p in picks]).value_counts() if picks else pd.Series(dtype=int)
+    out["sector_top"] = [{"sector": s, "n": int(r.n), "avg": _clean(r.sec_ret), "up": int(r.up), "down": int(r.down), "surge": _clean(r.surge),
+                          "picks": int(cnt.get(s, 0))} for s, r in sec.iterrows()]
+    out["sector_picks"] = picks
+    out["sector_note"] = {"tier": tier, "stocks_ranked": int(len(u)), "candidates": int(len(c)), "relaxed": relaxed}
+    print(f"Sector picks: {len(picks)} stocks from {len(set(p['sector'] for p in picks))} sectors ({len(c)} candidates, {len(u)} liquid stocks with a sector).")
+    return out
+
+
+def sector_study(pn, dates, n=400):
+    """Research: do stocks that move TOGETHER with their sector peers move more (or keep going) the next day?"""
+    first = pd.Timestamp(dates[-n]) if len(dates) >= n else pd.Timestamp(dates[0])
+    pn = pn[pn.date >= first]
+    days = pn.date.nunique()
+    L = []
+    w = L.append
+    w(f"SECTOR STUDY: all NSE stocks with genuine trading and a sector label, {days} trading days ({str(pn.date.min().date())} to {str(pn.date.max().date())}).")
+    w("Sector = NSE industry. For every stock, 'peers' are the OTHER genuinely traded stocks of the same sector that day. "
+      "'Aligned peer move' = average peer move in the direction of the stock's own move (positive = the sector moved the same way).")
+    rows = []
+    for tier in (25, 50, 100):
+        x = pn[pn.med_tv >= tier]
+        lab = x[x.sector.notna()]
+        u = _sector_frame(pn, tier)
+        rows.append({"median traded a day": f"Rs {tier} crore+", "stocks a day": len(x) / days, "with a sector label": len(lab) / days,
+                     "in a sector with 5+ stocks": len(u) / days, "sectors": lab.sector.nunique(),
+                     "liquid stocks per sector": (u.n_sec.mean() if len(u) else np.nan)})
+    w("\n30) How many stocks pass the genuine-trading test (at least 10,000 trades a day, price Rs 50+, not at a price limit)?")
+    w(pd.DataFrame(rows).round(1).to_string(index=False))
+
+    tier = CFG["sector_min_median_turnover_cr"]
+    u = _sector_frame(pn, tier)
+    if u.empty or u.n_ret.notna().sum() < 500:
+        w("\nNot enough sector-labelled data for the tests (is the sector list available?).")
+        txt = "\n".join(L)
+        (OUT / "sector_report.txt").write_text(txt, encoding="utf-8")
+        write_evaluation()
+        return txt
+
+    def line(t):
+        t = t[t.n_ret.notna()]
+        if not len(t):
+            return None
+        return {"stock-days": len(t), "per day": len(t) / days, "next day closed 4%+ away (%)": (t.n_ret.abs() >= 4).mean() * 100,
+                "6%+ (%)": (t.n_ret.abs() >= 6).mean() * 100, "8%+ (%)": (t.n_ret.abs() >= 8).mean() * 100,
+                "avg day range (%)": t.n_range.mean(), "kept the same direction (%)": (t.d_n_ret > 0).mean() * 100,
+                "avg close vs prev close, in that direction (%)": t.d_n_ret.mean(), "avg open-to-close, in that direction (%)": t.d_oc.mean()}
+
+    mv = u[(u.absret >= 4) & ~u.atlim & u.n_ret.notna()]
+    w(f"\n31) Does it matter what the sector did? Liquid stocks (Rs {tier} crore+) that moved 4%+ today ({len(mv)} cases). Next day, by what their sector peers did today")
+    b = pd.cut(mv.aligned, [-99, -0.5, 0.5, 1.5, 99], labels=["peers moved the OPPOSITE way", "peers flat", "peers moved the same way, mildly", "peers moved the same way, strongly"])
+    rows = [dict(group=str(k), **line(g)) for k, g in mv.groupby(b, observed=True) if len(g) >= 20]
+    w(pd.DataFrame(rows).round(2).to_string(index=False))
+    b = pd.cut(mv.share_same, [-0.01, 0.25, 0.5, 0.75, 1.01], labels=["under 25% of peers moved the same way", "25 to 50%", "50 to 75%", "75%+"])
+    w("   ... by the share of sector peers that moved 1%+ the same way")
+    rows = [dict(group=str(k), **line(g)) for k, g in mv.groupby(b, observed=True) if len(g) >= 20]
+    w(pd.DataFrame(rows).round(2).to_string(index=False))
+    al = u[(u.absret >= 1) & u.n_ret.notna()]
+    w(f"   Comparison, all stocks that moved 1%+ today ({len(al)} cases): " +
+      ", ".join(f"{k} {v:.2f}" for k, v in (line(al) or {}).items() if k in ("next day closed 4%+ away (%)", "avg day range (%)", "kept the same direction (%)")))
+
+    sd = u.assign(nrc=u.n_ret.clip(-15, 15)).assign(nabs=lambda x: x.nrc.abs(), big4=lambda x: (x.n_ret.abs() >= 4).astype(float).where(x.n_ret.notna()))
+    sd = sd.groupby(["date", "sector"]).agg(n=("rc", "size"), sec_ret=("rc", "mean"), nxt=("nrc", "mean"), nabs=("nabs", "mean"),
+                                            big=("big4", "mean"), rng=("n_range", "mean")).reset_index()
+    sd = sd[(sd.n >= 6) & sd.nxt.notna()]
+    sd["rk"] = sd.groupby("date").sec_ret.transform(lambda x: x.abs().rank(ascending=False, method="first"))
+    sd["cont"] = sd.nxt * np.sign(sd.sec_ret)
+    rows = []
+    for lab, m in (("top 3 sectors by size of today's move", sd.rk <= 3), ("all other sectors", sd.rk > 3),
+                   ("sector moved 1.5%+ (either way)", sd.sec_ret.abs() >= 1.5), ("sector moved less than 0.5%", sd.sec_ret.abs() < 0.5)):
+        x = sd[m]
+        rows.append({"sector-days": lab, "cases": len(x), "avg stock move next day (%)": x.nabs.mean(), "stocks closing 4%+ away (%)": x.big.mean() * 100,
+                     "avg day range (%)": x.rng.mean(), "sector kept going (%)": (x.cont > 0).mean() * 100, "avg sector move in that direction (%)": x.cont.mean()})
+    w("\n32) Do hot sectors stay hot? Sectors with 6+ genuinely traded stocks, next day")
+    w(pd.DataFrame(rows).round(2).to_string(index=False))
+
+    uu = u.dropna(subset=["avg_range_pct", "vol_ratio", "range_ratio"]).copy()
+    allr = line(uu)
+    rows = [dict(list="all genuinely traded stocks", **allr)]
+    g = uu.groupby("date")
+    base_s = (2 * g.avg_range_pct.rank(pct=True) + g.vol_ratio.rank(pct=True) + g.range_ratio.rank(pct=True)) / 4 * 100
+    mvall = uu[(uu.absret >= 3) & ~uu.atlim]
+    gm = mvall.groupby("date")
+    mv_s = (2 * gm.avg_range_pct.rank(pct=True) + gm.vol_ratio.rank(pct=True) + gm.range_ratio.rank(pct=True)) / 4 * 100
+    cands = {"new: sector-confirmed movers": (_cand(uu), None), "new, strong sector move only": (_cand(uu)[lambda x: (x.aligned >= 1.5) & (x.share_same >= 0.5)], None)}
+    best_new = None
+    for top in (10, 20):
+        t = _top_per_day(uu, base_s.reindex(uu.index), top)
+        rows.append({"list": f"top {top}: usual volatility + surge (no sector check)", **line(t)})
+        t = _top_per_day(mvall, mv_s, top)
+        rows.append({"list": f"top {top}: movers of 3%+ today, same ranking, no sector check", **line(t)})
+        for nm, (c, _) in cands.items():
+            if len(c):
+                t = _top_per_day(c, _sector_score(c), top)
+                r_ = line(t)
+                if r_:
+                    rows.append({"list": f"top {top}: {nm}", **r_})
+                    if nm.startswith("new: ") and top == 20:
+                        best_new = t
+    w(f"\n33) Which list finds tomorrow's movers? Top 10 and top 20 each day (Rs {tier} crore+ stocks; the first row is the comparison)")
+    t33 = pd.DataFrame(rows)
+    t33["lift 4%+"] = t33["next day closed 4%+ away (%)"] / max(allr["next day closed 4%+ away (%)"], 1e-9)
+    w(t33.round(2).to_string(index=False))
+
+    rows = []
+    for tr in (25, 50, 100):
+        ut = _sector_frame(pn, tr).dropna(subset=["avg_range_pct", "vol_ratio", "range_ratio"])
+        c = _cand(ut)
+        if len(c):
+            t = _top_per_day(c, _sector_score(c), 20)
+            r_ = line(t)
+            a_ = line(ut)
+            if r_ and a_:
+                rows.append({"median traded a day": f"Rs {tr} crore+", "picks a day": r_["per day"], "picks: 4%+ away (%)": r_["next day closed 4%+ away (%)"],
+                             "all: 4%+ away (%)": a_["next day closed 4%+ away (%)"], "lift": r_["next day closed 4%+ away (%)"] / max(a_["next day closed 4%+ away (%)"], 1e-9),
+                             "picks: 8%+ (%)": r_["8%+ (%)"], "all: 8%+ (%)": a_["8%+ (%)"], "kept direction (%)": r_["kept the same direction (%)"]})
+    w("\n33b) The new top 20 at different liquidity levels")
+    w(pd.DataFrame(rows).round(2).to_string(index=False))
+
+    if best_new is not None and len(best_new):
+        qa = pd.PeriodIndex(best_new.date, freq="Q").astype(str)
+        qb = pd.PeriodIndex(uu.date, freq="Q").astype(str)
+        tb = pd.DataFrame({"picks: 4%+ away (%)": best_new.groupby(qa).n_ret.apply(lambda v: (v.abs() >= 4).mean() * 100),
+                           "all: 4%+ away (%)": uu.groupby(qb).n_ret.apply(lambda v: (v.abs() >= 4).mean() * 100),
+                           "kept direction (%)": best_new.groupby(qa).d_n_ret.apply(lambda v: (v > 0).mean() * 100),
+                           "avg in direction (%)": best_new.groupby(qa).d_n_ret.mean(), "stock-days": best_new.groupby(qa).size()}).round(2)
+        tb["lift"] = (tb.iloc[:, 0] / tb.iloc[:, 1]).round(1)
+        w("\n34) Is the new top 20 steady by quarter?")
+        w(tb.to_string())
+    w("\n   For learning only. 'Kept the same direction' = the stock closed next day further in the direction it moved today (about 50% would be a coin flip). "
+      "Stocks of one sector move together, so the real number of independent cases is smaller than it looks.")
+    txt = "\n".join(L)
+    OUT.mkdir(exist_ok=True)
+    (OUT / "sector_report.txt").write_text(txt, encoding="utf-8")
+    write_evaluation()
+    print(txt.split("\n")[0][:140])
+    return txt
+
+
 def ensure_rules(P, dates):
     """When the scoring rules change, rebuild the last 60 saved lists once so History matches the new rules."""
     f = OUT / "rules.txt"
@@ -1827,6 +2116,12 @@ def nightly(P, dates):
     ensure_rules(P, dates)
     latest = save_scan(P, asof, B)
     fill_outcomes(P, dates)
+    pn = None
+    try:
+        pn = _sec_panel(P)
+        latest.update(sector_pick(pn, asof))
+    except Exception as e:
+        print("Sector picks skipped:", str(e)[:120])
     (OUT / "latest.json").write_text(json.dumps(latest, indent=1))
     (OUT / "breadth.json").write_text(json.dumps([
         {"date": str(ix.date()), "above": int(r.above), "below": int(r.below), "pct": round(float(r.pct), 1)}
@@ -1851,6 +2146,11 @@ def nightly(P, dates):
         bigmoves(P, dates)
     except Exception as e:
         print("Big moves study skipped:", str(e)[:120])
+    try:
+        if pn is not None:
+            sector_study(pn, dates)
+    except Exception as e:
+        print("Sector study skipped:", str(e)[:120])
     try:
         fade_update()
     except Exception as e:
@@ -2111,6 +2411,7 @@ if __name__ == "__main__":
     ap.add_argument("--close", choices=["last", "official"], default="last",
                     help="which closing price to use: last traded price (default) or NSE official close")
     ap.add_argument("--backfill", type=int, default=0, help="save movers lists for the last N past days (fills History)")
+    ap.add_argument("--sectors", action="store_true", help="sector picks: today's list and the study of sector-confirmed movers")
     ap.add_argument("--bigmoves", action="store_true", help="research: stocks that move 8% to 20% in one day, how often and what comes before")
     ap.add_argument("--vwap", action="store_true", help="VWAP stretch test with real 1-minute prices")
     ap.add_argument("--orb", action="store_true", help="opening range breakout test with real 1-minute prices")
@@ -2141,7 +2442,13 @@ if __name__ == "__main__":
     P = prep(data)
     dates = sorted(data["date"].dt.date.unique())
     load_sectors(fetch=not a.offline)
-    if a.bigmoves:
+    if a.sectors:
+        _pn = _sec_panel(P)
+        r_ = sector_pick(_pn, dates[-1])
+        for x in r_["sector_picks"]:
+            print(f"  {x['symbol']:<12} {x['sector'][:26]:<26} {x['today_ret']:+5.1f}%  {x['peer_txt']}")
+        sector_study(_pn, dates)
+    elif a.bigmoves:
         bigmoves(P, dates)
     elif a.vwap:
         vwap_update()
