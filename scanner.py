@@ -700,6 +700,64 @@ def _nifty_rule_by_quarter(bd, ng, thr=-0.5, cost=0.1):
                                                     "net of cost (%)": y.oc.mean() - cost})).round(2)
 
 
+def _bounce_card_stats(bd, ng, exit_tb=None, cost=0.1):
+    """Numbers behind the dashboard's 9:15 card: stocks that gapped down 2%+, by how far the Nifty opened below its previous close."""
+    x = bd[bd.gap <= -2].copy()
+    x["ngap"] = x.outday.map(ng)
+    x = x.dropna(subset=["ngap"])
+    if len(x) < 100:
+        return None
+
+    def block(y):
+        if not len(y):
+            return None
+        dm = y.groupby("outday").oc.mean()
+        top3 = dm.sort_values(ascending=False).index[:3]
+        rest = y[~y.outday.isin(top3)]
+        return {"n": int(len(y)), "days": int(y.outday.nunique()), "avg": round(float(y.oc.mean()), 2),
+                "up": round(float((y.oc > 0).mean() * 100), 1), "net": round(float(y.oc.mean() - cost), 2),
+                "day_avg": round(float(dm.mean()), 2), "days_pos": round(float((dm > 0).mean() * 100), 0),
+                "net_ex3": round(float(rest.oc.mean() - cost), 2) if len(rest) else None}
+    rows = []
+    for thr in (-0.25, -0.5, -0.75, -1.0, -1.5):
+        b = block(x[x.ngap <= thr])
+        if b:
+            rows.append(dict(b, thr=thr))
+    out = {"rows": rows, "flat": block(x[x.ngap.abs() < 0.25]), "up": block(x[x.ngap >= 0.25]),
+           "mild": block(x[(x.ngap > -0.25) & (x.ngap < 0.25)])}
+    xs = x[x.ngap <= -0.5]
+    gb = []
+    for lab, lo, hi in (("2% to 3%", -3, -2), ("3% to 5%", -5, -3), ("5% or more", -99, -5)):
+        b = block(xs[(xs.gap > lo) & (xs.gap <= hi)]) if lo > -99 else block(xs[xs.gap <= hi])
+        if b:
+            gb.append(dict(b, lab=lab, lo=lo, hi=hi))
+    out["by_gap"] = gb
+    q = []
+    if len(xs):
+        qs = pd.PeriodIndex(pd.to_datetime(xs.outday), freq="Q").astype(str)
+        for k, y in xs.groupby(qs):
+            b = block(y)
+            q.append(dict(b, q=k))
+    out["quarters"] = q
+    alld = sorted(set(bd.outday))
+    if len(alld) > 40:
+        nd = pd.Series({d: ng.get(d) for d in alld}).dropna()
+        months = max(len(nd) / 21.0, 1)
+        out["days_per_month"] = round(float((nd <= -0.5).sum() / months), 1)
+        out["days_per_month_025"] = round(float((nd <= -0.25).sum() / months), 1)
+        out["period"] = f"{alld[0]} to {alld[-1]}"
+    if exit_tb is not None and len(exit_tb):
+        ex = []
+        for _, r in exit_tb.iterrows():
+            if str(r["stop %"]) == "none":
+                ex.append({"stop": "No stop, sell at the close", "avg": round(float(r["avg % net"]), 2), "win": round(float(r["win %"]), 0), "stopped": None})
+            elif r["target %"] == 6:
+                ex.append({"stop": f"Stop {r['stop %']}% below the open, then sell at the close", "avg": round(float(r["avg % net"]), 2),
+                           "win": round(float(r["win %"]), 0), "stopped": round(float(r["stopped %"]), 0)})
+        out["exits"] = ex
+    return out
+
+
 def _gap_stats(rows):
     """Open-to-close results by size of the opening gap (feeds the dashboard's Gap lookup)."""
     x = pd.DataFrame(rows)
@@ -878,6 +936,12 @@ def scorecard(P, dates, n=60, quiet=False):
         w("   " + head)
         w(tb.round(2).to_string(index=False))
     ng = _nifty_gap_by_day()
+    bounce_stats = None
+    if ng is not None and len(gdm) >= 100:
+        try:
+            bounce_stats = _bounce_card_stats(bd, ng, _daily_exit_table(gdm)[1])
+        except Exception as e:
+            print("Bounce card numbers skipped:", str(e)[:100])
     if ng is not None and len(gdm) >= 100:
         tb = _nifty_rule_table(bd, ng)
         if len(tb):
@@ -903,6 +967,8 @@ def scorecard(P, dates, n=60, quiet=False):
                    "list_rates_10": _rates(top10s["selected"]), "list_rates": _rates(per["selected"]),
                    "universe_rates": _rates(base), "asof": ds[-1], "sc_version": SCORECARD_VERSION,
                    "source": f"scorecard of {len(sizes)} past lists, liquid universe"})
+        if bounce_stats:
+            st["bounce"] = bounce_stats
         f.write_text(json.dumps(st, indent=1))
     t10 = tab[sel_name]["closed 4%+ away (%)"]
     print(txt if not quiet else txt.split("\n")[0] + f" Top 10 closed 4%+ away: {t10:.1f}% vs {b4:.1f}% for all.")
@@ -915,7 +981,7 @@ FADE_STOPS = (1.0, 1.5, 2.0)
 
 def write_evaluation():
     """evaluation.txt = scorecard + fade test (this is what the run page shows)."""
-    parts = [(OUT / n).read_text(encoding="utf-8") for n in ("scorecard.txt", "fade_report.txt", "bounce_report.txt", "orb_report.txt", "vwap_report.txt", "index_gap_report.txt") if (OUT / n).exists()]
+    parts = [(OUT / n).read_text(encoding="utf-8") for n in ("scorecard.txt", "fade_report.txt", "bounce_report.txt", "orb_report.txt", "vwap_report.txt", "bigmoves_report.txt", "index_gap_report.txt") if (OUT / n).exists()]
     (OUT / "evaluation.txt").write_text("\n\n".join(parts), encoding="utf-8")
 
 
@@ -1546,6 +1612,203 @@ SCORECARD_VERSION = "13"  # change this when the scorecard gets new sections, so
 RULES = "movers-v5: Nifty 500, median traded value Rs 100 crore, score volatility+surge, max 3 per sector"
 
 
+def _bm_panel(P):
+    """One table with every Nifty 500 stock-day: today's move, features known at the close, and the next day's result."""
+    frames = []
+    use_list = len(SECTORS) >= 300
+    for sym, a in P.items():
+        if len(a["c"]) < 150 or any(w in sym for w in CFG["exclude_words"]) or (use_list and sym not in SECTORS):
+            continue
+        d = pd.DataFrame({k: a[k] for k in ("o", "h", "l", "c", "v", "tv", "pc", "nt")})
+        pc = d.pc.where(d.pc > 0, d.c.shift(1))
+        ret = ((d.c / pc - 1) * 100).where(lambda x: x.abs() <= 45)
+        rng = d.h - d.l
+        avg_rng = rng.rolling(20).mean()
+        f = pd.DataFrame({"symbol": sym, "date": pd.to_datetime(a["date"])})
+        f["ret"] = ret
+        f["gap"] = (d.o / pc - 1) * 100
+        f["oc"] = (d.c / d.o - 1) * 100
+        f["oh"] = (d.h / d.o - 1) * 100
+        f["ol"] = (d.l / d.o - 1) * 100
+        f["closepos"] = np.where(rng > 0, (d.c - d.l) / rng.where(rng > 0), np.nan)
+        f["med_tv"] = d.tv.rolling(CFG["median_days"], min_periods=40).median()
+        f["trades"] = d.nt.rolling(20, min_periods=10).mean()
+        f["avg_range_pct"] = avg_rng / d.c * 100
+        f["vol_ratio"] = d.v / d.v.rolling(20).mean().shift(1)
+        f["range_ratio"] = rng / avg_rng
+        f["tight6"] = (d.h.rolling(6).max() - d.l.rolling(6).min()) / d.c * 100
+        h52 = d.h.rolling(250, min_periods=120).max()
+        f["dist52"] = (h52 - d.c) / h52 * 100
+        f["ret20"] = d.c.pct_change(20) * 100
+        f["big60"] = (ret.abs() >= 5).rolling(60, min_periods=40).sum()
+        near = ((ret.abs() - 5).abs() <= 0.35) | ((ret.abs() - 10).abs() <= 0.35) | ((ret.abs() - 20).abs() <= 0.35)
+        f["atlim"] = near & (((ret > 0) & (d.c >= d.h * 0.9995)) | ((ret < 0) & (d.c <= d.l * 1.0005)))
+        ok = (d.c >= CFG["min_price"]) & (f.avg_range_pct >= CFG["min_avg_range_pct"]) & ((f.trades >= CFG["min_trades"]) | f.trades.isna())
+        f["ok_prev"] = ok.shift(1).fillna(False).astype(bool)
+        f["tv_prev"] = f.med_tv.shift(1)
+        f["liquid"] = (ok & (f.med_tv >= CFG["min_median_turnover_cr"])).astype(bool)
+        f["liq_prev"] = f.liquid.shift(1).fillna(False).astype(bool)
+        f["n_ret"], f["n_gap"], f["n_oc"] = f.ret.shift(-1), f.gap.shift(-1), f.oc.shift(-1)
+        f["n_range"] = ((d.h - d.l) / d.o * 100).shift(-1)
+        frames.append(f)
+    return pd.concat(frames, ignore_index=True)
+
+
+def bigmoves(P, dates, n=400):
+    """Research: liquid stocks that move 8%, 10%, 15% or up to a price limit in ONE day. How often, can you catch them, what came before?"""
+    pn = _bm_panel(P)
+    first = pd.Timestamp(dates[-n]) if len(dates) >= n else pd.Timestamp(dates[0])
+    pn = pn[pn.date >= first]
+    days = pn.date.nunique()
+    months = max(days / 21.0, 1)
+    ev = pn[pn.liq_prev & pn.ret.notna()]
+    L = []
+    w = L.append
+    w(f"BIG MOVES STUDY: Nifty 500 stocks that were liquid the day before (median Rs {CFG['min_median_turnover_cr']:.0f} crore or more traded a day), "
+      f"{days} trading days ({str(pn.date.min().date())} to {str(pn.date.max().date())}), about {len(ev) // max(days, 1)} stocks a day.")
+    w("'Move' = closing price vs the previous close. Up and down are counted separately.")
+
+    rows = []
+    for t in (6, 8, 10, 12, 15):
+        up, dn = ev.ret >= t, ev.ret <= -t
+        rows.append({"move": f"{t}%+", "up, per month": up.sum() / months, "down, per month": dn.sum() / months,
+                     "up, per day": up.sum() / days, "different stocks (up)": ev[up].symbol.nunique(), "different stocks (down)": ev[dn].symbol.nunique()})
+    lim = ev[ev.atlim]
+    rows.append({"move": "closed at a 5/10/20% price limit", "up, per month": (lim.ret > 0).sum() / months, "down, per month": (lim.ret < 0).sum() / months,
+                 "up, per day": (lim.ret > 0).sum() / days, "different stocks (up)": lim[lim.ret > 0].symbol.nunique(),
+                 "different stocks (down)": lim[lim.ret < 0].symbol.nunique()})
+    w("\n23) How often does a liquid stock move this much in one day?")
+    w(pd.DataFrame(rows).round(2).to_string(index=False))
+    rows = []
+    for tier in (40, 100, 300):
+        e = pn[pn.ok_prev & (pn.tv_prev >= tier) & pn.ret.notna()]
+        rows.append({"traded a day (median)": f"Rs {tier} crore+", "stocks a day": len(e) / max(days, 1),
+                     "8%+ up, per month": (e.ret >= 8).sum() / months, "8%+ down, per month": (e.ret <= -8).sum() / months,
+                     "10%+ up, per month": (e.ret >= 10).sum() / months, "price limit, up, per month": ((e.ret > 0) & e.atlim).sum() / months})
+    w("\n23b) The same by how liquid the stock is (more liquid = fewer big moves)")
+    w(pd.DataFrame(rows).round(2).to_string(index=False))
+
+    def dirx(x, s):
+        x = x.copy()
+        x["gap_d"], x["oc_d"] = x.gap * s, x.oc * s
+        x["best_d"] = x.oh if s > 0 else -x.ol
+        x["strong"] = (x.closepos >= 0.8) if s > 0 else (x.closepos <= 0.2)
+        return x
+    for s, nm in ((1, "UP"), (-1, "DOWN")):
+        x = dirx(ev[ev.ret * s >= 8], s)
+        if len(x) < 20:
+            continue
+        b = pd.cut(x.gap_d, [-99, 0, 3, 6, 99], labels=["opened against the move", "gap 0 to 3%", "gap 3 to 6%", "gap 6%+"])
+        g = x.groupby(b, observed=True).agg(cases=("ret", "count"), avg_gap=("gap_d", "mean"), open_to_close=("oc_d", "mean"),
+                                            best_after_open=("best_d", "mean"), strong=("strong", "mean"))
+        g.insert(0, "share of events (%)", g.cases / g.cases.sum() * 100)
+        g["strong"] = g.strong * 100
+        g = g.rename(columns={"strong": "closed near the day's extreme (%)"})
+        w(f"\n24) Can you catch an 8%+ {nm} day? {len(x)} events, by how the stock OPENED (numbers are in the direction of the move)")
+        w(g.round(2).to_string())
+    w("   'open_to_close' is what a buyer (seller) at the official open captured. 'best_after_open' is the best point reached after the open.")
+
+    for s, nm in ((1, "UP"), (-1, "DOWN")):
+        x = dirx(ev[(ev.gap * s >= 2)], s)
+        if len(x) < 50:
+            continue
+        b = pd.cut(x.gap_d, [2, 3, 5, 8, 100], labels=["gap 2 to 3%", "gap 3 to 5%", "gap 5 to 8%", "gap 8%+"], right=False)
+        g = x.groupby(b, observed=True).agg(cases=("ret", "count"), c8=("ret", lambda v: (v * s >= 8).mean() * 100), c10=("ret", lambda v: (v * s >= 10).mean() * 100),
+                                            open_to_close=("oc_d", "mean"), oc3=("oc_d", lambda v: (v >= 3).mean() * 100), oc_m3=("oc_d", lambda v: (v <= -3).mean() * 100),
+                                            best_after_open=("best_d", "mean"))
+        g = g.rename(columns={"c8": "ended 8%+ away (%)", "c10": "ended 10%+ away (%)", "oc3": "open-to-close +3% or more (%)", "oc_m3": "open-to-close -3% or worse (%)"})
+        w(f"\n25) What happens after a gap {nm}? (all liquid stocks that opened 2%+ {'above' if s > 0 else 'below'} the previous close; numbers in the direction of the gap)")
+        w(g.round(2).to_string())
+
+    u = pn[pn.liquid & pn.n_ret.notna()].copy()
+    feats = [("big60", "days with a 5%+ move in the last 60"), ("avg_range_pct", "usual daily range (%)"), ("vol_ratio", "volume vs 20-day average"),
+             ("range_ratio", "today's range vs usual"), ("ret", "today's move (%)"), ("ret20", "20-day move (%)"),
+             ("dist52", "distance below the 52-week high (%)"), ("tight6", "6-day range (%)")]
+    base8, baseu, based = (u.n_ret.abs() >= 8).mean() * 100, (u.n_ret >= 8).mean() * 100, (u.n_ret <= -8).mean() * 100
+    w(f"\n26) What came before? Next-day 8%+ move by group of each feature, measured at the close. All liquid stocks: {base8:.2f}% of stock-days move 8%+ "
+      f"(up {baseu:.2f}%, down {based:.2f}%)")
+    rows = []
+    for ft, lab in feats:
+        x = u.dropna(subset=[ft])
+        try:
+            q = pd.qcut(x[ft], 5, labels=False, duplicates="drop")
+        except ValueError:
+            continue
+        for k in sorted(q.unique()):
+            y = x[q == k]
+            rows.append({"feature": lab, "group (0 low, 4 high)": int(k), "feature avg": y[ft].mean(), "next-day 8%+ (%)": (y.n_ret.abs() >= 8).mean() * 100,
+                         "up 8%+ (%)": (y.n_ret >= 8).mean() * 100, "down 8%+ (%)": (y.n_ret <= -8).mean() * 100, "lift": (y.n_ret.abs() >= 8).mean() * 100 / max(base8, 1e-9)})
+    w(pd.DataFrame(rows).round(2).to_string(index=False))
+
+    uu = u.dropna(subset=["vol_ratio", "range_ratio", "big60", "avg_range_pct", "ret", "ret20", "dist52"]).copy()
+    uu["absret"] = uu.ret.abs()
+    g = uu.groupby("date")
+    rk = {c: g[c].rank(pct=True) for c in ("avg_range_pct", "vol_ratio", "range_ratio", "absret", "big60", "ret20")}
+    rk["near52"] = g["dist52"].rank(pct=True, ascending=False)
+    scores = {"volatility+surge (the current list)": (2 * rk["avg_range_pct"] + rk["vol_ratio"] + rk["range_ratio"]) / 4,
+              "surge (volume + range today)": (rk["vol_ratio"] + rk["range_ratio"]) / 2,
+              "big mover today + volume": (rk["absret"] + rk["vol_ratio"]) / 2,
+              "jumpy (many 5%+ days lately)": rk["big60"],
+              "jumpy + surge": (2 * rk["big60"] + rk["vol_ratio"] + rk["range_ratio"]) / 4,
+              "jumpy + big mover + volume": (2 * rk["big60"] + rk["absret"] + rk["vol_ratio"]) / 4,
+              "breakout (20-day gain, near 52-week high, volume)": (rk["ret20"] + rk["near52"] + rk["vol_ratio"]) / 3}
+    nabs = uu.n_ret.abs()
+    rows = [{"list": "all liquid stocks", "stock-days": len(uu), "8%+ away (%)": (nabs >= 8).mean() * 100, "up 8%+ (%)": (uu.n_ret >= 8).mean() * 100,
+             "down 8%+ (%)": (uu.n_ret <= -8).mean() * 100, "10%+ away (%)": (nabs >= 10).mean() * 100, "average move (%)": nabs.mean(), "lift 8%+": 1.0}]
+    best = None
+    for nm, sc in scores.items():
+        uu["_s"] = sc
+        uu["_r"] = uu.groupby("date")["_s"].rank(ascending=False, method="first")
+        for top in (10, 20):
+            t = uu[uu._r <= top]
+            hit = (t.n_ret.abs() >= 8).mean() * 100
+            rows.append({"list": f"top {top}: {nm}", "stock-days": len(t), "8%+ away (%)": hit, "up 8%+ (%)": (t.n_ret >= 8).mean() * 100,
+                         "down 8%+ (%)": (t.n_ret <= -8).mean() * 100, "10%+ away (%)": (t.n_ret.abs() >= 10).mean() * 100,
+                         "average move (%)": t.n_ret.abs().mean(), "lift 8%+": hit / max(base8, 1e-9)})
+            if top == 20 and (best is None or hit > best[0]):
+                best = (hit, nm, sc.copy())
+    w("\n27) Which list finds tomorrow's 8%+ movers best? Top 10 and top 20 of each day (all liquid stocks as the comparison)")
+    w(pd.DataFrame(rows).round(2).to_string(index=False))
+    if best:
+        uu["_s"] = best[2]
+        uu["_r"] = uu.groupby("date")["_s"].rank(ascending=False, method="first")
+        t = uu[uu._r <= 20]
+        qa = pd.PeriodIndex(t.date, freq="Q").astype(str)
+        qb = pd.PeriodIndex(uu.date, freq="Q").astype(str)
+        tb = pd.DataFrame({"top 20: 8%+ away (%)": t.groupby(qa).n_ret.apply(lambda v: (v.abs() >= 8).mean() * 100),
+                           "all liquid: 8%+ away (%)": uu.groupby(qb).n_ret.apply(lambda v: (v.abs() >= 8).mean() * 100),
+                           "stock-days in top 20": t.groupby(qa).size()}).round(2)
+        tb["lift"] = (tb.iloc[:, 0] / tb.iloc[:, 1]).round(1)
+        w(f"\n27b) Is the best list ('{best[1]}', top 20) steady by quarter?")
+        w(tb.to_string())
+
+    w("\n28) When do 8%+ days happen? Number of liquid stocks with an 8%+ move, by month (results seasons show up as peaks)")
+    e8 = ev[ev.ret.abs() >= 8]
+    mt = pd.DataFrame({"up": e8[e8.ret > 0].groupby(e8[e8.ret > 0].date.dt.to_period("M")).size(),
+                       "down": e8[e8.ret < 0].groupby(e8[e8.ret < 0].date.dt.to_period("M")).size()}).fillna(0).astype(int)
+    mt["trading days"] = pn.groupby(pn.date.dt.to_period("M")).date.nunique()
+    mt["per day"] = ((mt.up + mt.down) / mt["trading days"]).round(2)
+    w(mt.to_string())
+
+    for s, nm in ((1, "UP"), (-1, "DOWN")):
+        x = u[(u.ret * s >= 8)]
+        if len(x) < 30:
+            continue
+        w(f"\n29) The day AFTER an 8%+ {nm} day (liquid stocks, {len(x)} cases): does it keep going? Numbers in the direction of the first move")
+        w(pd.DataFrame({"cases": [len(x)], "next-day gap": [(x.n_gap * s).mean()], "next-day open-to-close": [(x.n_oc * s).mean()],
+                        "next day closes further in the same direction (%)": [((x.n_ret * s) > 0).mean() * 100],
+                        "next day another 8%+ (%)": [((x.n_ret * s) >= 8).mean() * 100],
+                        "next day gives back 4%+ (%)": [((x.n_ret * s) <= -4).mean() * 100]}).round(2).to_string(index=False))
+    w("\n   For learning only. Direction is not predicted by these lists. Stocks that make big moves often do so on company news (results, orders, rumours), which no price list can see. "
+      "Samples of big moves are small, so treat all numbers as a first look.")
+    txt = "\n".join(L)
+    OUT.mkdir(exist_ok=True)
+    (OUT / "bigmoves_report.txt").write_text(txt, encoding="utf-8")
+    write_evaluation()
+    print(txt.split("\n")[0][:140])
+    return txt
+
+
 def ensure_rules(P, dates):
     """When the scoring rules change, rebuild the last 60 saved lists once so History matches the new rules."""
     f = OUT / "rules.txt"
@@ -1584,6 +1847,10 @@ def nightly(P, dates):
             scorecard(P, dates, 400, quiet=True)
     except Exception as e:
         print("Scorecard skipped:", e)
+    try:
+        bigmoves(P, dates)
+    except Exception as e:
+        print("Big moves study skipped:", str(e)[:120])
     try:
         fade_update()
     except Exception as e:
@@ -1844,6 +2111,7 @@ if __name__ == "__main__":
     ap.add_argument("--close", choices=["last", "official"], default="last",
                     help="which closing price to use: last traded price (default) or NSE official close")
     ap.add_argument("--backfill", type=int, default=0, help="save movers lists for the last N past days (fills History)")
+    ap.add_argument("--bigmoves", action="store_true", help="research: stocks that move 8% to 20% in one day, how often and what comes before")
     ap.add_argument("--vwap", action="store_true", help="VWAP stretch test with real 1-minute prices")
     ap.add_argument("--orb", action="store_true", help="opening range breakout test with real 1-minute prices")
     ap.add_argument("--index", action="store_true", help="index gap test with many years of daily data")
@@ -1873,7 +2141,9 @@ if __name__ == "__main__":
     P = prep(data)
     dates = sorted(data["date"].dt.date.unique())
     load_sectors(fetch=not a.offline)
-    if a.vwap:
+    if a.bigmoves:
+        bigmoves(P, dates)
+    elif a.vwap:
         vwap_update()
     elif a.orb:
         orb_update()
