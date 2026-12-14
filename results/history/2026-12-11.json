@@ -412,5 +412,170 @@
    "score": 70.95
   }
  ],
- "outcomes": null
+ "outcomes": {
+  "next_date": "2026-12-14",
+  "ref": "pc",
+  "rows": {
+   "SWIGGY": {
+    "gap": 0.81,
+    "oc": -6.75,
+    "cc": -5.99,
+    "range_pct": 9.69,
+    "up": 1.84,
+    "down": -7.93
+   },
+   "PATANJALI": {
+    "gap": 4.65,
+    "oc": 1.42,
+    "cc": 6.13,
+    "range_pct": 6.7,
+    "up": 8.67,
+    "down": 1.65
+   },
+   "KARURVYSYA": {
+    "gap": 1.0,
+    "oc": -3.8,
+    "cc": -2.84,
+    "range_pct": 4.83,
+    "up": 1.26,
+    "down": -3.62
+   },
+   "CHENNPETRO": {
+    "gap": 0.02,
+    "oc": -3.92,
+    "cc": -3.91,
+    "range_pct": 4.58,
+    "up": 0.02,
+    "down": -4.56
+   },
+   "KALYANKJIL": {
+    "gap": 0.52,
+    "oc": -0.58,
+    "cc": -0.06,
+    "range_pct": 2.24,
+    "up": 1.25,
+    "down": -1.0
+   },
+   "PFOCUS": {
+    "gap": 1.13,
+    "oc": -0.63,
+    "cc": 0.5,
+    "range_pct": 3.93,
+    "up": 2.72,
+    "down": -1.25
+   },
+   "DATAPATTNS": {
+    "gap": 0.36,
+    "oc": -1.06,
+    "cc": -0.7,
+    "range_pct": 3.67,
+    "up": 1.32,
+    "down": -2.37
+   },
+   "WELCORP": {
+    "gap": 1.13,
+    "oc": -2.98,
+    "cc": -1.89,
+    "range_pct": 4.19,
+    "up": 1.13,
+    "down": -3.11
+   },
+   "HFCL": {
+    "gap": 1.04,
+    "oc": -3.76,
+    "cc": -2.76,
+    "range_pct": 4.66,
+    "up": 1.67,
+    "down": -3.04
+   },
+   "FORCEMOT": {
+    "gap": 0.89,
+    "oc": 3.26,
+    "cc": 4.18,
+    "range_pct": 4.47,
+    "up": 4.91,
+    "down": 0.41
+   },
+   "CDSL": {
+    "gap": 0.35,
+    "oc": 2.21,
+    "cc": 2.57,
+    "range_pct": 3.77,
+    "up": 3.41,
+    "down": -0.37
+   },
+   "GMRAIRPORT": {
+    "gap": -0.33,
+    "oc": -3.2,
+    "cc": -3.52,
+    "range_pct": 4.32,
+    "up": -0.04,
+    "down": -4.35
+   },
+   "VAML": {
+    "gap": 1.08,
+    "oc": 1.06,
+    "cc": 2.15,
+    "range_pct": 3.55,
+    "up": 3.44,
+    "down": -0.15
+   },
+   "TMPV": {
+    "gap": 0.23,
+    "oc": -1.67,
+    "cc": -1.44,
+    "range_pct": 2.86,
+    "up": 0.69,
+    "down": -2.18
+   },
+   "APARINDS": {
+    "gap": 0.77,
+    "oc": 0.04,
+    "cc": 0.81,
+    "range_pct": 2.14,
+    "up": 1.15,
+    "down": -1.0
+   },
+   "GESHIP": {
+    "gap": 1.33,
+    "oc": 2.74,
+    "cc": 4.11,
+    "range_pct": 3.32,
+    "up": 4.25,
+    "down": 0.89
+   },
+   "CGCL": {
+    "gap": 0.22,
+    "oc": 0.77,
+    "cc": 0.99,
+    "range_pct": 4.1,
+    "up": 2.79,
+    "down": -1.31
+   },
+   "LODHA": {
+    "gap": 0.19,
+    "oc": 4.24,
+    "cc": 4.44,
+    "range_pct": 4.81,
+    "up": 4.44,
+    "down": -0.38
+   },
+   "ADANIGREEN": {
+    "gap": 0.12,
+    "oc": -1.19,
+    "cc": -1.07,
+    "range_pct": 2.98,
+    "up": 1.01,
+    "down": -1.97
+   },
+   "MPHASIS": {
+    "gap": 0.37,
+    "oc": 0.41,
+    "cc": 0.79,
+    "range_pct": 2.9,
+    "up": 2.46,
+    "down": -0.45
+   }
+  }
+ }
 }

@@ -11,7 +11,7 @@
    "lo": -5,
    "hi": -3,
    "n": 393,
-   "avg_oc": 0.79,
+   "avg_oc": 0.8,
    "pos_pct": 64.9
   },
   {
@@ -24,43 +24,43 @@
   {
    "lo": -2,
    "hi": -1,
-   "n": 2952,
-   "avg_oc": 0.08,
-   "pos_pct": 51.9
+   "n": 2953,
+   "avg_oc": 0.07,
+   "pos_pct": 51.8
   },
   {
    "lo": -1,
    "hi": -0.5,
-   "n": 5419,
+   "n": 5399,
    "avg_oc": 0.05,
    "pos_pct": 51.2
   },
   {
    "lo": -0.5,
    "hi": 0.5,
-   "n": 46009,
+   "n": 45985,
    "avg_oc": -0.09,
    "pos_pct": 45.4
   },
   {
    "lo": 0.5,
    "hi": 1,
-   "n": 10081,
+   "n": 10121,
    "avg_oc": -0.06,
    "pos_pct": 44.3
   },
   {
    "lo": 1,
    "hi": 2,
-   "n": 3922,
-   "avg_oc": -0.0,
-   "pos_pct": 47.4
+   "n": 3935,
+   "avg_oc": -0.01,
+   "pos_pct": 47.3
   },
   {
    "lo": 2,
    "hi": 3,
-   "n": 890,
-   "avg_oc": 0.1,
+   "n": 889,
+   "avg_oc": 0.11,
    "pos_pct": 50.8
   },
   {
@@ -103,30 +103,30 @@
   {
    "lo": -1,
    "hi": -0.5,
-   "n": 266,
-   "avg_oc": -0.22,
+   "n": 262,
+   "avg_oc": -0.21,
    "pos_pct": 44.7
   },
   {
    "lo": -0.5,
    "hi": 0.5,
-   "n": 2081,
+   "n": 2078,
    "avg_oc": -0.29,
-   "pos_pct": 42.2
+   "pos_pct": 42.3
   },
   {
    "lo": 0.5,
    "hi": 1,
-   "n": 752,
-   "avg_oc": -0.22,
-   "pos_pct": 43.1
+   "n": 755,
+   "avg_oc": -0.23,
+   "pos_pct": 43.0
   },
   {
    "lo": 1,
    "hi": 2,
-   "n": 404,
-   "avg_oc": -0.2,
-   "pos_pct": 40.8
+   "n": 407,
+   "avg_oc": -0.22,
+   "pos_pct": 40.5
   },
   {
    "lo": 2,
@@ -138,36 +138,36 @@
   {
    "lo": 3,
    "hi": 5,
-   "n": 54,
-   "avg_oc": 0.23,
-   "pos_pct": 48.1
+   "n": 55,
+   "avg_oc": 0.25,
+   "pos_pct": 49.1
   }
  ],
  "list_rates_10": {
-  "cc>=2": 42.15,
-  "cc>=4": 15.75,
-  "cc>=6": 5.97,
+  "cc>=2": 42.18,
+  "cc>=4": 15.78,
+  "cc>=6": 5.95,
   "cc>=8": 2.85,
   "cc>=10": 1.45,
   "cc>=15": 0.45,
-  "range>=5": 27.0,
-  "range>=8": 6.75,
+  "range>=5": 26.95,
+  "range>=8": 6.78,
   "range>=12": 1.52
  },
  "list_rates": {
-  "cc>=2": 37.56,
-  "cc>=4": 12.5,
-  "cc>=6": 4.46,
+  "cc>=2": 37.57,
+  "cc>=4": 12.54,
+  "cc>=6": 4.45,
   "cc>=8": 1.95,
   "cc>=10": 1.01,
   "cc>=15": 0.27,
-  "range>=5": 20.09,
-  "range>=8": 4.45,
+  "range>=5": 20.06,
+  "range>=8": 4.46,
   "range>=12": 0.9
  },
  "universe_rates": {
-  "cc>=2": 24.43,
-  "cc>=4": 5.73,
+  "cc>=2": 24.42,
+  "cc>=4": 5.74,
   "cc>=6": 1.62,
   "cc>=8": 0.58,
   "cc>=10": 0.26,
@@ -177,6 +177,239 @@
   "range>=12": 0.19
  },
  "source": "scorecard of 400 past lists, liquid universe",
- "asof": "2026-12-11",
- "sc_version": "13"
+ "asof": "2026-12-14",
+ "sc_version": "13",
+ "bounce": {
+  "rows": [
+   {
+    "n": 1065,
+    "days": 75,
+    "avg": 1.01,
+    "up": 69.7,
+    "net": 0.91,
+    "day_avg": 0.36,
+    "days_pos": 61.0,
+    "net_ex3": 0.89,
+    "thr": -0.25
+   },
+   {
+    "n": 947,
+    "days": 37,
+    "avg": 1.07,
+    "up": 71.7,
+    "net": 0.97,
+    "day_avg": 0.38,
+    "days_pos": 65.0,
+    "net_ex3": 0.82,
+    "thr": -0.5
+   },
+   {
+    "n": 813,
+    "days": 19,
+    "avg": 1.01,
+    "up": 71.7,
+    "net": 0.91,
+    "day_avg": 0.41,
+    "days_pos": 63.0,
+    "net_ex3": 0.5,
+    "thr": -0.75
+   },
+   {
+    "n": 738,
+    "days": 12,
+    "avg": 1.15,
+    "up": 74.1,
+    "net": 1.05,
+    "day_avg": 0.78,
+    "days_pos": 58.0,
+    "net_ex3": 0.63,
+    "thr": -1.0
+   },
+   {
+    "n": 541,
+    "days": 7,
+    "avg": 1.22,
+    "up": 75.8,
+    "net": 1.12,
+    "day_avg": 1.35,
+    "days_pos": 71.0,
+    "net_ex3": 0.43,
+    "thr": -1.5
+   }
+  ],
+  "flat": {
+   "n": 290,
+   "days": 126,
+   "avg": -0.14,
+   "up": 47.6,
+   "net": -0.24,
+   "day_avg": -0.25,
+   "days_pos": 47.0,
+   "net_ex3": -0.38
+  },
+  "up": {
+   "n": 69,
+   "days": 40,
+   "avg": -0.8,
+   "up": 44.9,
+   "net": -0.9,
+   "day_avg": -0.41,
+   "days_pos": 50.0,
+   "net_ex3": -1.25
+  },
+  "mild": {
+   "n": 290,
+   "days": 126,
+   "avg": -0.14,
+   "up": 47.6,
+   "net": -0.24,
+   "day_avg": -0.25,
+   "days_pos": 47.0,
+   "net_ex3": -0.38
+  },
+  "by_gap": [
+   {
+    "n": 641,
+    "days": 35,
+    "avg": 0.86,
+    "up": 68.6,
+    "net": 0.76,
+    "day_avg": 0.76,
+    "days_pos": 63.0,
+    "net_ex3": 0.58,
+    "lab": "2% to 3%",
+    "lo": -3,
+    "hi": -2
+   },
+   {
+    "n": 256,
+    "days": 29,
+    "avg": 1.46,
+    "up": 77.7,
+    "net": 1.36,
+    "day_avg": -0.29,
+    "days_pos": 55.0,
+    "net_ex3": 1.07,
+    "lab": "3% to 5%",
+    "lo": -5,
+    "hi": -3
+   },
+   {
+    "n": 50,
+    "days": 14,
+    "avg": 1.76,
+    "up": 80.0,
+    "net": 1.66,
+    "day_avg": 1.55,
+    "days_pos": 71.0,
+    "net_ex3": 1.08,
+    "lab": "5% or more",
+    "lo": -99,
+    "hi": -5
+   }
+  ],
+  "quarters": [
+   {
+    "n": 231,
+    "days": 3,
+    "avg": 2.55,
+    "up": 95.7,
+    "net": 2.45,
+    "day_avg": 2.74,
+    "days_pos": 100.0,
+    "net_ex3": null,
+    "q": "2025Q2"
+   },
+   {
+    "n": 20,
+    "days": 1,
+    "avg": 0.53,
+    "up": 55.0,
+    "net": 0.43,
+    "day_avg": 0.53,
+    "days_pos": 100.0,
+    "net_ex3": null,
+    "q": "2025Q3"
+   },
+   {
+    "n": 423,
+    "days": 12,
+    "avg": 0.43,
+    "up": 59.8,
+    "net": 0.33,
+    "day_avg": 0.15,
+    "days_pos": 50.0,
+    "net_ex3": -0.48,
+    "q": "2026Q1"
+   },
+   {
+    "n": 205,
+    "days": 11,
+    "avg": 1.16,
+    "up": 76.6,
+    "net": 1.06,
+    "day_avg": 0.25,
+    "days_pos": 64.0,
+    "net_ex3": -0.89,
+    "q": "2026Q2"
+   },
+   {
+    "n": 42,
+    "days": 7,
+    "avg": -0.55,
+    "up": 47.6,
+    "net": -0.65,
+    "day_avg": -0.09,
+    "days_pos": 57.0,
+    "net_ex3": -1.3,
+    "q": "2026Q3"
+   },
+   {
+    "n": 26,
+    "days": 3,
+    "avg": 0.76,
+    "up": 65.4,
+    "net": 0.66,
+    "day_avg": 0.49,
+    "days_pos": 100.0,
+    "net_ex3": null,
+    "q": "2026Q4"
+   }
+  ],
+  "days_per_month": 2.1,
+  "days_per_month_025": 4.6,
+  "period": "2025-05-05 to 2026-12-14",
+  "exits": [
+   {
+    "stop": "No stop, sell at the close",
+    "avg": 1.02,
+    "win": 71.0,
+    "stopped": null
+   },
+   {
+    "stop": "Stop 1% below the open, then sell at the close",
+    "avg": 0.73,
+    "win": 50.0,
+    "stopped": 47.0
+   },
+   {
+    "stop": "Stop 1.5% below the open, then sell at the close",
+    "avg": 0.82,
+    "win": 59.0,
+    "stopped": 35.0
+   },
+   {
+    "stop": "Stop 2% below the open, then sell at the close",
+    "avg": 0.91,
+    "win": 65.0,
+    "stopped": 26.0
+   },
+   {
+    "stop": "Stop 3% below the open, then sell at the close",
+    "avg": 1.0,
+    "win": 71.0,
+    "stopped": 14.0
+   }
+  ]
+ }
 }
