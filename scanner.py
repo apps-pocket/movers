@@ -2228,6 +2228,7 @@ def screen_study(sp, dates, n=400):
                      "WITHOUT a sector label": x.sector.isna().sum() / days})
     w(f"\n35) How many genuinely traded stocks have no sector label? (at least {CFG['screen_min_trades']} trades a day, price Rs 50+). The screens below use Rs {floor} crore+")
     w(pd.DataFrame(rows).round(1).to_string(index=False))
+    sp_all = sp
     sp = sp[sp.med_tv >= floor]
     for k in (5, 10, 20):
         sp[f"x{k}"] = sp[f"f{k}"] - sp.groupby("date")[f"f{k}"].transform("mean")
@@ -2316,6 +2317,22 @@ def screen_study(sp, dates, n=400):
     if rows:
         w("\n40) Is it steady? First half of the days against the second half")
         w(pd.DataFrame(rows).round(2).to_string(index=False))
+    rows = []
+    for fl in (10, 15, 25, 50, 100):
+        x = sp_all[(sp_all.med_tv >= fl) & ~sp_all.atlim & sp_all.n_ret.notna()].dropna(subset=["avg_range_pct", "vol_ratio", "range_x"]).copy()
+        if x.empty:
+            continue
+        g = x.groupby("date")
+        x["_s"] = (2 * g.avg_range_pct.rank(pct=True) + g.vol_ratio.rank(pct=True) + g.range_x.rank(pct=True)) / 4
+        x["_r"] = x.groupby("date")["_s"].rank(ascending=False, method="first")
+        for top in (10, 20):
+            t = x[x._r <= top]
+            rows.append({"median traded a day": f"Rs {fl} crore+", "list": f"top {top}", "stocks to choose from": len(x) / days,
+                         "closed 4%+ away (%)": (t.n_ret.abs() >= 4).mean() * 100, "8%+ (%)": (t.n_ret.abs() >= 8).mean() * 100,
+                         "avg day range (%)": t.n_range.mean(), "all stocks: 4%+ (%)": (x.n_ret.abs() >= 4).mean() * 100,
+                         "median traded of the picks (Rs crore)": t.med_tv.median(), "picks with no sector label (%)": t.sector.isna().mean() * 100})
+    w("\n41) Does a lower liquidity floor find more movers? Top 10 and top 20 each day by usual volatility + surge (no sector check). Lower floor = more movers but thinner trading")
+    w(pd.DataFrame(rows).round(2).to_string(index=False))
     w("\n   For learning only. Forward windows overlap and stocks move together, so the real number of independent cases is smaller than it looks. "
       "A swing result below the cost of trading (about 0.2% to 0.3% for a round trip with taxes) is not an edge.")
     txt = "\n".join(L)
