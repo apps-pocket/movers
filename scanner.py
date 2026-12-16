@@ -19,7 +19,7 @@ Data: tries NSE Bhavcopy first; if NSE downloads fail it switches to Yahoo Finan
 Needs: pip install pandas numpy requests yfinance cryptography
 First run downloads ~260 days of NSE bhavcopy files (takes a few minutes); later runs add one day.
 """
-import argparse, base64, io, json, os, sys, time
+import argparse, base64, hashlib, io, json, os, sys, time
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
@@ -607,15 +607,18 @@ def build_dashboard(latest, B):
         res = (d.get("outcomes") or {}).get("rows", {})
         rows = [{"symbol": m["symbol"], "score": m["score"], **res.get(m["symbol"], {})} for m in d["movers"]]
         hist.append({"date": d["asof"], "mood": d["market"].get("mood", "-"), "rows": rows})
-    data = {"asof": latest["asof"], "market": latest["market"], "movers": latest["movers"], "stats": stats,
-            "sector": {"picks": latest.get("sector_picks", []), "top": latest.get("sector_top", []), "note": latest.get("sector_note", {})},
-            "screens": {**latest.get("screens", {}), "note": latest.get("screen_note", {})},
+    data = {"asof": latest["asof"], "market": latest["market"], "view": latest.get("view") or build_view(latest), "stats": stats,
             "history": hist, "breadth": [{"date": str(ix.date()), "above": int(r.above), "below": int(r.below),
                                           "pct": round(float(r.pct), 1)} for ix, r in B.tail(150).iterrows()]}
-    salt, iv = os.urandom(16), os.urandom(12)
-    key = PBKDF2HMAC(algorithm=hashes.SHA256(), length=32, salt=salt, iterations=200000).derive(pw.encode())
-    ct = AESGCM(key).encrypt(iv, json.dumps(data).encode(), None)
-    blob = {k: base64.b64encode(v).decode() for k, v in (("s", salt), ("i", iv), ("c", ct))}
+    K = os.urandom(32)  # a fresh data key every build; the password and each approved device get their own sealed copy of it
+    iv, salt, wiv = os.urandom(12), os.urandom(16), os.urandom(12)
+    ct = AESGCM(K).encrypt(iv, json.dumps(data).encode(), None)
+    pk = PBKDF2HMAC(algorithm=hashes.SHA256(), length=32, salt=salt, iterations=200000).derive(pw.encode())
+    wk = AESGCM(pk).encrypt(wiv, K, None)
+    blob = {k: base64.b64encode(v).decode() for k, v in (("s", salt), ("wi", wiv), ("wk", wk), ("i", iv), ("c", ct))}
+    blob["v"] = 2
+    blob["grants"] = _access_grants(K)
+    print(f"Friend devices with access: {len(blob['grants'])}.")
     blob["g"] = latest["generated_at"]  # not secret: shows how fresh the data is
     (OUT / "data.json").write_text(json.dumps(blob))  # the dashboard fetches this file on open when hosted online
     tpl = BASE / "dashboard_template.html"
@@ -624,6 +627,53 @@ def build_dashboard(latest, B):
     (OUT / "dashboard.html").write_text(tpl.read_text(encoding="utf-8").replace("__DATA__", json.dumps(blob)),
                                         encoding="utf-8")
     print(f"Dashboard saved: {OUT / 'dashboard.html'}  (open it in a browser, password from dashboard_password.txt)")
+
+
+def build_view(latest):
+    """The simple structure the dashboard shows: two lists, all sectors with their best stocks, and the 52-week-high list."""
+    def lite(m, i):
+        return {"rank": i, "symbol": m["symbol"], "sector": m.get("sector"), "close": m.get("close"), "today_ret": m.get("today_ret"),
+                "usual_move": m.get("avg_range_pct"), "volume_x": m.get("vol_ratio"), "why": _why(m.get("avg_range_pct"), m.get("vol_ratio"))}
+    easy = [lite(m, i) for i, m in enumerate(latest.get("movers", [])[:20], 1)]
+    wide = latest.get("sector_picks") or []
+    tier = CFG["sector_min_median_turnover_cr"]
+    view = {"lists": {"wide": {"title": "More movement", "sub": f"All NSE stocks that trade Rs {tier:g} crore or more a day", "picks": wide or easy},
+                      "easy": {"title": "Easy to trade", "sub": f"Large stocks, Rs {CFG['min_median_turnover_cr']:g} crore or more a day (Nifty 500)", "picks": easy}},
+            "sectors": latest.get("sector_all", []),
+            "high52": [{"rank": i, "symbol": x["symbol"], "sector": x.get("sector"), "close": x.get("close"), "today_ret": x.get("today_ret"),
+                        "usual_move": x.get("avg_range_pct"), "volume_x": x.get("vol_ratio"),
+                        "why": " · ".join(x.get("tags") or [])} for i, x in enumerate((latest.get("screens") or {}).get("high52", []), 1)]}
+    return view
+
+
+def _access_grants(K):
+    """One small sealed copy of the data key for each friend device listed in access.txt (names are only for your own notes)."""
+    from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+    from cryptography.hazmat.primitives.asymmetric import ec
+    from cryptography.hazmat.primitives import serialization
+    f = BASE / "access.txt"
+    out = []
+    if not f.exists():
+        return out
+    for line in f.read_text(encoding="utf-8").splitlines():
+        line = line.split("#")[0].strip()
+        code = line.split("|")[-1].strip()
+        if not code.startswith("MV1-"):
+            continue
+        try:
+            raw = base64.urlsafe_b64decode(code[4:] + "=" * (-len(code[4:]) % 4))
+            if len(raw) != 65 or raw[0] != 4:
+                raise ValueError("bad length")
+            pub = ec.EllipticCurvePublicKey.from_encoded_point(ec.SECP256R1(), raw)
+            eph = ec.generate_private_key(ec.SECP256R1())
+            kek = hashlib.sha256(b"mv-access-v1" + eph.exchange(ec.ECDH(), pub)).digest()
+            iv = os.urandom(12)
+            epk = eph.public_key().public_bytes(serialization.Encoding.X962, serialization.PublicFormat.UncompressedPoint)
+            out.append({"id": base64.urlsafe_b64encode(hashlib.sha256(raw).digest()[:6]).decode().rstrip("="),
+                        "e": base64.b64encode(epk).decode(), "i": base64.b64encode(iv).decode(), "c": base64.b64encode(AESGCM(kek).encrypt(iv, K, None)).decode()})
+        except Exception as e:
+            print("Skipped an access code that could not be read:", code[:14] + "...", str(e)[:60])
+    return out
 
 
 def _rates(rows):
@@ -1931,6 +1981,23 @@ def _clean(v):
     return v
 
 
+def _why(usual, vol):
+    """One plain sentence on why a stock is on the list."""
+    try:
+        s = f"Swings about {float(usual):.1f}% on a normal day"
+    except (TypeError, ValueError):
+        return "Moves a lot on a normal day."
+    if vol is None or not np.isfinite(vol):
+        return s + "."
+    if vol >= 1.5:
+        s += f" and traded {vol:.1f}x its usual volume today"
+    elif vol >= 0.8:
+        s += ", with normal trading volume today"
+    else:
+        s += ", but was quieter than usual today"
+    return s + "."
+
+
 def sector_pick(pn, asof, top=20):
     """Tonight's broad list: ALL genuinely traded NSE stocks ranked by usual volatility + volume surge. The sector is shown as context only
     (the study showed that requiring the sector to agree did not find tomorrow's movers better)."""
@@ -1955,6 +2022,8 @@ def sector_pick(pn, asof, top=20):
                                        "range_today_pct", "avg_range_pct", "tight6", "delivery_ratio", "trades", "score")}
         d["today_ret"] = _clean(x.ret)
         d["median_turnover_cr"] = _clean(x.med_tv)
+        d["rank"], d["usual_move"], d["volume_x"] = len(picks) + 1, _clean(x.avg_range_pct), _clean(x.vol_ratio)
+        d["why"] = _why(x.avg_range_pct, x.vol_ratio)
         if key in per and isinstance(x.sector, str) and x.sector in sec.index:
             s_ = sec.loc[x.sector]
             d["peer_txt"] = f"{x.sector} today: average {s_.sec_ret:+.1f}%, {int(s_.up)} of {int(s_.n)} stocks up 1%+, {int(s_.down)} down 1%+"
@@ -1970,6 +2039,19 @@ def sector_pick(pn, asof, top=20):
         out["sector_top"] = [{"sector": s, "n": int(q.n), "avg": _clean(q.sec_ret), "up": int(q.up), "down": int(q.down), "surge": _clean(q.surge),
                               "picks": int(cnt.get(s, 0))} for s, q in sec.iterrows()]
     out["sector_picks"] = picks
+    allsec = []
+    secall = sf.groupby("sector").agg(n=("rc", "size"), move=("rc", "mean"), up=("up1", "sum"), down=("dn1", "sum")) if len(sf) else pd.DataFrame()
+    for nm, q in secall.iterrows():
+        g = day[day.sector == nm].head(6)
+        if len(g) < 1:
+            continue
+        ps = []
+        for k_, (_, x) in enumerate(g.iterrows(), 1):
+            ps.append({"rank": k_, "symbol": x.symbol, "sector": nm, "close": _clean(x.close), "today_ret": _clean(x.ret), "usual_move": _clean(x.avg_range_pct),
+                       "volume_x": _clean(x.vol_ratio), "why": _why(x.avg_range_pct, x.vol_ratio)})
+        allsec.append({"name": nm, "move": _clean(q.move), "up": int(q.up), "down": int(q.down), "n": int(q.n), "picks": ps})
+    allsec.sort(key=lambda z: -abs(z["move"] or 0))
+    out["sector_all"] = allsec
     out["sector_note"] = {"tier": tier, "stocks_ranked": int(len(day))}
     print(f"Broad picks: {len(picks)} stocks from {len(cnt)} groups ({len(day)} genuinely traded stocks ranked).")
     return out
@@ -2372,6 +2454,10 @@ def nightly(P, dates):
         latest.update(screen_pick(sp, asof))
     except Exception as e:
         print("Screens skipped:", str(e)[:120])
+    try:
+        latest["view"] = build_view(latest)
+    except Exception as e:
+        print("Dashboard view skipped:", str(e)[:120])
     (OUT / "latest.json").write_text(json.dumps(latest, indent=1))
     (OUT / "breadth.json").write_text(json.dumps([
         {"date": str(ix.date()), "above": int(r.above), "below": int(r.below), "pct": round(float(r.pct), 1)}
@@ -2666,6 +2752,7 @@ if __name__ == "__main__":
     ap.add_argument("--close", choices=["last", "official"], default="last",
                     help="which closing price to use: last traded price (default) or NSE official close")
     ap.add_argument("--backfill", type=int, default=0, help="save movers lists for the last N past days (fills History)")
+    ap.add_argument("--access", action="store_true", help="rebuild the dashboard from saved results (used when access.txt changes)")
     ap.add_argument("--screens", action="store_true", help="NR7, 52-week high and 52-65% pullback screens with their study")
     ap.add_argument("--sectors", action="store_true", help="sector picks: today's list and the study of sector-confirmed movers")
     ap.add_argument("--bigmoves", action="store_true", help="research: stocks that move 8% to 20% in one day, how often and what comes before")
@@ -2680,6 +2767,14 @@ if __name__ == "__main__":
                     help="trading days of NSE data to keep, e.g. 750 for a longer backtest")
     ap.add_argument("--source", choices=["auto", "nse", "yahoo"], default="auto")
     a = ap.parse_args()
+    if a.access:
+        latest = json.loads((OUT / "latest.json").read_text())
+        bj = json.loads((OUT / "breadth.json").read_text())
+        B = pd.DataFrame(bj)
+        B.index = pd.to_datetime(B.pop("date"))
+        latest.setdefault("view", build_view(latest))
+        build_dashboard(latest, B)
+        sys.exit()
     CLOSE_FIELD = a.close
     if a.check:
         check_symbol(a.check); sys.exit()
