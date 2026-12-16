@@ -27,7 +27,7 @@ year
 2023            9.0                   0.14        44.44
 2024           15.0                   0.15        60.00
 2025           15.0                   0.34        73.33
-2026           36.0                   0.17        61.11
+2026           36.0                   0.16        61.11
 
 Nifty Bank: 3680 trading days from 2012-01-03 to 2026-12-16
                    days  avg open-to-close (%)  went up (%)  avg day range (%)
@@ -55,5 +55,5 @@ year
 2023           14.0                  -0.05        35.71
 2024           25.0                  -0.12        60.00
 2025           21.0                   0.17        57.14
-2026           37.0                   0.12        54.05
+2026           37.0                   0.11        54.05
    Uses the official index opening value. Index futures trade with small costs, but fills at 9:15 can differ from the index open.
