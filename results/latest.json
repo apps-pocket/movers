@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-15",
- "generated_at": "15 Dec 2026, 10:34 PM IST",
+ "generated_at": "16 Dec 2026, 10:10 AM IST",
  "market": {
   "stocks_scanned": 2318,
   "pct_above_50dma": 45.5,
@@ -433,6 +433,10 @@
    "score": 97.559,
    "today_ret": 2.529,
    "median_turnover_cr": 71.741,
+   "rank": 1,
+   "usual_move": 5.202,
+   "volume_x": 2.872,
+   "why": "Swings about 5.2% on a normal day and traded 2.9x its usual volume today.",
    "peer_txt": "Information Technology today: average +0.1%, 3 of 16 stocks up 1%+, 4 down 1%+"
   },
   {
@@ -454,6 +458,10 @@
    "score": 97.475,
    "today_ret": -6.908,
    "median_turnover_cr": 132.225,
+   "rank": 2,
+   "usual_move": 4.394,
+   "volume_x": 7.195,
+   "why": "Swings about 4.4% on a normal day and traded 7.2x its usual volume today.",
    "peer_txt": "Fast Moving Consumer Goods today: average -1.0%, 3 of 15 stocks up 1%+, 4 down 1%+"
   },
   {
@@ -475,6 +483,10 @@
    "score": 96.38,
    "today_ret": 5.783,
    "median_turnover_cr": 305.428,
+   "rank": 3,
+   "usual_move": 4.988,
+   "volume_x": 3.045,
+   "why": "Swings about 5.0% on a normal day and traded 3.0x its usual volume today.",
    "peer_txt": "Consumer Services today: average +0.7%, 6 of 15 stocks up 1%+, 3 down 1%+"
   },
   {
@@ -496,6 +508,10 @@
    "score": 95.539,
    "today_ret": 1.428,
    "median_turnover_cr": 579.143,
+   "rank": 4,
+   "usual_move": 4.21,
+   "volume_x": 2.659,
+   "why": "Swings about 4.2% on a normal day and traded 2.7x its usual volume today.",
    "peer_txt": "Fast Moving Consumer Goods today: average -1.0%, 3 of 15 stocks up 1%+, 4 down 1%+"
   },
   {
@@ -517,6 +533,10 @@
    "score": 91.835,
    "today_ret": 2.161,
    "median_turnover_cr": 82.584,
+   "rank": 5,
+   "usual_move": 4.097,
+   "volume_x": 3.731,
+   "why": "Swings about 4.1% on a normal day and traded 3.7x its usual volume today.",
    "peer_txt": "No NSE sector label"
   },
   {
@@ -538,6 +558,10 @@
    "score": 90.657,
    "today_ret": -4.481,
    "median_turnover_cr": 59.136,
+   "rank": 6,
+   "usual_move": 3.995,
+   "volume_x": 1.732,
+   "why": "Swings about 4.0% on a normal day and traded 1.7x its usual volume today.",
    "peer_txt": "Chemicals today: average -1.2%, 3 of 9 stocks up 1%+, 4 down 1%+"
   },
   {
@@ -559,6 +583,10 @@
    "score": 88.047,
    "today_ret": -4.725,
    "median_turnover_cr": 74.707,
+   "rank": 7,
+   "usual_move": 3.574,
+   "volume_x": 4.094,
+   "why": "Swings about 3.6% on a normal day and traded 4.1x its usual volume today.",
    "peer_txt": "Consumer Services today: average +0.7%, 6 of 15 stocks up 1%+, 3 down 1%+"
   },
   {
@@ -580,6 +608,10 @@
    "score": 87.458,
    "today_ret": 1.608,
    "median_turnover_cr": 179.798,
+   "rank": 8,
+   "usual_move": 3.99,
+   "volume_x": 1.365,
+   "why": "Swings about 4.0% on a normal day, with normal trading volume today.",
    "peer_txt": "Oil Gas & Consumable Fuels today: average -1.0%, 2 of 12 stocks up 1%+, 2 down 1%+"
   },
   {
@@ -601,6 +633,10 @@
    "score": 87.121,
    "today_ret": 7.159,
    "median_turnover_cr": 57.092,
+   "rank": 9,
+   "usual_move": 3.725,
+   "volume_x": 1.468,
+   "why": "Swings about 3.7% on a normal day, with normal trading volume today.",
    "peer_txt": "No NSE sector label"
   },
   {
@@ -622,6 +658,10 @@
    "score": 86.532,
    "today_ret": -2.216,
    "median_turnover_cr": 69.453,
+   "rank": 10,
+   "usual_move": 4.893,
+   "volume_x": 0.899,
+   "why": "Swings about 4.9% on a normal day, with normal trading volume today.",
    "peer_txt": "Financial Services today: average -0.5%, 8 of 68 stocks up 1%+, 24 down 1%+"
   },
   {
@@ -643,6 +683,10 @@
    "score": 84.848,
    "today_ret": 1.663,
    "median_turnover_cr": 68.165,
+   "rank": 11,
+   "usual_move": 4.278,
+   "volume_x": 1.488,
+   "why": "Swings about 4.3% on a normal day, with normal trading volume today.",
    "peer_txt": "Healthcare today: average +1.0%, 12 of 27 stocks up 1%+, 3 down 1%+"
   },
   {
@@ -664,6 +708,10 @@
    "score": 83.923,
    "today_ret": 4.396,
    "median_turnover_cr": 54.312,
+   "rank": 12,
+   "usual_move": 3.561,
+   "volume_x": 1.727,
+   "why": "Swings about 3.6% on a normal day and traded 1.7x its usual volume today.",
    "peer_txt": "Consumer Durables today: average +1.0%, 4 of 12 stocks up 1%+, 0 down 1%+"
   },
   {
@@ -685,6 +733,10 @@
    "score": 83.923,
    "today_ret": 5.213,
    "median_turnover_cr": 53.068,
+   "rank": 13,
+   "usual_move": 5.319,
+   "volume_x": 0.708,
+   "why": "Swings about 5.3% on a normal day, but was quieter than usual today.",
    "peer_txt": "No NSE sector label"
   },
   {
@@ -706,6 +758,10 @@
    "score": 83.502,
    "today_ret": 0.404,
    "median_turnover_cr": 104.287,
+   "rank": 14,
+   "usual_move": 3.9,
+   "volume_x": 1.373,
+   "why": "Swings about 3.9% on a normal day, with normal trading volume today.",
    "peer_txt": "Financial Services today: average -0.5%, 8 of 68 stocks up 1%+, 24 down 1%+"
   },
   {
@@ -727,6 +783,10 @@
    "score": 83.418,
    "today_ret": -4.031,
    "median_turnover_cr": 68.757,
+   "rank": 15,
+   "usual_move": 5.637,
+   "volume_x": 0.815,
+   "why": "Swings about 5.6% on a normal day, with normal trading volume today.",
    "peer_txt": "Information Technology today: average +0.1%, 3 of 16 stocks up 1%+, 4 down 1%+"
   },
   {
@@ -748,6 +808,10 @@
    "score": 82.492,
    "today_ret": -1.95,
    "median_turnover_cr": 68.846,
+   "rank": 16,
+   "usual_move": 4.122,
+   "volume_x": 1.671,
+   "why": "Swings about 4.1% on a normal day and traded 1.7x its usual volume today.",
    "peer_txt": "Capital Goods today: average -0.3%, 9 of 47 stocks up 1%+, 15 down 1%+"
   },
   {
@@ -769,6 +833,10 @@
    "score": 82.239,
    "today_ret": -3.442,
    "median_turnover_cr": 69.64,
+   "rank": 17,
+   "usual_move": 3.752,
+   "volume_x": 0.871,
+   "why": "Swings about 3.8% on a normal day, with normal trading volume today.",
    "peer_txt": "Capital Goods today: average -0.3%, 9 of 47 stocks up 1%+, 15 down 1%+"
   },
   {
@@ -790,6 +858,10 @@
    "score": 81.987,
    "today_ret": -3.067,
    "median_turnover_cr": 57.113,
+   "rank": 18,
+   "usual_move": 3.933,
+   "volume_x": 0.873,
+   "why": "Swings about 3.9% on a normal day, with normal trading volume today.",
    "peer_txt": "Healthcare today: average +1.0%, 12 of 27 stocks up 1%+, 3 down 1%+"
   },
   {
@@ -811,6 +883,10 @@
    "score": 81.229,
    "today_ret": -1.972,
    "median_turnover_cr": 164.929,
+   "rank": 19,
+   "usual_move": 3.314,
+   "volume_x": 1.609,
+   "why": "Swings about 3.3% on a normal day and traded 1.6x its usual volume today.",
    "peer_txt": "Financial Services today: average -0.5%, 8 of 68 stocks up 1%+, 24 down 1%+"
   },
   {
@@ -832,6 +908,10 @@
    "score": 80.976,
    "today_ret": -3.974,
    "median_turnover_cr": 690.688,
+   "rank": 20,
+   "usual_move": 3.554,
+   "volume_x": 1.219,
+   "why": "Swings about 3.6% on a normal day, with normal trading volume today.",
    "peer_txt": "Financial Services today: average -0.5%, 8 of 68 stocks up 1%+, 24 down 1%+"
   }
  ],
@@ -889,6 +969,1130 @@
    "down": 4,
    "surge": 1.302,
    "picks": 2
+  }
+ ],
+ "sector_all": [
+  {
+   "name": "Telecommunication",
+   "move": 1.518,
+   "up": 1,
+   "down": 0,
+   "n": 3,
+   "picks": [
+    {
+     "rank": 1,
+     "symbol": "HFCL",
+     "sector": "Telecommunication",
+     "close": 183.99,
+     "today_ret": 3.319,
+     "usual_move": 5.235,
+     "volume_x": 0.793,
+     "why": "Swings about 5.2% on a normal day, but was quieter than usual today."
+    },
+    {
+     "rank": 2,
+     "symbol": "INDUSTOWER",
+     "sector": "Telecommunication",
+     "close": 381.15,
+     "today_ret": 0.994,
+     "usual_move": 1.91,
+     "volume_x": 1.129,
+     "why": "Swings about 1.9% on a normal day, with normal trading volume today."
+    },
+    {
+     "rank": 3,
+     "symbol": "BHARTIARTL",
+     "sector": "Telecommunication",
+     "close": 2021.2,
+     "today_ret": 0.243,
+     "usual_move": 2.113,
+     "volume_x": 1.014,
+     "why": "Swings about 2.1% on a normal day, with normal trading volume today."
+    }
+   ]
+  },
+  {
+   "name": "Media Entertainment & Publication",
+   "move": -1.457,
+   "up": 0,
+   "down": 3,
+   "n": 3,
+   "picks": [
+    {
+     "rank": 1,
+     "symbol": "PFOCUS",
+     "sector": "Media Entertainment & Publication",
+     "close": 240.5,
+     "today_ret": -1.732,
+     "usual_move": 5.992,
+     "volume_x": 0.741,
+     "why": "Swings about 6.0% on a normal day, but was quieter than usual today."
+    },
+    {
+     "rank": 2,
+     "symbol": "ZEEL",
+     "sector": "Media Entertainment & Publication",
+     "close": 67.6,
+     "today_ret": -1.184,
+     "usual_move": 2.783,
+     "volume_x": 0.952,
+     "why": "Swings about 2.8% on a normal day, with normal trading volume today."
+    },
+    {
+     "rank": 3,
+     "symbol": "PVRINOX",
+     "sector": "Media Entertainment & Publication",
+     "close": 1665.0,
+     "today_ret": -1.456,
+     "usual_move": 3.409,
+     "volume_x": 0.478,
+     "why": "Swings about 3.4% on a normal day, but was quieter than usual today."
+    }
+   ]
+  },
+  {
+   "name": "Chemicals",
+   "move": -1.163,
+   "up": 3,
+   "down": 4,
+   "n": 9,
+   "picks": [
+    {
+     "rank": 1,
+     "symbol": "RAIN",
+     "sector": "Chemicals",
+     "close": 147.95,
+     "today_ret": -4.481,
+     "usual_move": 3.995,
+     "volume_x": 1.732,
+     "why": "Swings about 4.0% on a normal day and traded 1.7x its usual volume today."
+    },
+    {
+     "rank": 2,
+     "symbol": "TATACHEM",
+     "sector": "Chemicals",
+     "close": 670.0,
+     "today_ret": -4.958,
+     "usual_move": 4.097,
+     "volume_x": 0.441,
+     "why": "Swings about 4.1% on a normal day, but was quieter than usual today."
+    },
+    {
+     "rank": 3,
+     "symbol": "UPL",
+     "sector": "Chemicals",
+     "close": 514.45,
+     "today_ret": -2.998,
+     "usual_move": 3.559,
+     "volume_x": 0.768,
+     "why": "Swings about 3.6% on a normal day, but was quieter than usual today."
+    },
+    {
+     "rank": 4,
+     "symbol": "PIIND",
+     "sector": "Chemicals",
+     "close": 1363.6,
+     "today_ret": 1.647,
+     "usual_move": 4.006,
+     "volume_x": 0.594,
+     "why": "Swings about 4.0% on a normal day, but was quieter than usual today."
+    },
+    {
+     "rank": 5,
+     "symbol": "HSCL",
+     "sector": "Chemicals",
+     "close": 588.5,
+     "today_ret": -2.006,
+     "usual_move": 3.199,
+     "volume_x": 0.306,
+     "why": "Swings about 3.2% on a normal day, but was quieter than usual today."
+    },
+    {
+     "rank": 6,
+     "symbol": "SOLARINDS",
+     "sector": "Chemicals",
+     "close": 20100.0,
+     "today_ret": 1.132,
+     "usual_move": 2.704,
+     "volume_x": 0.771,
+     "why": "Swings about 2.7% on a normal day, but was quieter than usual today."
+    }
+   ]
+  },
+  {
+   "name": "Automobile and Auto Components",
+   "move": 1.091,
+   "up": 10,
+   "down": 0,
+   "n": 19,
+   "picks": [
+    {
+     "rank": 1,
+     "symbol": "MOTHERSON",
+     "sector": "Automobile and Auto Components",
+     "close": 169.0,
+     "today_ret": 0.745,
+     "usual_move": 3.331,
+     "volume_x": 2.797,
+     "why": "Swings about 3.3% on a normal day and traded 2.8x its usual volume today."
+    },
+    {
+     "rank": 2,
+     "symbol": "SANSERA",
+     "sector": "Automobile and Auto Components",
+     "close": 5420.0,
+     "today_ret": 1.647,
+     "usual_move": 3.47,
+     "volume_x": 1.884,
+     "why": "Swings about 3.5% on a normal day and traded 1.9x its usual volume today."
+    },
+    {
+     "rank": 3,
+     "symbol": "UNOMINDA",
+     "sector": "Automobile and Auto Components",
+     "close": 1451.6,
+     "today_ret": 2.413,
+     "usual_move": 2.871,
+     "volume_x": 0.969,
+     "why": "Swings about 2.9% on a normal day, with normal trading volume today."
+    },
+    {
+     "rank": 4,
+     "symbol": "BHARATFORG",
+     "sector": "Automobile and Auto Components",
+     "close": 1975.0,
+     "today_ret": 3.139,
+     "usual_move": 2.618,
+     "volume_x": 1.236,
+     "why": "Swings about 2.6% on a normal day, with normal trading volume today."
+    },
+    {
+     "rank": 5,
+     "symbol": "SONACOMS",
+     "sector": "Automobile and Auto Components",
+     "close": 999.0,
+     "today_ret": 1.939,
+     "usual_move": 2.573,
+     "volume_x": 1.907,
+     "why": "Swings about 2.6% on a normal day and traded 1.9x its usual volume today."
+    },
+    {
+     "rank": 6,
+     "symbol": "BAJAJ-AUTO",
+     "sector": "Automobile and Auto Components",
+     "close": 10763.0,
+     "today_ret": 1.223,
+     "usual_move": 2.546,
+     "volume_x": 1.285,
+     "why": "Swings about 2.5% on a normal day, with normal trading volume today."
+    }
+   ]
+  },
+  {
+   "name": "Realty",
+   "move": -1.077,
+   "up": 1,
+   "down": 3,
+   "n": 7,
+   "picks": [
+    {
+     "rank": 1,
+     "symbol": "PRESTIGE",
+     "sector": "Realty",
+     "close": 1739.4,
+     "today_ret": -3.097,
+     "usual_move": 3.661,
+     "volume_x": 0.858,
+     "why": "Swings about 3.7% on a normal day, with normal trading volume today."
+    },
+    {
+     "rank": 2,
+     "symbol": "LODHA",
+     "sector": "Realty",
+     "close": 1248.0,
+     "today_ret": -0.889,
+     "usual_move": 3.919,
+     "volume_x": 1.312,
+     "why": "Swings about 3.9% on a normal day, with normal trading volume today."
+    },
+    {
+     "rank": 3,
+     "symbol": "ANANTRAJ",
+     "sector": "Realty",
+     "close": 421.7,
+     "today_ret": -1.896,
+     "usual_move": 2.85,
+     "volume_x": 1.336,
+     "why": "Swings about 2.8% on a normal day, with normal trading volume today."
+    },
+    {
+     "rank": 4,
+     "symbol": "GODREJPROP",
+     "sector": "Realty",
+     "close": 1908.1,
+     "today_ret": -0.152,
+     "usual_move": 3.564,
+     "volume_x": 0.726,
+     "why": "Swings about 3.6% on a normal day, but was quieter than usual today."
+    },
+    {
+     "rank": 5,
+     "symbol": "OBEROIRLTY",
+     "sector": "Realty",
+     "close": 1865.0,
+     "today_ret": -2.11,
+     "usual_move": 2.963,
+     "volume_x": 0.447,
+     "why": "Swings about 3.0% on a normal day, but was quieter than usual today."
+    },
+    {
+     "rank": 6,
+     "symbol": "PHOENIXLTD",
+     "sector": "Realty",
+     "close": 2304.9,
+     "today_ret": -0.702,
+     "usual_move": 3.428,
+     "volume_x": 0.581,
+     "why": "Swings about 3.4% on a normal day, but was quieter than usual today."
+    }
+   ]
+  },
+  {
+   "name": "Oil Gas & Consumable Fuels",
+   "move": -1.028,
+   "up": 2,
+   "down": 2,
+   "n": 12,
+   "picks": [
+    {
+     "rank": 1,
+     "symbol": "CHENNPETRO",
+     "sector": "Oil Gas & Consumable Fuels",
+     "close": 1144.0,
+     "today_ret": 1.608,
+     "usual_move": 3.99,
+     "volume_x": 1.365,
+     "why": "Swings about 4.0% on a normal day, with normal trading volume today."
+    },
+    {
+     "rank": 2,
+     "symbol": "GAIL",
+     "sector": "Oil Gas & Consumable Fuels",
+     "close": 186.65,
+     "today_ret": -7.084,
+     "usual_move": 2.516,
+     "volume_x": 2.44,
+     "why": "Swings about 2.5% on a normal day and traded 2.4x its usual volume today."
+    },
+    {
+     "rank": 3,
+     "symbol": "AEGISLOG",
+     "sector": "Oil Gas & Consumable Fuels",
+     "close": 1372.0,
+     "today_ret": 0.542,
+     "usual_move": 3.824,
+     "volume_x": 0.525,
+     "why": "Swings about 3.8% on a normal day, but was quieter than usual today."
+    },
+    {
+     "rank": 4,
+     "symbol": "MRPL",
+     "sector": "Oil Gas & Consumable Fuels",
+     "close": 151.94,
+     "today_ret": -0.4,
+     "usual_move": 2.71,
+     "volume_x": 0.96,
+     "why": "Swings about 2.7% on a normal day, with normal trading volume today."
+    },
+    {
+     "rank": 5,
+     "symbol": "HINDPETRO",
+     "sector": "Oil Gas & Consumable Fuels",
+     "close": 394.45,
+     "today_ret": 1.154,
+     "usual_move": 2.098,
+     "volume_x": 1.339,
+     "why": "Swings about 2.1% on a normal day, with normal trading volume today."
+    },
+    {
+     "rank": 6,
+     "symbol": "PETRONET",
+     "sector": "Oil Gas & Consumable Fuels",
+     "close": 330.9,
+     "today_ret": -4.9,
+     "usual_move": 2.091,
+     "volume_x": 1.755,
+     "why": "Swings about 2.1% on a normal day and traded 1.8x its usual volume today."
+    }
+   ]
+  },
+  {
+   "name": "Consumer Durables",
+   "move": 1.022,
+   "up": 4,
+   "down": 0,
+   "n": 12,
+   "picks": [
+    {
+     "rank": 1,
+     "symbol": "PGEL",
+     "sector": "Consumer Durables",
+     "close": 570.0,
+     "today_ret": 4.396,
+     "usual_move": 3.561,
+     "volume_x": 1.727,
+     "why": "Swings about 3.6% on a normal day and traded 1.7x its usual volume today."
+    },
+    {
+     "rank": 2,
+     "symbol": "SKYGOLD",
+     "sector": "Consumer Durables",
+     "close": 888.0,
+     "today_ret": 3.587,
+     "usual_move": 5.63,
+     "volume_x": 1.173,
+     "why": "Swings about 5.6% on a normal day, with normal trading volume today."
+    },
+    {
+     "rank": 3,
+     "symbol": "CROMPTON",
+     "sector": "Consumer Durables",
+     "close": 211.22,
+     "today_ret": 1.685,
+     "usual_move": 3.308,
+     "volume_x": 0.946,
+     "why": "Swings about 3.3% on a normal day, with normal trading volume today."
+    },
+    {
+     "rank": 4,
+     "symbol": "KALYANKJIL",
+     "sector": "Consumer Durables",
+     "close": 706.5,
+     "today_ret": 2.54,
+     "usual_move": 4.067,
+     "volume_x": 0.535,
+     "why": "Swings about 4.1% on a normal day, but was quieter than usual today."
+    },
+    {
+     "rank": 5,
+     "symbol": "DIXON",
+     "sector": "Consumer Durables",
+     "close": 12605.0,
+     "today_ret": 0.278,
+     "usual_move": 3.703,
+     "volume_x": 0.756,
+     "why": "Swings about 3.7% on a normal day, but was quieter than usual today."
+    },
+    {
+     "rank": 6,
+     "symbol": "BLUESTARCO",
+     "sector": "Consumer Durables",
+     "close": 1738.0,
+     "today_ret": -0.344,
+     "usual_move": 3.149,
+     "volume_x": 0.577,
+     "why": "Swings about 3.1% on a normal day, but was quieter than usual today."
+    }
+   ]
+  },
+  {
+   "name": "Fast Moving Consumer Goods",
+   "move": -1.013,
+   "up": 3,
+   "down": 4,
+   "n": 15,
+   "picks": [
+    {
+     "rank": 1,
+     "symbol": "PATANJALI",
+     "sector": "Fast Moving Consumer Goods",
+     "close": 329.5,
+     "today_ret": -6.908,
+     "usual_move": 4.394,
+     "volume_x": 7.195,
+     "why": "Swings about 4.4% on a normal day and traded 7.2x its usual volume today."
+    },
+    {
+     "rank": 2,
+     "symbol": "CUPID",
+     "sector": "Fast Moving Consumer Goods",
+     "close": 444.0,
+     "today_ret": 1.428,
+     "usual_move": 4.21,
+     "volume_x": 2.659,
+     "why": "Swings about 4.2% on a normal day and traded 2.7x its usual volume today."
+    },
+    {
+     "rank": 3,
+     "symbol": "BALRAMCHIN",
+     "sector": "Fast Moving Consumer Goods",
+     "close": 661.85,
+     "today_ret": -4.742,
+     "usual_move": 3.65,
+     "volume_x": 0.702,
+     "why": "Swings about 3.7% on a normal day, but was quieter than usual today."
+    },
+    {
+     "rank": 4,
+     "symbol": "RADICO",
+     "sector": "Fast Moving Consumer Goods",
+     "close": 4400.0,
+     "today_ret": -4.452,
+     "usual_move": 2.755,
+     "volume_x": 2.276,
+     "why": "Swings about 2.8% on a normal day and traded 2.3x its usual volume today."
+    },
+    {
+     "rank": 5,
+     "symbol": "VBL",
+     "sector": "Fast Moving Consumer Goods",
+     "close": 413.7,
+     "today_ret": -1.862,
+     "usual_move": 2.503,
+     "volume_x": 0.894,
+     "why": "Swings about 2.5% on a normal day, with normal trading volume today."
+    },
+    {
+     "rank": 6,
+     "symbol": "UNITDSPR",
+     "sector": "Fast Moving Consumer Goods",
+     "close": 1425.0,
+     "today_ret": -0.35,
+     "usual_move": 2.296,
+     "volume_x": 0.823,
+     "why": "Swings about 2.3% on a normal day, with normal trading volume today."
+    }
+   ]
+  },
+  {
+   "name": "Healthcare",
+   "move": 0.975,
+   "up": 12,
+   "down": 3,
+   "n": 27,
+   "picks": [
+    {
+     "rank": 1,
+     "symbol": "SHILPAMED",
+     "sector": "Healthcare",
+     "close": 972.0,
+     "today_ret": 1.663,
+     "usual_move": 4.278,
+     "volume_x": 1.488,
+     "why": "Swings about 4.3% on a normal day, with normal trading volume today."
+    },
+    {
+     "rank": 2,
+     "symbol": "AARTIPHARM",
+     "sector": "Healthcare",
+     "close": 1182.0,
+     "today_ret": -3.067,
+     "usual_move": 3.933,
+     "volume_x": 0.873,
+     "why": "Swings about 3.9% on a normal day, with normal trading volume today."
+    },
+    {
+     "rank": 3,
+     "symbol": "ASTERDM",
+     "sector": "Healthcare",
+     "close": 856.95,
+     "today_ret": 3.778,
+     "usual_move": 3.059,
+     "volume_x": 2.58,
+     "why": "Swings about 3.1% on a normal day and traded 2.6x its usual volume today."
+    },
+    {
+     "rank": 4,
+     "symbol": "PPLPHARMA",
+     "sector": "Healthcare",
+     "close": 273.6,
+     "today_ret": 3.051,
+     "usual_move": 3.085,
+     "volume_x": 1.734,
+     "why": "Swings about 3.1% on a normal day and traded 1.7x its usual volume today."
+    },
+    {
+     "rank": 5,
+     "symbol": "GLENMARK",
+     "sector": "Healthcare",
+     "close": 3083.1,
+     "today_ret": 4.374,
+     "usual_move": 2.816,
+     "volume_x": 1.733,
+     "why": "Swings about 2.8% on a normal day and traded 1.7x its usual volume today."
+    },
+    {
+     "rank": 6,
+     "symbol": "SAILIFE",
+     "sector": "Healthcare",
+     "close": 2068.0,
+     "today_ret": 1.897,
+     "usual_move": 2.765,
+     "volume_x": 1.411,
+     "why": "Swings about 2.8% on a normal day, with normal trading volume today."
+    }
+   ]
+  },
+  {
+   "name": "Services",
+   "move": -0.735,
+   "up": 1,
+   "down": 4,
+   "n": 8,
+   "picks": [
+    {
+     "rank": 1,
+     "symbol": "GESHIP",
+     "sector": "Services",
+     "close": 1556.9,
+     "today_ret": -5.067,
+     "usual_move": 3.713,
+     "volume_x": 0.778,
+     "why": "Swings about 3.7% on a normal day, but was quieter than usual today."
+    },
+    {
+     "rank": 2,
+     "symbol": "JSWINFRA",
+     "sector": "Services",
+     "close": 318.7,
+     "today_ret": -1.727,
+     "usual_move": 3.511,
+     "volume_x": 1.676,
+     "why": "Swings about 3.5% on a normal day and traded 1.7x its usual volume today."
+    },
+    {
+     "rank": 3,
+     "symbol": "REDINGTON",
+     "sector": "Services",
+     "close": 307.5,
+     "today_ret": -2.241,
+     "usual_move": 3.924,
+     "volume_x": 0.454,
+     "why": "Swings about 3.9% on a normal day, but was quieter than usual today."
+    },
+    {
+     "rank": 4,
+     "symbol": "SHADOWFAX",
+     "sector": "Services",
+     "close": 326.0,
+     "today_ret": 0.726,
+     "usual_move": 3.758,
+     "volume_x": 0.536,
+     "why": "Swings about 3.8% on a normal day, but was quieter than usual today."
+    },
+    {
+     "rank": 5,
+     "symbol": "DELHIVERY",
+     "sector": "Services",
+     "close": 477.0,
+     "today_ret": 1.869,
+     "usual_move": 2.667,
+     "volume_x": 1.727,
+     "why": "Swings about 2.7% on a normal day and traded 1.7x its usual volume today."
+    },
+    {
+     "rank": 6,
+     "symbol": "GMRAIRPORT",
+     "sector": "Services",
+     "close": 93.85,
+     "today_ret": 0.99,
+     "usual_move": 3.198,
+     "volume_x": 0.581,
+     "why": "Swings about 3.2% on a normal day, but was quieter than usual today."
+    }
+   ]
+  },
+  {
+   "name": "Consumer Services",
+   "move": 0.669,
+   "up": 6,
+   "down": 3,
+   "n": 15,
+   "picks": [
+    {
+     "rank": 1,
+     "symbol": "SWIGGY",
+     "sector": "Consumer Services",
+     "close": 216.02,
+     "today_ret": 5.783,
+     "usual_move": 4.988,
+     "volume_x": 3.045,
+     "why": "Swings about 5.0% on a normal day and traded 3.0x its usual volume today."
+    },
+    {
+     "rank": 2,
+     "symbol": "VMM",
+     "sector": "Consumer Services",
+     "close": 79.25,
+     "today_ret": -4.725,
+     "usual_move": 3.574,
+     "volume_x": 4.094,
+     "why": "Swings about 3.6% on a normal day and traded 4.1x its usual volume today."
+    },
+    {
+     "rank": 3,
+     "symbol": "JUBLFOOD",
+     "sector": "Consumer Services",
+     "close": 429.3,
+     "today_ret": 4.822,
+     "usual_move": 2.572,
+     "volume_x": 4.98,
+     "why": "Swings about 2.6% on a normal day and traded 5.0x its usual volume today."
+    },
+    {
+     "rank": 4,
+     "symbol": "MEESHO",
+     "sector": "Consumer Services",
+     "close": 259.35,
+     "today_ret": -1.332,
+     "usual_move": 3.918,
+     "volume_x": 0.355,
+     "why": "Swings about 3.9% on a normal day, but was quieter than usual today."
+    },
+    {
+     "rank": 5,
+     "symbol": "NAUKRI",
+     "sector": "Consumer Services",
+     "close": 1300.0,
+     "today_ret": 2.516,
+     "usual_move": 2.616,
+     "volume_x": 0.946,
+     "why": "Swings about 2.6% on a normal day, with normal trading volume today."
+    },
+    {
+     "rank": 6,
+     "symbol": "TRENT",
+     "sector": "Consumer Services",
+     "close": 3204.2,
+     "today_ret": 1.271,
+     "usual_move": 2.685,
+     "volume_x": 0.885,
+     "why": "Swings about 2.7% on a normal day, with normal trading volume today."
+    }
+   ]
+  },
+  {
+   "name": "Construction Materials",
+   "move": -0.644,
+   "up": 0,
+   "down": 1,
+   "n": 3,
+   "picks": [
+    {
+     "rank": 1,
+     "symbol": "ULTRACEMCO",
+     "sector": "Construction Materials",
+     "close": 12113.0,
+     "today_ret": -0.876,
+     "usual_move": 2.169,
+     "volume_x": 1.248,
+     "why": "Swings about 2.2% on a normal day, with normal trading volume today."
+    },
+    {
+     "rank": 2,
+     "symbol": "AMBUJACEM",
+     "sector": "Construction Materials",
+     "close": 358.5,
+     "today_ret": -1.754,
+     "usual_move": 2.451,
+     "volume_x": 0.832,
+     "why": "Swings about 2.5% on a normal day, with normal trading volume today."
+    },
+    {
+     "rank": 3,
+     "symbol": "GRASIM",
+     "sector": "Construction Materials",
+     "close": 3144.7,
+     "today_ret": 0.698,
+     "usual_move": 2.231,
+     "volume_x": 0.451,
+     "why": "Swings about 2.2% on a normal day, but was quieter than usual today."
+    }
+   ]
+  },
+  {
+   "name": "Metals & Mining",
+   "move": -0.456,
+   "up": 1,
+   "down": 2,
+   "n": 12,
+   "picks": [
+    {
+     "rank": 1,
+     "symbol": "HINDCOPPER",
+     "sector": "Metals & Mining",
+     "close": 382.9,
+     "today_ret": -2.57,
+     "usual_move": 2.418,
+     "volume_x": 1.238,
+     "why": "Swings about 2.4% on a normal day, with normal trading volume today."
+    },
+    {
+     "rank": 2,
+     "symbol": "NATIONALUM",
+     "sector": "Metals & Mining",
+     "close": 298.5,
+     "today_ret": 0.252,
+     "usual_move": 2.824,
+     "volume_x": 0.556,
+     "why": "Swings about 2.8% on a normal day, but was quieter than usual today."
+    },
+    {
+     "rank": 3,
+     "symbol": "ADANIENT",
+     "sector": "Metals & Mining",
+     "close": 2444.7,
+     "today_ret": -0.864,
+     "usual_move": 2.765,
+     "volume_x": 0.775,
+     "why": "Swings about 2.8% on a normal day, but was quieter than usual today."
+    },
+    {
+     "rank": 4,
+     "symbol": "JINDALSTEL",
+     "sector": "Metals & Mining",
+     "close": 1089.7,
+     "today_ret": -0.972,
+     "usual_move": 2.505,
+     "volume_x": 0.602,
+     "why": "Swings about 2.5% on a normal day, but was quieter than usual today."
+    },
+    {
+     "rank": 5,
+     "symbol": "VEDL",
+     "sector": "Metals & Mining",
+     "close": 230.59,
+     "today_ret": -1.529,
+     "usual_move": 2.326,
+     "volume_x": 0.904,
+     "why": "Swings about 2.3% on a normal day, with normal trading volume today."
+    },
+    {
+     "rank": 6,
+     "symbol": "LLOYDSME",
+     "sector": "Metals & Mining",
+     "close": 1583.9,
+     "today_ret": 0.546,
+     "usual_move": 3.129,
+     "volume_x": 0.44,
+     "why": "Swings about 3.1% on a normal day, but was quieter than usual today."
+    }
+   ]
+  },
+  {
+   "name": "Financial Services",
+   "move": -0.453,
+   "up": 8,
+   "down": 24,
+   "n": 68,
+   "picks": [
+    {
+     "rank": 1,
+     "symbol": "CUB",
+     "sector": "Financial Services",
+     "close": 202.12,
+     "today_ret": -2.216,
+     "usual_move": 4.893,
+     "volume_x": 0.899,
+     "why": "Swings about 4.9% on a normal day, with normal trading volume today."
+    },
+    {
+     "rank": 2,
+     "symbol": "UJJIVANSFB",
+     "sector": "Financial Services",
+     "close": 52.25,
+     "today_ret": 0.404,
+     "usual_move": 3.9,
+     "volume_x": 1.373,
+     "why": "Swings about 3.9% on a normal day, with normal trading volume today."
+    },
+    {
+     "rank": 3,
+     "symbol": "BANDHANBNK",
+     "sector": "Financial Services",
+     "close": 154.6,
+     "today_ret": -1.972,
+     "usual_move": 3.314,
+     "volume_x": 1.609,
+     "why": "Swings about 3.3% on a normal day and traded 1.6x its usual volume today."
+    },
+    {
+     "rank": 4,
+     "symbol": "MCX",
+     "sector": "Financial Services",
+     "close": 3963.0,
+     "today_ret": -3.974,
+     "usual_move": 3.554,
+     "volume_x": 1.219,
+     "why": "Swings about 3.6% on a normal day, with normal trading volume today."
+    },
+    {
+     "rank": 5,
+     "symbol": "KARURVYSYA",
+     "sector": "Financial Services",
+     "close": 321.4,
+     "today_ret": 1.548,
+     "usual_move": 4.459,
+     "volume_x": 1.092,
+     "why": "Swings about 4.5% on a normal day, with normal trading volume today."
+    },
+    {
+     "rank": 6,
+     "symbol": "KFINTECH",
+     "sector": "Financial Services",
+     "close": 984.1,
+     "today_ret": -3.14,
+     "usual_move": 3.21,
+     "volume_x": 1.148,
+     "why": "Swings about 3.2% on a normal day, with normal trading volume today."
+    }
+   ]
+  },
+  {
+   "name": "Construction",
+   "move": -0.326,
+   "up": 1,
+   "down": 1,
+   "n": 3,
+   "picks": [
+    {
+     "rank": 1,
+     "symbol": "ENGINERSIN",
+     "sector": "Construction",
+     "close": 300.7,
+     "today_ret": -2.227,
+     "usual_move": 3.814,
+     "volume_x": 0.721,
+     "why": "Swings about 3.8% on a normal day, but was quieter than usual today."
+    },
+    {
+     "rank": 2,
+     "symbol": "LT",
+     "sector": "Construction",
+     "close": 4261.0,
+     "today_ret": 2.048,
+     "usual_move": 1.623,
+     "volume_x": 2.063,
+     "why": "Swings about 1.6% on a normal day and traded 2.1x its usual volume today."
+    },
+    {
+     "rank": 3,
+     "symbol": "RVNL",
+     "sector": "Construction",
+     "close": 183.86,
+     "today_ret": -0.799,
+     "usual_move": 2.929,
+     "volume_x": 0.565,
+     "why": "Swings about 2.9% on a normal day, but was quieter than usual today."
+    }
+   ]
+  },
+  {
+   "name": "Capital Goods",
+   "move": -0.298,
+   "up": 9,
+   "down": 15,
+   "n": 47,
+   "picks": [
+    {
+     "rank": 1,
+     "symbol": "KIRLOSENG",
+     "sector": "Capital Goods",
+     "close": 1559.0,
+     "today_ret": -1.95,
+     "usual_move": 4.122,
+     "volume_x": 1.671,
+     "why": "Swings about 4.1% on a normal day and traded 1.7x its usual volume today."
+    },
+    {
+     "rank": 2,
+     "symbol": "FINCABLES",
+     "sector": "Capital Goods",
+     "close": 1139.0,
+     "today_ret": -3.442,
+     "usual_move": 3.752,
+     "volume_x": 0.871,
+     "why": "Swings about 3.8% on a normal day, with normal trading volume today."
+    },
+    {
+     "rank": 3,
+     "symbol": "AEQUS",
+     "sector": "Capital Goods",
+     "close": 222.8,
+     "today_ret": 1.837,
+     "usual_move": 4.142,
+     "volume_x": 1.246,
+     "why": "Swings about 4.1% on a normal day, with normal trading volume today."
+    },
+    {
+     "rank": 4,
+     "symbol": "PTCIL",
+     "sector": "Capital Goods",
+     "close": 24850.0,
+     "today_ret": -0.52,
+     "usual_move": 4.01,
+     "volume_x": 0.803,
+     "why": "Swings about 4.0% on a normal day, with normal trading volume today."
+    },
+    {
+     "rank": 5,
+     "symbol": "SYRMA",
+     "sector": "Capital Goods",
+     "close": 1608.8,
+     "today_ret": -3.084,
+     "usual_move": 3.681,
+     "volume_x": 0.788,
+     "why": "Swings about 3.7% on a normal day, but was quieter than usual today."
+    },
+    {
+     "rank": 6,
+     "symbol": "LLOYDSENGG",
+     "sector": "Capital Goods",
+     "close": 80.56,
+     "today_ret": 2.285,
+     "usual_move": 3.738,
+     "volume_x": 0.866,
+     "why": "Swings about 3.7% on a normal day, with normal trading volume today."
+    }
+   ]
+  },
+  {
+   "name": "Power",
+   "move": -0.224,
+   "up": 0,
+   "down": 2,
+   "n": 8,
+   "picks": [
+    {
+     "rank": 1,
+     "symbol": "POWERGRID",
+     "sector": "Power",
+     "close": 263.5,
+     "today_ret": -1.771,
+     "usual_move": 2.509,
+     "volume_x": 1.247,
+     "why": "Swings about 2.5% on a normal day, with normal trading volume today."
+    },
+    {
+     "rank": 2,
+     "symbol": "ADANIGREEN",
+     "sector": "Power",
+     "close": 1147.2,
+     "today_ret": 0.14,
+     "usual_move": 3.587,
+     "volume_x": 0.348,
+     "why": "Swings about 3.6% on a normal day, but was quieter than usual today."
+    },
+    {
+     "rank": 3,
+     "symbol": "ADANIENSOL",
+     "sector": "Power",
+     "close": 1340.4,
+     "today_ret": 0.646,
+     "usual_move": 3.56,
+     "volume_x": 0.277,
+     "why": "Swings about 3.6% on a normal day, but was quieter than usual today."
+    },
+    {
+     "rank": 4,
+     "symbol": "JSWENERGY",
+     "sector": "Power",
+     "close": 495.5,
+     "today_ret": 0.212,
+     "usual_move": 2.986,
+     "volume_x": 0.348,
+     "why": "Swings about 3.0% on a normal day, but was quieter than usual today."
+    },
+    {
+     "rank": 5,
+     "symbol": "ADANIPOWER",
+     "sector": "Power",
+     "close": 192.39,
+     "today_ret": 0.839,
+     "usual_move": 2.949,
+     "volume_x": 0.289,
+     "why": "Swings about 2.9% on a normal day, but was quieter than usual today."
+    },
+    {
+     "rank": 6,
+     "symbol": "TATAPOWER",
+     "sector": "Power",
+     "close": 324.8,
+     "today_ret": -1.126,
+     "usual_move": 2.015,
+     "volume_x": 0.621,
+     "why": "Swings about 2.0% on a normal day, but was quieter than usual today."
+    }
+   ]
+  },
+  {
+   "name": "Information Technology",
+   "move": 0.072,
+   "up": 3,
+   "down": 4,
+   "n": 16,
+   "picks": [
+    {
+     "rank": 1,
+     "symbol": "E2E",
+     "sector": "Information Technology",
+     "close": 450.0,
+     "today_ret": 2.529,
+     "usual_move": 5.202,
+     "volume_x": 2.872,
+     "why": "Swings about 5.2% on a normal day and traded 2.9x its usual volume today."
+    },
+    {
+     "rank": 2,
+     "symbol": "BBOX",
+     "sector": "Information Technology",
+     "close": 1022.5,
+     "today_ret": -4.031,
+     "usual_move": 5.637,
+     "volume_x": 0.815,
+     "why": "Swings about 5.6% on a normal day, with normal trading volume today."
+    },
+    {
+     "rank": 3,
+     "symbol": "MPHASIS",
+     "sector": "Information Technology",
+     "close": 2524.8,
+     "today_ret": 4.331,
+     "usual_move": 3.174,
+     "volume_x": 3.678,
+     "why": "Swings about 3.2% on a normal day and traded 3.7x its usual volume today."
+    },
+    {
+     "rank": 4,
+     "symbol": "TECHM",
+     "sector": "Information Technology",
+     "close": 958.35,
+     "today_ret": 0.985,
+     "usual_move": 3.713,
+     "volume_x": 1.909,
+     "why": "Swings about 3.7% on a normal day and traded 1.9x its usual volume today."
+    },
+    {
+     "rank": 5,
+     "symbol": "CYIENT",
+     "sector": "Information Technology",
+     "close": 1408.5,
+     "today_ret": -4.677,
+     "usual_move": 3.557,
+     "volume_x": 0.641,
+     "why": "Swings about 3.6% on a normal day, but was quieter than usual today."
+    },
+    {
+     "rank": 6,
+     "symbol": "TATAELXSI",
+     "sector": "Information Technology",
+     "close": 3779.8,
+     "today_ret": -0.427,
+     "usual_move": 3.752,
+     "volume_x": 0.657,
+     "why": "Swings about 3.8% on a normal day, but was quieter than usual today."
+    }
+   ]
   }
  ],
  "sector_note": {
@@ -1683,5 +2887,1947 @@
  "screen_note": {
   "floor": 15,
   "stocks": 580
+ },
+ "view": {
+  "lists": {
+   "wide": {
+    "title": "More movement",
+    "sub": "All NSE stocks that trade Rs 50 crore or more a day",
+    "picks": [
+     {
+      "symbol": "E2E",
+      "sector": "Information Technology",
+      "close": 450.0,
+      "open": 425.0,
+      "high": 457.9,
+      "low": 417.0,
+      "prev_close": 438.9,
+      "official_close": 449.6,
+      "volume": 4010724.0,
+      "vol_ratio": 2.872,
+      "range_today_pct": 9.089,
+      "avg_range_pct": 5.202,
+      "tight6": 21.4,
+      "delivery_ratio": 0.757,
+      "trades": 30225.6,
+      "score": 97.559,
+      "today_ret": 2.529,
+      "median_turnover_cr": 71.741,
+      "rank": 1,
+      "usual_move": 5.202,
+      "volume_x": 2.872,
+      "why": "Swings about 5.2% on a normal day and traded 2.9x its usual volume today.",
+      "peer_txt": "Information Technology today: average +0.1%, 3 of 16 stocks up 1%+, 4 down 1%+"
+     },
+     {
+      "symbol": "PATANJALI",
+      "sector": "Fast Moving Consumer Goods",
+      "close": 329.5,
+      "open": 355.0,
+      "high": 356.7,
+      "low": 318.6,
+      "prev_close": 353.95,
+      "official_close": 329.5,
+      "volume": 31282704.0,
+      "vol_ratio": 7.195,
+      "range_today_pct": 11.563,
+      "avg_range_pct": 4.394,
+      "tight6": 25.508,
+      "delivery_ratio": 0.407,
+      "trades": 58643.3,
+      "score": 97.475,
+      "today_ret": -6.908,
+      "median_turnover_cr": 132.225,
+      "rank": 2,
+      "usual_move": 4.394,
+      "volume_x": 7.195,
+      "why": "Swings about 4.4% on a normal day and traded 7.2x its usual volume today.",
+      "peer_txt": "Fast Moving Consumer Goods today: average -1.0%, 3 of 15 stocks up 1%+, 4 down 1%+"
+     },
+     {
+      "symbol": "SWIGGY",
+      "sector": "Consumer Services",
+      "close": 216.02,
+      "open": 204.21,
+      "high": 218.72,
+      "low": 202.27,
+      "prev_close": 204.21,
+      "official_close": 216.02,
+      "volume": 138601660.0,
+      "vol_ratio": 3.045,
+      "range_today_pct": 7.615,
+      "avg_range_pct": 4.988,
+      "tight6": 24.178,
+      "delivery_ratio": 0.575,
+      "trades": 189577.75,
+      "score": 96.38,
+      "today_ret": 5.783,
+      "median_turnover_cr": 305.428,
+      "rank": 3,
+      "usual_move": 4.988,
+      "volume_x": 3.045,
+      "why": "Swings about 5.0% on a normal day and traded 3.0x its usual volume today.",
+      "peer_txt": "Consumer Services today: average +0.7%, 6 of 15 stocks up 1%+, 3 down 1%+"
+     },
+     {
+      "symbol": "CUPID",
+      "sector": "Fast Moving Consumer Goods",
+      "close": 444.0,
+      "open": 439.3,
+      "high": 444.7,
+      "low": 408.6,
+      "prev_close": 437.75,
+      "official_close": 442.25,
+      "volume": 37227163.0,
+      "vol_ratio": 2.659,
+      "range_today_pct": 8.131,
+      "avg_range_pct": 4.21,
+      "tight6": 14.955,
+      "delivery_ratio": 0.586,
+      "trades": 129062.15,
+      "score": 95.539,
+      "today_ret": 1.428,
+      "median_turnover_cr": 579.143,
+      "rank": 4,
+      "usual_move": 4.21,
+      "volume_x": 2.659,
+      "why": "Swings about 4.2% on a normal day and traded 2.7x its usual volume today.",
+      "peer_txt": "Fast Moving Consumer Goods today: average -1.0%, 3 of 15 stocks up 1%+, 4 down 1%+"
+     },
+     {
+      "symbol": "WELSPUNLIV",
+      "sector": "Textiles",
+      "close": 290.75,
+      "open": 294.0,
+      "high": 302.85,
+      "low": 287.3,
+      "prev_close": 284.6,
+      "official_close": 291.1,
+      "volume": 19904015.0,
+      "vol_ratio": 3.731,
+      "range_today_pct": 5.348,
+      "avg_range_pct": 4.097,
+      "tight6": 7.463,
+      "delivery_ratio": 0.537,
+      "trades": 66829.3,
+      "score": 91.835,
+      "today_ret": 2.161,
+      "median_turnover_cr": 82.584,
+      "rank": 5,
+      "usual_move": 4.097,
+      "volume_x": 3.731,
+      "why": "Swings about 4.1% on a normal day and traded 3.7x its usual volume today.",
+      "peer_txt": "No NSE sector label"
+     },
+     {
+      "symbol": "RAIN",
+      "sector": "Chemicals",
+      "close": 147.95,
+      "open": 156.8,
+      "high": 156.96,
+      "low": 147.7,
+      "prev_close": 154.89,
+      "official_close": 148.4,
+      "volume": 4431325.0,
+      "vol_ratio": 1.732,
+      "range_today_pct": 6.259,
+      "avg_range_pct": 3.995,
+      "tight6": 12.842,
+      "delivery_ratio": 1.053,
+      "trades": 17800.7,
+      "score": 90.657,
+      "today_ret": -4.481,
+      "median_turnover_cr": 59.136,
+      "rank": 6,
+      "usual_move": 3.995,
+      "volume_x": 1.732,
+      "why": "Swings about 4.0% on a normal day and traded 1.7x its usual volume today.",
+      "peer_txt": "Chemicals today: average -1.2%, 3 of 9 stocks up 1%+, 4 down 1%+"
+     },
+     {
+      "symbol": "VMM",
+      "sector": "Consumer Services",
+      "close": 79.25,
+      "open": 83.6,
+      "high": 83.75,
+      "low": 78.85,
+      "prev_close": 83.18,
+      "official_close": 79.25,
+      "volume": 37938622.0,
+      "vol_ratio": 4.094,
+      "range_today_pct": 6.183,
+      "avg_range_pct": 3.574,
+      "tight6": 12.782,
+      "delivery_ratio": 0.858,
+      "trades": 43157.8,
+      "score": 88.047,
+      "today_ret": -4.725,
+      "median_turnover_cr": 74.707,
+      "rank": 7,
+      "usual_move": 3.574,
+      "volume_x": 4.094,
+      "why": "Swings about 3.6% on a normal day and traded 4.1x its usual volume today.",
+      "peer_txt": "Consumer Services today: average +0.7%, 6 of 15 stocks up 1%+, 3 down 1%+"
+     },
+     {
+      "symbol": "CHENNPETRO",
+      "sector": "Oil Gas & Consumable Fuels",
+      "close": 1144.0,
+      "open": 1129.0,
+      "high": 1171.3,
+      "low": 1111.3,
+      "prev_close": 1125.9,
+      "official_close": 1143.4,
+      "volume": 1087810.0,
+      "vol_ratio": 1.365,
+      "range_today_pct": 5.245,
+      "avg_range_pct": 3.99,
+      "tight6": 13.077,
+      "delivery_ratio": 0.626,
+      "trades": 35763.5,
+      "score": 87.458,
+      "today_ret": 1.608,
+      "median_turnover_cr": 179.798,
+      "rank": 8,
+      "usual_move": 3.99,
+      "volume_x": 1.365,
+      "why": "Swings about 4.0% on a normal day, with normal trading volume today.",
+      "peer_txt": "Oil Gas & Consumable Fuels today: average -1.0%, 2 of 12 stocks up 1%+, 2 down 1%+"
+     },
+     {
+      "symbol": "STYLEBAAZA",
+      "sector": null,
+      "close": 696.0,
+      "open": 656.9,
+      "high": 698.65,
+      "low": 656.85,
+      "prev_close": 649.5,
+      "official_close": 695.2,
+      "volume": 3719385.0,
+      "vol_ratio": 1.468,
+      "range_today_pct": 6.006,
+      "avg_range_pct": 3.725,
+      "tight6": 17.608,
+      "delivery_ratio": 0.722,
+      "trades": 20880.6,
+      "score": 87.121,
+      "today_ret": 7.159,
+      "median_turnover_cr": 57.092,
+      "rank": 9,
+      "usual_move": 3.725,
+      "volume_x": 1.468,
+      "why": "Swings about 3.7% on a normal day, with normal trading volume today.",
+      "peer_txt": "No NSE sector label"
+     },
+     {
+      "symbol": "CUB",
+      "sector": "Financial Services",
+      "close": 202.12,
+      "open": 208.74,
+      "high": 213.75,
+      "low": 201.4,
+      "prev_close": 206.7,
+      "official_close": 202.12,
+      "volume": 5851489.0,
+      "vol_ratio": 0.899,
+      "range_today_pct": 6.11,
+      "avg_range_pct": 4.893,
+      "tight6": 10.187,
+      "delivery_ratio": 1.047,
+      "trades": 64424.9,
+      "score": 86.532,
+      "today_ret": -2.216,
+      "median_turnover_cr": 69.453,
+      "rank": 10,
+      "usual_move": 4.893,
+      "volume_x": 0.899,
+      "why": "Swings about 4.9% on a normal day, with normal trading volume today.",
+      "peer_txt": "Financial Services today: average -0.5%, 8 of 68 stocks up 1%+, 24 down 1%+"
+     },
+     {
+      "symbol": "SHILPAMED",
+      "sector": "Healthcare",
+      "close": 972.0,
+      "open": 961.0,
+      "high": 990.85,
+      "low": 950.0,
+      "prev_close": 956.1,
+      "official_close": 977.2,
+      "volume": 1171063.0,
+      "vol_ratio": 1.488,
+      "range_today_pct": 4.203,
+      "avg_range_pct": 4.278,
+      "tight6": 12.855,
+      "delivery_ratio": 0.99,
+      "trades": 35140.9,
+      "score": 84.848,
+      "today_ret": 1.663,
+      "median_turnover_cr": 68.165,
+      "rank": 11,
+      "usual_move": 4.278,
+      "volume_x": 1.488,
+      "why": "Swings about 4.3% on a normal day, with normal trading volume today.",
+      "peer_txt": "Healthcare today: average +1.0%, 12 of 27 stocks up 1%+, 3 down 1%+"
+     },
+     {
+      "symbol": "PGEL",
+      "sector": "Consumer Durables",
+      "close": 570.0,
+      "open": 550.45,
+      "high": 575.75,
+      "low": 547.05,
+      "prev_close": 546.0,
+      "official_close": 570.0,
+      "volume": 2557100.0,
+      "vol_ratio": 1.727,
+      "range_today_pct": 5.035,
+      "avg_range_pct": 3.561,
+      "tight6": 7.798,
+      "delivery_ratio": 0.897,
+      "trades": 31238.4,
+      "score": 83.923,
+      "today_ret": 4.396,
+      "median_turnover_cr": 54.312,
+      "rank": 12,
+      "usual_move": 3.561,
+      "volume_x": 1.727,
+      "why": "Swings about 3.6% on a normal day and traded 1.7x its usual volume today.",
+      "peer_txt": "Consumer Durables today: average +1.0%, 4 of 12 stocks up 1%+, 0 down 1%+"
+     },
+     {
+      "symbol": "MARSONS",
+      "sector": null,
+      "close": 200.0,
+      "open": 190.09,
+      "high": 203.86,
+      "low": 187.25,
+      "prev_close": 190.09,
+      "official_close": 200.74,
+      "volume": 5092870.0,
+      "vol_ratio": 0.708,
+      "range_today_pct": 8.305,
+      "avg_range_pct": 5.319,
+      "tight6": 16.625,
+      "delivery_ratio": 1.034,
+      "trades": 40856.1,
+      "score": 83.923,
+      "today_ret": 5.213,
+      "median_turnover_cr": 53.068,
+      "rank": 13,
+      "usual_move": 5.319,
+      "volume_x": 0.708,
+      "why": "Swings about 5.3% on a normal day, but was quieter than usual today.",
+      "peer_txt": "No NSE sector label"
+     },
+     {
+      "symbol": "UJJIVANSFB",
+      "sector": "Financial Services",
+      "close": 52.25,
+      "open": 52.6,
+      "high": 54.34,
+      "low": 52.14,
+      "prev_close": 52.04,
+      "official_close": 52.25,
+      "volume": 26599871.0,
+      "vol_ratio": 1.373,
+      "range_today_pct": 4.211,
+      "avg_range_pct": 3.9,
+      "tight6": 7.273,
+      "delivery_ratio": 0.862,
+      "trades": 43123.1,
+      "score": 83.502,
+      "today_ret": 0.404,
+      "median_turnover_cr": 104.287,
+      "rank": 14,
+      "usual_move": 3.9,
+      "volume_x": 1.373,
+      "why": "Swings about 3.9% on a normal day, with normal trading volume today.",
+      "peer_txt": "Financial Services today: average -0.5%, 8 of 68 stocks up 1%+, 24 down 1%+"
+     },
+     {
+      "symbol": "BBOX",
+      "sector": "Information Technology",
+      "close": 1022.5,
+      "open": 1059.8,
+      "high": 1059.8,
+      "low": 997.0,
+      "prev_close": 1065.45,
+      "official_close": 1021.35,
+      "volume": 1803775.0,
+      "vol_ratio": 0.815,
+      "range_today_pct": 6.142,
+      "avg_range_pct": 5.637,
+      "tight6": 16.43,
+      "delivery_ratio": 0.673,
+      "trades": 73694.15,
+      "score": 83.418,
+      "today_ret": -4.031,
+      "median_turnover_cr": 68.757,
+      "rank": 15,
+      "usual_move": 5.637,
+      "volume_x": 0.815,
+      "why": "Swings about 5.6% on a normal day, with normal trading volume today.",
+      "peer_txt": "Information Technology today: average +0.1%, 3 of 16 stocks up 1%+, 4 down 1%+"
+     },
+     {
+      "symbol": "KIRLOSENG",
+      "sector": "Capital Goods",
+      "close": 1559.0,
+      "open": 1595.0,
+      "high": 1603.0,
+      "low": 1543.7,
+      "prev_close": 1590.0,
+      "official_close": 1552.6,
+      "volume": 541759.0,
+      "vol_ratio": 1.671,
+      "range_today_pct": 3.804,
+      "avg_range_pct": 4.122,
+      "tight6": 13.746,
+      "delivery_ratio": 1.344,
+      "trades": 27977.15,
+      "score": 82.492,
+      "today_ret": -1.95,
+      "median_turnover_cr": 68.846,
+      "rank": 16,
+      "usual_move": 4.122,
+      "volume_x": 1.671,
+      "why": "Swings about 4.1% on a normal day and traded 1.7x its usual volume today.",
+      "peer_txt": "Capital Goods today: average -0.3%, 9 of 47 stocks up 1%+, 15 down 1%+"
+     },
+     {
+      "symbol": "FINCABLES",
+      "sector": "Capital Goods",
+      "close": 1139.0,
+      "open": 1188.4,
+      "high": 1191.9,
+      "low": 1123.2,
+      "prev_close": 1179.6,
+      "official_close": 1130.2,
+      "volume": 547449.0,
+      "vol_ratio": 0.871,
+      "range_today_pct": 6.032,
+      "avg_range_pct": 3.752,
+      "tight6": 11.835,
+      "delivery_ratio": 1.101,
+      "trades": 29779.65,
+      "score": 82.239,
+      "today_ret": -3.442,
+      "median_turnover_cr": 69.64,
+      "rank": 17,
+      "usual_move": 3.752,
+      "volume_x": 0.871,
+      "why": "Swings about 3.8% on a normal day, with normal trading volume today.",
+      "peer_txt": "Capital Goods today: average -0.3%, 9 of 47 stocks up 1%+, 15 down 1%+"
+     },
+     {
+      "symbol": "AARTIPHARM",
+      "sector": "Healthcare",
+      "close": 1182.0,
+      "open": 1218.0,
+      "high": 1225.0,
+      "low": 1165.5,
+      "prev_close": 1219.4,
+      "official_close": 1186.3,
+      "volume": 570755.0,
+      "vol_ratio": 0.873,
+      "range_today_pct": 5.034,
+      "avg_range_pct": 3.933,
+      "tight6": 12.149,
+      "delivery_ratio": 1.097,
+      "trades": 33547.4,
+      "score": 81.987,
+      "today_ret": -3.067,
+      "median_turnover_cr": 57.113,
+      "rank": 18,
+      "usual_move": 3.933,
+      "volume_x": 0.873,
+      "why": "Swings about 3.9% on a normal day, with normal trading volume today.",
+      "peer_txt": "Healthcare today: average +1.0%, 12 of 27 stocks up 1%+, 3 down 1%+"
+     },
+     {
+      "symbol": "BANDHANBNK",
+      "sector": "Financial Services",
+      "close": 154.6,
+      "open": 158.6,
+      "high": 161.99,
+      "low": 153.5,
+      "prev_close": 157.71,
+      "official_close": 154.6,
+      "volume": 12770108.0,
+      "vol_ratio": 1.609,
+      "range_today_pct": 5.492,
+      "avg_range_pct": 3.314,
+      "tight6": 6.028,
+      "delivery_ratio": 0.801,
+      "trades": 53391.6,
+      "score": 81.229,
+      "today_ret": -1.972,
+      "median_turnover_cr": 164.929,
+      "rank": 19,
+      "usual_move": 3.314,
+      "volume_x": 1.609,
+      "why": "Swings about 3.3% on a normal day and traded 1.6x its usual volume today.",
+      "peer_txt": "Financial Services today: average -0.5%, 8 of 68 stocks up 1%+, 24 down 1%+"
+     },
+     {
+      "symbol": "MCX",
+      "sector": "Financial Services",
+      "close": 3963.0,
+      "open": 4130.0,
+      "high": 4160.0,
+      "low": 3960.0,
+      "prev_close": 4127.0,
+      "official_close": 3963.0,
+      "volume": 2818701.0,
+      "vol_ratio": 1.219,
+      "range_today_pct": 5.047,
+      "avg_range_pct": 3.554,
+      "tight6": 5.524,
+      "delivery_ratio": 1.089,
+      "trades": 120455.3,
+      "score": 80.976,
+      "today_ret": -3.974,
+      "median_turnover_cr": 690.688,
+      "rank": 20,
+      "usual_move": 3.554,
+      "volume_x": 1.219,
+      "why": "Swings about 3.6% on a normal day, with normal trading volume today.",
+      "peer_txt": "Financial Services today: average -0.5%, 8 of 68 stocks up 1%+, 24 down 1%+"
+     }
+    ]
+   },
+   "easy": {
+    "title": "Easy to trade",
+    "sub": "Large stocks, Rs 100 crore or more a day (Nifty 500)",
+    "picks": [
+     {
+      "rank": 1,
+      "symbol": "PATANJALI",
+      "sector": "Fast Moving Consumer Goods",
+      "close": 329.5,
+      "today_ret": -6.91,
+      "usual_move": 4.39,
+      "volume_x": 7.19,
+      "why": "Swings about 4.4% on a normal day and traded 7.2x its usual volume today."
+     },
+     {
+      "rank": 2,
+      "symbol": "SWIGGY",
+      "sector": "Consumer Services",
+      "close": 216.02,
+      "today_ret": 5.78,
+      "usual_move": 4.99,
+      "volume_x": 3.05,
+      "why": "Swings about 5.0% on a normal day and traded 3.0x its usual volume today."
+     },
+     {
+      "rank": 3,
+      "symbol": "CUPID",
+      "sector": "Fast Moving Consumer Goods",
+      "close": 444.0,
+      "today_ret": 1.43,
+      "usual_move": 4.21,
+      "volume_x": 2.66,
+      "why": "Swings about 4.2% on a normal day and traded 2.7x its usual volume today."
+     },
+     {
+      "rank": 4,
+      "symbol": "CHENNPETRO",
+      "sector": "Oil Gas & Consumable Fuels",
+      "close": 1144.0,
+      "today_ret": 1.61,
+      "usual_move": 3.99,
+      "volume_x": 1.36,
+      "why": "Swings about 4.0% on a normal day, with normal trading volume today."
+     },
+     {
+      "rank": 5,
+      "symbol": "MCX",
+      "sector": "Financial Services",
+      "close": 3963.0,
+      "today_ret": -3.97,
+      "usual_move": 3.55,
+      "volume_x": 1.22,
+      "why": "Swings about 3.5% on a normal day, with normal trading volume today."
+     },
+     {
+      "rank": 6,
+      "symbol": "BANDHANBNK",
+      "sector": "Financial Services",
+      "close": 154.6,
+      "today_ret": -1.97,
+      "usual_move": 3.31,
+      "volume_x": 1.61,
+      "why": "Swings about 3.3% on a normal day and traded 1.6x its usual volume today."
+     },
+     {
+      "rank": 7,
+      "symbol": "MOTHERSON",
+      "sector": "Automobile and Auto Components",
+      "close": 169.0,
+      "today_ret": 0.75,
+      "usual_move": 3.33,
+      "volume_x": 2.8,
+      "why": "Swings about 3.3% on a normal day and traded 2.8x its usual volume today."
+     },
+     {
+      "rank": 8,
+      "symbol": "MPHASIS",
+      "sector": "Information Technology",
+      "close": 2524.8,
+      "today_ret": 4.33,
+      "usual_move": 3.17,
+      "volume_x": 3.68,
+      "why": "Swings about 3.2% on a normal day and traded 3.7x its usual volume today."
+     },
+     {
+      "rank": 9,
+      "symbol": "HFCL",
+      "sector": "Telecommunication",
+      "close": 183.99,
+      "today_ret": 3.32,
+      "usual_move": 5.24,
+      "volume_x": 0.79,
+      "why": "Swings about 5.2% on a normal day, but was quieter than usual today."
+     },
+     {
+      "rank": 10,
+      "symbol": "SYRMA",
+      "sector": "Capital Goods",
+      "close": 1608.8,
+      "today_ret": -3.08,
+      "usual_move": 3.68,
+      "volume_x": 0.79,
+      "why": "Swings about 3.7% on a normal day, but was quieter than usual today."
+     },
+     {
+      "rank": 11,
+      "symbol": "KARURVYSYA",
+      "sector": "Financial Services",
+      "close": 321.4,
+      "today_ret": 1.55,
+      "usual_move": 4.46,
+      "volume_x": 1.09,
+      "why": "Swings about 4.5% on a normal day, with normal trading volume today."
+     },
+     {
+      "rank": 12,
+      "symbol": "TMCV",
+      "sector": "Capital Goods",
+      "close": 410.7,
+      "today_ret": -0.56,
+      "usual_move": 3.69,
+      "volume_x": 1.28,
+      "why": "Swings about 3.7% on a normal day, with normal trading volume today."
+     },
+     {
+      "rank": 13,
+      "symbol": "TECHM",
+      "sector": "Information Technology",
+      "close": 958.35,
+      "today_ret": 0.99,
+      "usual_move": 3.71,
+      "volume_x": 1.91,
+      "why": "Swings about 3.7% on a normal day and traded 1.9x its usual volume today."
+     },
+     {
+      "rank": 14,
+      "symbol": "UPL",
+      "sector": "Chemicals",
+      "close": 514.45,
+      "today_ret": -3.0,
+      "usual_move": 3.56,
+      "volume_x": 0.77,
+      "why": "Swings about 3.6% on a normal day, but was quieter than usual today."
+     },
+     {
+      "rank": 15,
+      "symbol": "WELCORP",
+      "sector": "Capital Goods",
+      "close": 2215.0,
+      "today_ret": 2.58,
+      "usual_move": 3.88,
+      "volume_x": 1.08,
+      "why": "Swings about 3.9% on a normal day, with normal trading volume today."
+     },
+     {
+      "rank": 16,
+      "symbol": "GLENMARK",
+      "sector": "Healthcare",
+      "close": 3083.1,
+      "today_ret": 4.37,
+      "usual_move": 2.82,
+      "volume_x": 1.73,
+      "why": "Swings about 2.8% on a normal day and traded 1.7x its usual volume today."
+     },
+     {
+      "rank": 17,
+      "symbol": "RADICO",
+      "sector": "Fast Moving Consumer Goods",
+      "close": 4400.0,
+      "today_ret": -4.45,
+      "usual_move": 2.76,
+      "volume_x": 2.28,
+      "why": "Swings about 2.8% on a normal day and traded 2.3x its usual volume today."
+     },
+     {
+      "rank": 18,
+      "symbol": "LODHA",
+      "sector": "Realty",
+      "close": 1248.0,
+      "today_ret": -0.89,
+      "usual_move": 3.92,
+      "volume_x": 1.31,
+      "why": "Swings about 3.9% on a normal day, with normal trading volume today."
+     },
+     {
+      "rank": 19,
+      "symbol": "VAML",
+      "sector": "Metals & Mining",
+      "close": 386.5,
+      "today_ret": 1.79,
+      "usual_move": 4.37,
+      "volume_x": 1.12,
+      "why": "Swings about 4.4% on a normal day, with normal trading volume today."
+     },
+     {
+      "rank": 20,
+      "symbol": "GODREJPROP",
+      "sector": "Realty",
+      "close": 1908.1,
+      "today_ret": -0.15,
+      "usual_move": 3.56,
+      "volume_x": 0.73,
+      "why": "Swings about 3.6% on a normal day, but was quieter than usual today."
+     }
+    ]
+   }
+  },
+  "sectors": [
+   {
+    "name": "Telecommunication",
+    "move": 1.518,
+    "up": 1,
+    "down": 0,
+    "n": 3,
+    "picks": [
+     {
+      "rank": 1,
+      "symbol": "HFCL",
+      "sector": "Telecommunication",
+      "close": 183.99,
+      "today_ret": 3.319,
+      "usual_move": 5.235,
+      "volume_x": 0.793,
+      "why": "Swings about 5.2% on a normal day, but was quieter than usual today."
+     },
+     {
+      "rank": 2,
+      "symbol": "INDUSTOWER",
+      "sector": "Telecommunication",
+      "close": 381.15,
+      "today_ret": 0.994,
+      "usual_move": 1.91,
+      "volume_x": 1.129,
+      "why": "Swings about 1.9% on a normal day, with normal trading volume today."
+     },
+     {
+      "rank": 3,
+      "symbol": "BHARTIARTL",
+      "sector": "Telecommunication",
+      "close": 2021.2,
+      "today_ret": 0.243,
+      "usual_move": 2.113,
+      "volume_x": 1.014,
+      "why": "Swings about 2.1% on a normal day, with normal trading volume today."
+     }
+    ]
+   },
+   {
+    "name": "Media Entertainment & Publication",
+    "move": -1.457,
+    "up": 0,
+    "down": 3,
+    "n": 3,
+    "picks": [
+     {
+      "rank": 1,
+      "symbol": "PFOCUS",
+      "sector": "Media Entertainment & Publication",
+      "close": 240.5,
+      "today_ret": -1.732,
+      "usual_move": 5.992,
+      "volume_x": 0.741,
+      "why": "Swings about 6.0% on a normal day, but was quieter than usual today."
+     },
+     {
+      "rank": 2,
+      "symbol": "ZEEL",
+      "sector": "Media Entertainment & Publication",
+      "close": 67.6,
+      "today_ret": -1.184,
+      "usual_move": 2.783,
+      "volume_x": 0.952,
+      "why": "Swings about 2.8% on a normal day, with normal trading volume today."
+     },
+     {
+      "rank": 3,
+      "symbol": "PVRINOX",
+      "sector": "Media Entertainment & Publication",
+      "close": 1665.0,
+      "today_ret": -1.456,
+      "usual_move": 3.409,
+      "volume_x": 0.478,
+      "why": "Swings about 3.4% on a normal day, but was quieter than usual today."
+     }
+    ]
+   },
+   {
+    "name": "Chemicals",
+    "move": -1.163,
+    "up": 3,
+    "down": 4,
+    "n": 9,
+    "picks": [
+     {
+      "rank": 1,
+      "symbol": "RAIN",
+      "sector": "Chemicals",
+      "close": 147.95,
+      "today_ret": -4.481,
+      "usual_move": 3.995,
+      "volume_x": 1.732,
+      "why": "Swings about 4.0% on a normal day and traded 1.7x its usual volume today."
+     },
+     {
+      "rank": 2,
+      "symbol": "TATACHEM",
+      "sector": "Chemicals",
+      "close": 670.0,
+      "today_ret": -4.958,
+      "usual_move": 4.097,
+      "volume_x": 0.441,
+      "why": "Swings about 4.1% on a normal day, but was quieter than usual today."
+     },
+     {
+      "rank": 3,
+      "symbol": "UPL",
+      "sector": "Chemicals",
+      "close": 514.45,
+      "today_ret": -2.998,
+      "usual_move": 3.559,
+      "volume_x": 0.768,
+      "why": "Swings about 3.6% on a normal day, but was quieter than usual today."
+     },
+     {
+      "rank": 4,
+      "symbol": "PIIND",
+      "sector": "Chemicals",
+      "close": 1363.6,
+      "today_ret": 1.647,
+      "usual_move": 4.006,
+      "volume_x": 0.594,
+      "why": "Swings about 4.0% on a normal day, but was quieter than usual today."
+     },
+     {
+      "rank": 5,
+      "symbol": "HSCL",
+      "sector": "Chemicals",
+      "close": 588.5,
+      "today_ret": -2.006,
+      "usual_move": 3.199,
+      "volume_x": 0.306,
+      "why": "Swings about 3.2% on a normal day, but was quieter than usual today."
+     },
+     {
+      "rank": 6,
+      "symbol": "SOLARINDS",
+      "sector": "Chemicals",
+      "close": 20100.0,
+      "today_ret": 1.132,
+      "usual_move": 2.704,
+      "volume_x": 0.771,
+      "why": "Swings about 2.7% on a normal day, but was quieter than usual today."
+     }
+    ]
+   },
+   {
+    "name": "Automobile and Auto Components",
+    "move": 1.091,
+    "up": 10,
+    "down": 0,
+    "n": 19,
+    "picks": [
+     {
+      "rank": 1,
+      "symbol": "MOTHERSON",
+      "sector": "Automobile and Auto Components",
+      "close": 169.0,
+      "today_ret": 0.745,
+      "usual_move": 3.331,
+      "volume_x": 2.797,
+      "why": "Swings about 3.3% on a normal day and traded 2.8x its usual volume today."
+     },
+     {
+      "rank": 2,
+      "symbol": "SANSERA",
+      "sector": "Automobile and Auto Components",
+      "close": 5420.0,
+      "today_ret": 1.647,
+      "usual_move": 3.47,
+      "volume_x": 1.884,
+      "why": "Swings about 3.5% on a normal day and traded 1.9x its usual volume today."
+     },
+     {
+      "rank": 3,
+      "symbol": "UNOMINDA",
+      "sector": "Automobile and Auto Components",
+      "close": 1451.6,
+      "today_ret": 2.413,
+      "usual_move": 2.871,
+      "volume_x": 0.969,
+      "why": "Swings about 2.9% on a normal day, with normal trading volume today."
+     },
+     {
+      "rank": 4,
+      "symbol": "BHARATFORG",
+      "sector": "Automobile and Auto Components",
+      "close": 1975.0,
+      "today_ret": 3.139,
+      "usual_move": 2.618,
+      "volume_x": 1.236,
+      "why": "Swings about 2.6% on a normal day, with normal trading volume today."
+     },
+     {
+      "rank": 5,
+      "symbol": "SONACOMS",
+      "sector": "Automobile and Auto Components",
+      "close": 999.0,
+      "today_ret": 1.939,
+      "usual_move": 2.573,
+      "volume_x": 1.907,
+      "why": "Swings about 2.6% on a normal day and traded 1.9x its usual volume today."
+     },
+     {
+      "rank": 6,
+      "symbol": "BAJAJ-AUTO",
+      "sector": "Automobile and Auto Components",
+      "close": 10763.0,
+      "today_ret": 1.223,
+      "usual_move": 2.546,
+      "volume_x": 1.285,
+      "why": "Swings about 2.5% on a normal day, with normal trading volume today."
+     }
+    ]
+   },
+   {
+    "name": "Realty",
+    "move": -1.077,
+    "up": 1,
+    "down": 3,
+    "n": 7,
+    "picks": [
+     {
+      "rank": 1,
+      "symbol": "PRESTIGE",
+      "sector": "Realty",
+      "close": 1739.4,
+      "today_ret": -3.097,
+      "usual_move": 3.661,
+      "volume_x": 0.858,
+      "why": "Swings about 3.7% on a normal day, with normal trading volume today."
+     },
+     {
+      "rank": 2,
+      "symbol": "LODHA",
+      "sector": "Realty",
+      "close": 1248.0,
+      "today_ret": -0.889,
+      "usual_move": 3.919,
+      "volume_x": 1.312,
+      "why": "Swings about 3.9% on a normal day, with normal trading volume today."
+     },
+     {
+      "rank": 3,
+      "symbol": "ANANTRAJ",
+      "sector": "Realty",
+      "close": 421.7,
+      "today_ret": -1.896,
+      "usual_move": 2.85,
+      "volume_x": 1.336,
+      "why": "Swings about 2.8% on a normal day, with normal trading volume today."
+     },
+     {
+      "rank": 4,
+      "symbol": "GODREJPROP",
+      "sector": "Realty",
+      "close": 1908.1,
+      "today_ret": -0.152,
+      "usual_move": 3.564,
+      "volume_x": 0.726,
+      "why": "Swings about 3.6% on a normal day, but was quieter than usual today."
+     },
+     {
+      "rank": 5,
+      "symbol": "OBEROIRLTY",
+      "sector": "Realty",
+      "close": 1865.0,
+      "today_ret": -2.11,
+      "usual_move": 2.963,
+      "volume_x": 0.447,
+      "why": "Swings about 3.0% on a normal day, but was quieter than usual today."
+     },
+     {
+      "rank": 6,
+      "symbol": "PHOENIXLTD",
+      "sector": "Realty",
+      "close": 2304.9,
+      "today_ret": -0.702,
+      "usual_move": 3.428,
+      "volume_x": 0.581,
+      "why": "Swings about 3.4% on a normal day, but was quieter than usual today."
+     }
+    ]
+   },
+   {
+    "name": "Oil Gas & Consumable Fuels",
+    "move": -1.028,
+    "up": 2,
+    "down": 2,
+    "n": 12,
+    "picks": [
+     {
+      "rank": 1,
+      "symbol": "CHENNPETRO",
+      "sector": "Oil Gas & Consumable Fuels",
+      "close": 1144.0,
+      "today_ret": 1.608,
+      "usual_move": 3.99,
+      "volume_x": 1.365,
+      "why": "Swings about 4.0% on a normal day, with normal trading volume today."
+     },
+     {
+      "rank": 2,
+      "symbol": "GAIL",
+      "sector": "Oil Gas & Consumable Fuels",
+      "close": 186.65,
+      "today_ret": -7.084,
+      "usual_move": 2.516,
+      "volume_x": 2.44,
+      "why": "Swings about 2.5% on a normal day and traded 2.4x its usual volume today."
+     },
+     {
+      "rank": 3,
+      "symbol": "AEGISLOG",
+      "sector": "Oil Gas & Consumable Fuels",
+      "close": 1372.0,
+      "today_ret": 0.542,
+      "usual_move": 3.824,
+      "volume_x": 0.525,
+      "why": "Swings about 3.8% on a normal day, but was quieter than usual today."
+     },
+     {
+      "rank": 4,
+      "symbol": "MRPL",
+      "sector": "Oil Gas & Consumable Fuels",
+      "close": 151.94,
+      "today_ret": -0.4,
+      "usual_move": 2.71,
+      "volume_x": 0.96,
+      "why": "Swings about 2.7% on a normal day, with normal trading volume today."
+     },
+     {
+      "rank": 5,
+      "symbol": "HINDPETRO",
+      "sector": "Oil Gas & Consumable Fuels",
+      "close": 394.45,
+      "today_ret": 1.154,
+      "usual_move": 2.098,
+      "volume_x": 1.339,
+      "why": "Swings about 2.1% on a normal day, with normal trading volume today."
+     },
+     {
+      "rank": 6,
+      "symbol": "PETRONET",
+      "sector": "Oil Gas & Consumable Fuels",
+      "close": 330.9,
+      "today_ret": -4.9,
+      "usual_move": 2.091,
+      "volume_x": 1.755,
+      "why": "Swings about 2.1% on a normal day and traded 1.8x its usual volume today."
+     }
+    ]
+   },
+   {
+    "name": "Consumer Durables",
+    "move": 1.022,
+    "up": 4,
+    "down": 0,
+    "n": 12,
+    "picks": [
+     {
+      "rank": 1,
+      "symbol": "PGEL",
+      "sector": "Consumer Durables",
+      "close": 570.0,
+      "today_ret": 4.396,
+      "usual_move": 3.561,
+      "volume_x": 1.727,
+      "why": "Swings about 3.6% on a normal day and traded 1.7x its usual volume today."
+     },
+     {
+      "rank": 2,
+      "symbol": "SKYGOLD",
+      "sector": "Consumer Durables",
+      "close": 888.0,
+      "today_ret": 3.587,
+      "usual_move": 5.63,
+      "volume_x": 1.173,
+      "why": "Swings about 5.6% on a normal day, with normal trading volume today."
+     },
+     {
+      "rank": 3,
+      "symbol": "CROMPTON",
+      "sector": "Consumer Durables",
+      "close": 211.22,
+      "today_ret": 1.685,
+      "usual_move": 3.308,
+      "volume_x": 0.946,
+      "why": "Swings about 3.3% on a normal day, with normal trading volume today."
+     },
+     {
+      "rank": 4,
+      "symbol": "KALYANKJIL",
+      "sector": "Consumer Durables",
+      "close": 706.5,
+      "today_ret": 2.54,
+      "usual_move": 4.067,
+      "volume_x": 0.535,
+      "why": "Swings about 4.1% on a normal day, but was quieter than usual today."
+     },
+     {
+      "rank": 5,
+      "symbol": "DIXON",
+      "sector": "Consumer Durables",
+      "close": 12605.0,
+      "today_ret": 0.278,
+      "usual_move": 3.703,
+      "volume_x": 0.756,
+      "why": "Swings about 3.7% on a normal day, but was quieter than usual today."
+     },
+     {
+      "rank": 6,
+      "symbol": "BLUESTARCO",
+      "sector": "Consumer Durables",
+      "close": 1738.0,
+      "today_ret": -0.344,
+      "usual_move": 3.149,
+      "volume_x": 0.577,
+      "why": "Swings about 3.1% on a normal day, but was quieter than usual today."
+     }
+    ]
+   },
+   {
+    "name": "Fast Moving Consumer Goods",
+    "move": -1.013,
+    "up": 3,
+    "down": 4,
+    "n": 15,
+    "picks": [
+     {
+      "rank": 1,
+      "symbol": "PATANJALI",
+      "sector": "Fast Moving Consumer Goods",
+      "close": 329.5,
+      "today_ret": -6.908,
+      "usual_move": 4.394,
+      "volume_x": 7.195,
+      "why": "Swings about 4.4% on a normal day and traded 7.2x its usual volume today."
+     },
+     {
+      "rank": 2,
+      "symbol": "CUPID",
+      "sector": "Fast Moving Consumer Goods",
+      "close": 444.0,
+      "today_ret": 1.428,
+      "usual_move": 4.21,
+      "volume_x": 2.659,
+      "why": "Swings about 4.2% on a normal day and traded 2.7x its usual volume today."
+     },
+     {
+      "rank": 3,
+      "symbol": "BALRAMCHIN",
+      "sector": "Fast Moving Consumer Goods",
+      "close": 661.85,
+      "today_ret": -4.742,
+      "usual_move": 3.65,
+      "volume_x": 0.702,
+      "why": "Swings about 3.7% on a normal day, but was quieter than usual today."
+     },
+     {
+      "rank": 4,
+      "symbol": "RADICO",
+      "sector": "Fast Moving Consumer Goods",
+      "close": 4400.0,
+      "today_ret": -4.452,
+      "usual_move": 2.755,
+      "volume_x": 2.276,
+      "why": "Swings about 2.8% on a normal day and traded 2.3x its usual volume today."
+     },
+     {
+      "rank": 5,
+      "symbol": "VBL",
+      "sector": "Fast Moving Consumer Goods",
+      "close": 413.7,
+      "today_ret": -1.862,
+      "usual_move": 2.503,
+      "volume_x": 0.894,
+      "why": "Swings about 2.5% on a normal day, with normal trading volume today."
+     },
+     {
+      "rank": 6,
+      "symbol": "UNITDSPR",
+      "sector": "Fast Moving Consumer Goods",
+      "close": 1425.0,
+      "today_ret": -0.35,
+      "usual_move": 2.296,
+      "volume_x": 0.823,
+      "why": "Swings about 2.3% on a normal day, with normal trading volume today."
+     }
+    ]
+   },
+   {
+    "name": "Healthcare",
+    "move": 0.975,
+    "up": 12,
+    "down": 3,
+    "n": 27,
+    "picks": [
+     {
+      "rank": 1,
+      "symbol": "SHILPAMED",
+      "sector": "Healthcare",
+      "close": 972.0,
+      "today_ret": 1.663,
+      "usual_move": 4.278,
+      "volume_x": 1.488,
+      "why": "Swings about 4.3% on a normal day, with normal trading volume today."
+     },
+     {
+      "rank": 2,
+      "symbol": "AARTIPHARM",
+      "sector": "Healthcare",
+      "close": 1182.0,
+      "today_ret": -3.067,
+      "usual_move": 3.933,
+      "volume_x": 0.873,
+      "why": "Swings about 3.9% on a normal day, with normal trading volume today."
+     },
+     {
+      "rank": 3,
+      "symbol": "ASTERDM",
+      "sector": "Healthcare",
+      "close": 856.95,
+      "today_ret": 3.778,
+      "usual_move": 3.059,
+      "volume_x": 2.58,
+      "why": "Swings about 3.1% on a normal day and traded 2.6x its usual volume today."
+     },
+     {
+      "rank": 4,
+      "symbol": "PPLPHARMA",
+      "sector": "Healthcare",
+      "close": 273.6,
+      "today_ret": 3.051,
+      "usual_move": 3.085,
+      "volume_x": 1.734,
+      "why": "Swings about 3.1% on a normal day and traded 1.7x its usual volume today."
+     },
+     {
+      "rank": 5,
+      "symbol": "GLENMARK",
+      "sector": "Healthcare",
+      "close": 3083.1,
+      "today_ret": 4.374,
+      "usual_move": 2.816,
+      "volume_x": 1.733,
+      "why": "Swings about 2.8% on a normal day and traded 1.7x its usual volume today."
+     },
+     {
+      "rank": 6,
+      "symbol": "SAILIFE",
+      "sector": "Healthcare",
+      "close": 2068.0,
+      "today_ret": 1.897,
+      "usual_move": 2.765,
+      "volume_x": 1.411,
+      "why": "Swings about 2.8% on a normal day, with normal trading volume today."
+     }
+    ]
+   },
+   {
+    "name": "Services",
+    "move": -0.735,
+    "up": 1,
+    "down": 4,
+    "n": 8,
+    "picks": [
+     {
+      "rank": 1,
+      "symbol": "GESHIP",
+      "sector": "Services",
+      "close": 1556.9,
+      "today_ret": -5.067,
+      "usual_move": 3.713,
+      "volume_x": 0.778,
+      "why": "Swings about 3.7% on a normal day, but was quieter than usual today."
+     },
+     {
+      "rank": 2,
+      "symbol": "JSWINFRA",
+      "sector": "Services",
+      "close": 318.7,
+      "today_ret": -1.727,
+      "usual_move": 3.511,
+      "volume_x": 1.676,
+      "why": "Swings about 3.5% on a normal day and traded 1.7x its usual volume today."
+     },
+     {
+      "rank": 3,
+      "symbol": "REDINGTON",
+      "sector": "Services",
+      "close": 307.5,
+      "today_ret": -2.241,
+      "usual_move": 3.924,
+      "volume_x": 0.454,
+      "why": "Swings about 3.9% on a normal day, but was quieter than usual today."
+     },
+     {
+      "rank": 4,
+      "symbol": "SHADOWFAX",
+      "sector": "Services",
+      "close": 326.0,
+      "today_ret": 0.726,
+      "usual_move": 3.758,
+      "volume_x": 0.536,
+      "why": "Swings about 3.8% on a normal day, but was quieter than usual today."
+     },
+     {
+      "rank": 5,
+      "symbol": "DELHIVERY",
+      "sector": "Services",
+      "close": 477.0,
+      "today_ret": 1.869,
+      "usual_move": 2.667,
+      "volume_x": 1.727,
+      "why": "Swings about 2.7% on a normal day and traded 1.7x its usual volume today."
+     },
+     {
+      "rank": 6,
+      "symbol": "GMRAIRPORT",
+      "sector": "Services",
+      "close": 93.85,
+      "today_ret": 0.99,
+      "usual_move": 3.198,
+      "volume_x": 0.581,
+      "why": "Swings about 3.2% on a normal day, but was quieter than usual today."
+     }
+    ]
+   },
+   {
+    "name": "Consumer Services",
+    "move": 0.669,
+    "up": 6,
+    "down": 3,
+    "n": 15,
+    "picks": [
+     {
+      "rank": 1,
+      "symbol": "SWIGGY",
+      "sector": "Consumer Services",
+      "close": 216.02,
+      "today_ret": 5.783,
+      "usual_move": 4.988,
+      "volume_x": 3.045,
+      "why": "Swings about 5.0% on a normal day and traded 3.0x its usual volume today."
+     },
+     {
+      "rank": 2,
+      "symbol": "VMM",
+      "sector": "Consumer Services",
+      "close": 79.25,
+      "today_ret": -4.725,
+      "usual_move": 3.574,
+      "volume_x": 4.094,
+      "why": "Swings about 3.6% on a normal day and traded 4.1x its usual volume today."
+     },
+     {
+      "rank": 3,
+      "symbol": "JUBLFOOD",
+      "sector": "Consumer Services",
+      "close": 429.3,
+      "today_ret": 4.822,
+      "usual_move": 2.572,
+      "volume_x": 4.98,
+      "why": "Swings about 2.6% on a normal day and traded 5.0x its usual volume today."
+     },
+     {
+      "rank": 4,
+      "symbol": "MEESHO",
+      "sector": "Consumer Services",
+      "close": 259.35,
+      "today_ret": -1.332,
+      "usual_move": 3.918,
+      "volume_x": 0.355,
+      "why": "Swings about 3.9% on a normal day, but was quieter than usual today."
+     },
+     {
+      "rank": 5,
+      "symbol": "NAUKRI",
+      "sector": "Consumer Services",
+      "close": 1300.0,
+      "today_ret": 2.516,
+      "usual_move": 2.616,
+      "volume_x": 0.946,
+      "why": "Swings about 2.6% on a normal day, with normal trading volume today."
+     },
+     {
+      "rank": 6,
+      "symbol": "TRENT",
+      "sector": "Consumer Services",
+      "close": 3204.2,
+      "today_ret": 1.271,
+      "usual_move": 2.685,
+      "volume_x": 0.885,
+      "why": "Swings about 2.7% on a normal day, with normal trading volume today."
+     }
+    ]
+   },
+   {
+    "name": "Construction Materials",
+    "move": -0.644,
+    "up": 0,
+    "down": 1,
+    "n": 3,
+    "picks": [
+     {
+      "rank": 1,
+      "symbol": "ULTRACEMCO",
+      "sector": "Construction Materials",
+      "close": 12113.0,
+      "today_ret": -0.876,
+      "usual_move": 2.169,
+      "volume_x": 1.248,
+      "why": "Swings about 2.2% on a normal day, with normal trading volume today."
+     },
+     {
+      "rank": 2,
+      "symbol": "AMBUJACEM",
+      "sector": "Construction Materials",
+      "close": 358.5,
+      "today_ret": -1.754,
+      "usual_move": 2.451,
+      "volume_x": 0.832,
+      "why": "Swings about 2.5% on a normal day, with normal trading volume today."
+     },
+     {
+      "rank": 3,
+      "symbol": "GRASIM",
+      "sector": "Construction Materials",
+      "close": 3144.7,
+      "today_ret": 0.698,
+      "usual_move": 2.231,
+      "volume_x": 0.451,
+      "why": "Swings about 2.2% on a normal day, but was quieter than usual today."
+     }
+    ]
+   },
+   {
+    "name": "Metals & Mining",
+    "move": -0.456,
+    "up": 1,
+    "down": 2,
+    "n": 12,
+    "picks": [
+     {
+      "rank": 1,
+      "symbol": "HINDCOPPER",
+      "sector": "Metals & Mining",
+      "close": 382.9,
+      "today_ret": -2.57,
+      "usual_move": 2.418,
+      "volume_x": 1.238,
+      "why": "Swings about 2.4% on a normal day, with normal trading volume today."
+     },
+     {
+      "rank": 2,
+      "symbol": "NATIONALUM",
+      "sector": "Metals & Mining",
+      "close": 298.5,
+      "today_ret": 0.252,
+      "usual_move": 2.824,
+      "volume_x": 0.556,
+      "why": "Swings about 2.8% on a normal day, but was quieter than usual today."
+     },
+     {
+      "rank": 3,
+      "symbol": "ADANIENT",
+      "sector": "Metals & Mining",
+      "close": 2444.7,
+      "today_ret": -0.864,
+      "usual_move": 2.765,
+      "volume_x": 0.775,
+      "why": "Swings about 2.8% on a normal day, but was quieter than usual today."
+     },
+     {
+      "rank": 4,
+      "symbol": "JINDALSTEL",
+      "sector": "Metals & Mining",
+      "close": 1089.7,
+      "today_ret": -0.972,
+      "usual_move": 2.505,
+      "volume_x": 0.602,
+      "why": "Swings about 2.5% on a normal day, but was quieter than usual today."
+     },
+     {
+      "rank": 5,
+      "symbol": "VEDL",
+      "sector": "Metals & Mining",
+      "close": 230.59,
+      "today_ret": -1.529,
+      "usual_move": 2.326,
+      "volume_x": 0.904,
+      "why": "Swings about 2.3% on a normal day, with normal trading volume today."
+     },
+     {
+      "rank": 6,
+      "symbol": "LLOYDSME",
+      "sector": "Metals & Mining",
+      "close": 1583.9,
+      "today_ret": 0.546,
+      "usual_move": 3.129,
+      "volume_x": 0.44,
+      "why": "Swings about 3.1% on a normal day, but was quieter than usual today."
+     }
+    ]
+   },
+   {
+    "name": "Financial Services",
+    "move": -0.453,
+    "up": 8,
+    "down": 24,
+    "n": 68,
+    "picks": [
+     {
+      "rank": 1,
+      "symbol": "CUB",
+      "sector": "Financial Services",
+      "close": 202.12,
+      "today_ret": -2.216,
+      "usual_move": 4.893,
+      "volume_x": 0.899,
+      "why": "Swings about 4.9% on a normal day, with normal trading volume today."
+     },
+     {
+      "rank": 2,
+      "symbol": "UJJIVANSFB",
+      "sector": "Financial Services",
+      "close": 52.25,
+      "today_ret": 0.404,
+      "usual_move": 3.9,
+      "volume_x": 1.373,
+      "why": "Swings about 3.9% on a normal day, with normal trading volume today."
+     },
+     {
+      "rank": 3,
+      "symbol": "BANDHANBNK",
+      "sector": "Financial Services",
+      "close": 154.6,
+      "today_ret": -1.972,
+      "usual_move": 3.314,
+      "volume_x": 1.609,
+      "why": "Swings about 3.3% on a normal day and traded 1.6x its usual volume today."
+     },
+     {
+      "rank": 4,
+      "symbol": "MCX",
+      "sector": "Financial Services",
+      "close": 3963.0,
+      "today_ret": -3.974,
+      "usual_move": 3.554,
+      "volume_x": 1.219,
+      "why": "Swings about 3.6% on a normal day, with normal trading volume today."
+     },
+     {
+      "rank": 5,
+      "symbol": "KARURVYSYA",
+      "sector": "Financial Services",
+      "close": 321.4,
+      "today_ret": 1.548,
+      "usual_move": 4.459,
+      "volume_x": 1.092,
+      "why": "Swings about 4.5% on a normal day, with normal trading volume today."
+     },
+     {
+      "rank": 6,
+      "symbol": "KFINTECH",
+      "sector": "Financial Services",
+      "close": 984.1,
+      "today_ret": -3.14,
+      "usual_move": 3.21,
+      "volume_x": 1.148,
+      "why": "Swings about 3.2% on a normal day, with normal trading volume today."
+     }
+    ]
+   },
+   {
+    "name": "Construction",
+    "move": -0.326,
+    "up": 1,
+    "down": 1,
+    "n": 3,
+    "picks": [
+     {
+      "rank": 1,
+      "symbol": "ENGINERSIN",
+      "sector": "Construction",
+      "close": 300.7,
+      "today_ret": -2.227,
+      "usual_move": 3.814,
+      "volume_x": 0.721,
+      "why": "Swings about 3.8% on a normal day, but was quieter than usual today."
+     },
+     {
+      "rank": 2,
+      "symbol": "LT",
+      "sector": "Construction",
+      "close": 4261.0,
+      "today_ret": 2.048,
+      "usual_move": 1.623,
+      "volume_x": 2.063,
+      "why": "Swings about 1.6% on a normal day and traded 2.1x its usual volume today."
+     },
+     {
+      "rank": 3,
+      "symbol": "RVNL",
+      "sector": "Construction",
+      "close": 183.86,
+      "today_ret": -0.799,
+      "usual_move": 2.929,
+      "volume_x": 0.565,
+      "why": "Swings about 2.9% on a normal day, but was quieter than usual today."
+     }
+    ]
+   },
+   {
+    "name": "Capital Goods",
+    "move": -0.298,
+    "up": 9,
+    "down": 15,
+    "n": 47,
+    "picks": [
+     {
+      "rank": 1,
+      "symbol": "KIRLOSENG",
+      "sector": "Capital Goods",
+      "close": 1559.0,
+      "today_ret": -1.95,
+      "usual_move": 4.122,
+      "volume_x": 1.671,
+      "why": "Swings about 4.1% on a normal day and traded 1.7x its usual volume today."
+     },
+     {
+      "rank": 2,
+      "symbol": "FINCABLES",
+      "sector": "Capital Goods",
+      "close": 1139.0,
+      "today_ret": -3.442,
+      "usual_move": 3.752,
+      "volume_x": 0.871,
+      "why": "Swings about 3.8% on a normal day, with normal trading volume today."
+     },
+     {
+      "rank": 3,
+      "symbol": "AEQUS",
+      "sector": "Capital Goods",
+      "close": 222.8,
+      "today_ret": 1.837,
+      "usual_move": 4.142,
+      "volume_x": 1.246,
+      "why": "Swings about 4.1% on a normal day, with normal trading volume today."
+     },
+     {
+      "rank": 4,
+      "symbol": "PTCIL",
+      "sector": "Capital Goods",
+      "close": 24850.0,
+      "today_ret": -0.52,
+      "usual_move": 4.01,
+      "volume_x": 0.803,
+      "why": "Swings about 4.0% on a normal day, with normal trading volume today."
+     },
+     {
+      "rank": 5,
+      "symbol": "SYRMA",
+      "sector": "Capital Goods",
+      "close": 1608.8,
+      "today_ret": -3.084,
+      "usual_move": 3.681,
+      "volume_x": 0.788,
+      "why": "Swings about 3.7% on a normal day, but was quieter than usual today."
+     },
+     {
+      "rank": 6,
+      "symbol": "LLOYDSENGG",
+      "sector": "Capital Goods",
+      "close": 80.56,
+      "today_ret": 2.285,
+      "usual_move": 3.738,
+      "volume_x": 0.866,
+      "why": "Swings about 3.7% on a normal day, with normal trading volume today."
+     }
+    ]
+   },
+   {
+    "name": "Power",
+    "move": -0.224,
+    "up": 0,
+    "down": 2,
+    "n": 8,
+    "picks": [
+     {
+      "rank": 1,
+      "symbol": "POWERGRID",
+      "sector": "Power",
+      "close": 263.5,
+      "today_ret": -1.771,
+      "usual_move": 2.509,
+      "volume_x": 1.247,
+      "why": "Swings about 2.5% on a normal day, with normal trading volume today."
+     },
+     {
+      "rank": 2,
+      "symbol": "ADANIGREEN",
+      "sector": "Power",
+      "close": 1147.2,
+      "today_ret": 0.14,
+      "usual_move": 3.587,
+      "volume_x": 0.348,
+      "why": "Swings about 3.6% on a normal day, but was quieter than usual today."
+     },
+     {
+      "rank": 3,
+      "symbol": "ADANIENSOL",
+      "sector": "Power",
+      "close": 1340.4,
+      "today_ret": 0.646,
+      "usual_move": 3.56,
+      "volume_x": 0.277,
+      "why": "Swings about 3.6% on a normal day, but was quieter than usual today."
+     },
+     {
+      "rank": 4,
+      "symbol": "JSWENERGY",
+      "sector": "Power",
+      "close": 495.5,
+      "today_ret": 0.212,
+      "usual_move": 2.986,
+      "volume_x": 0.348,
+      "why": "Swings about 3.0% on a normal day, but was quieter than usual today."
+     },
+     {
+      "rank": 5,
+      "symbol": "ADANIPOWER",
+      "sector": "Power",
+      "close": 192.39,
+      "today_ret": 0.839,
+      "usual_move": 2.949,
+      "volume_x": 0.289,
+      "why": "Swings about 2.9% on a normal day, but was quieter than usual today."
+     },
+     {
+      "rank": 6,
+      "symbol": "TATAPOWER",
+      "sector": "Power",
+      "close": 324.8,
+      "today_ret": -1.126,
+      "usual_move": 2.015,
+      "volume_x": 0.621,
+      "why": "Swings about 2.0% on a normal day, but was quieter than usual today."
+     }
+    ]
+   },
+   {
+    "name": "Information Technology",
+    "move": 0.072,
+    "up": 3,
+    "down": 4,
+    "n": 16,
+    "picks": [
+     {
+      "rank": 1,
+      "symbol": "E2E",
+      "sector": "Information Technology",
+      "close": 450.0,
+      "today_ret": 2.529,
+      "usual_move": 5.202,
+      "volume_x": 2.872,
+      "why": "Swings about 5.2% on a normal day and traded 2.9x its usual volume today."
+     },
+     {
+      "rank": 2,
+      "symbol": "BBOX",
+      "sector": "Information Technology",
+      "close": 1022.5,
+      "today_ret": -4.031,
+      "usual_move": 5.637,
+      "volume_x": 0.815,
+      "why": "Swings about 5.6% on a normal day, with normal trading volume today."
+     },
+     {
+      "rank": 3,
+      "symbol": "MPHASIS",
+      "sector": "Information Technology",
+      "close": 2524.8,
+      "today_ret": 4.331,
+      "usual_move": 3.174,
+      "volume_x": 3.678,
+      "why": "Swings about 3.2% on a normal day and traded 3.7x its usual volume today."
+     },
+     {
+      "rank": 4,
+      "symbol": "TECHM",
+      "sector": "Information Technology",
+      "close": 958.35,
+      "today_ret": 0.985,
+      "usual_move": 3.713,
+      "volume_x": 1.909,
+      "why": "Swings about 3.7% on a normal day and traded 1.9x its usual volume today."
+     },
+     {
+      "rank": 5,
+      "symbol": "CYIENT",
+      "sector": "Information Technology",
+      "close": 1408.5,
+      "today_ret": -4.677,
+      "usual_move": 3.557,
+      "volume_x": 0.641,
+      "why": "Swings about 3.6% on a normal day, but was quieter than usual today."
+     },
+     {
+      "rank": 6,
+      "symbol": "TATAELXSI",
+      "sector": "Information Technology",
+      "close": 3779.8,
+      "today_ret": -0.427,
+      "usual_move": 3.752,
+      "volume_x": 0.657,
+      "why": "Swings about 3.8% on a normal day, but was quieter than usual today."
+     }
+    ]
+   }
+  ],
+  "high52": [
+   {
+    "rank": 1,
+    "symbol": "RKFORGE",
+    "sector": "Automobile and Auto Components",
+    "close": 910.55,
+    "today_ret": 6.559,
+    "usual_move": 3.069,
+    "volume_x": 6.621,
+    "why": "New 52-week high \u00b7 Volume 6.6x normal"
+   },
+   {
+    "rank": 2,
+    "symbol": "MINDACORP",
+    "sector": "Automobile and Auto Components",
+    "close": 788.2,
+    "today_ret": 0.974,
+    "usual_move": 3.293,
+    "volume_x": 4.347,
+    "why": "New 52-week high \u00b7 Volume 4.3x normal"
+   },
+   {
+    "rank": 3,
+    "symbol": "GOKEX",
+    "sector": "Textiles",
+    "close": 924.95,
+    "today_ret": 0.719,
+    "usual_move": 4.225,
+    "volume_x": 4.278,
+    "why": "New 52-week high \u00b7 Volume 4.3x normal"
+   },
+   {
+    "rank": 4,
+    "symbol": "WELSPUNLIV",
+    "sector": "Textiles",
+    "close": 290.75,
+    "today_ret": 2.161,
+    "usual_move": 4.097,
+    "volume_x": 3.731,
+    "why": "New 52-week high \u00b7 Volume 3.7x normal"
+   },
+   {
+    "rank": 5,
+    "symbol": "SETL",
+    "sector": null,
+    "close": 465.4,
+    "today_ret": 6.329,
+    "usual_move": 3.646,
+    "volume_x": 3.043,
+    "why": "New 52-week high \u00b7 Volume 3.0x normal"
+   },
+   {
+    "rank": 6,
+    "symbol": "MOTHERSON",
+    "sector": "Automobile and Auto Components",
+    "close": 169.0,
+    "today_ret": 0.745,
+    "usual_move": 3.331,
+    "volume_x": 2.797,
+    "why": "New 52-week high \u00b7 Volume 2.8x normal"
+   },
+   {
+    "rank": 7,
+    "symbol": "SONACOMS",
+    "sector": "Automobile and Auto Components",
+    "close": 999.0,
+    "today_ret": 1.939,
+    "usual_move": 2.573,
+    "volume_x": 1.907,
+    "why": "New 52-week high \u00b7 Volume 1.9x normal"
+   },
+   {
+    "rank": 8,
+    "symbol": "SANSERA",
+    "sector": "Automobile and Auto Components",
+    "close": 5420.0,
+    "today_ret": 1.647,
+    "usual_move": 3.47,
+    "volume_x": 1.884,
+    "why": "New 52-week high \u00b7 Volume 1.9x normal"
+   },
+   {
+    "rank": 9,
+    "symbol": "ENDURANCE",
+    "sector": "Automobile and Auto Components",
+    "close": 3025.7,
+    "today_ret": 1.862,
+    "usual_move": 3.106,
+    "volume_x": 1.835,
+    "why": "1.5% from 52-week high \u00b7 Volume 1.8x normal"
+   },
+   {
+    "rank": 10,
+    "symbol": "SUNPHARMA",
+    "sector": "Healthcare",
+    "close": 2042.6,
+    "today_ret": 2.592,
+    "usual_move": 1.95,
+    "volume_x": 1.789,
+    "why": "New 52-week high \u00b7 Volume 1.8x normal"
+   }
+  ]
  }
 }
