@@ -576,6 +576,310 @@
     "up": 1.24,
     "down": -3.29
    }
+  },
+  "wide_rows": {
+   "AEQUS": {
+    "gap": -0.09,
+    "oc": -3.15,
+    "cc": -3.24,
+    "range_pct": 4.84,
+    "up": -0.09,
+    "down": -4.93
+   },
+   "SKYGOLD": {
+    "gap": 0.0,
+    "oc": -4.83,
+    "cc": -4.83,
+    "range_pct": 18.46,
+    "up": 0.01,
+    "down": -18.45
+   },
+   "M&MFIN": {
+    "gap": 0.25,
+    "oc": 0.63,
+    "cc": 0.88,
+    "range_pct": 3.86,
+    "up": 1.02,
+    "down": -2.86
+   },
+   "APOLLO": {
+    "gap": 1.08,
+    "oc": -4.0,
+    "cc": -2.96,
+    "range_pct": 5.7,
+    "up": 2.49,
+    "down": -3.27
+   },
+   "AVALON": {
+    "gap": -0.18,
+    "oc": -5.54,
+    "cc": -5.71,
+    "range_pct": 7.53,
+    "up": 0.89,
+    "down": -6.63
+   },
+   "PARAS": {
+    "gap": -0.23,
+    "oc": 1.16,
+    "cc": 0.92,
+    "range_pct": 4.32,
+    "up": 2.56,
+    "down": -1.75
+   },
+   "PFOCUS": {
+    "gap": -0.05,
+    "oc": -1.59,
+    "cc": -1.64,
+    "range_pct": 2.61,
+    "up": 0.62,
+    "down": -1.99
+   },
+   "MRPL": {
+    "gap": -1.42,
+    "oc": -7.42,
+    "cc": -8.73,
+    "range_pct": 10.28,
+    "up": 0.68,
+    "down": -9.45
+   },
+   "WABAG": {
+    "gap": -0.78,
+    "oc": -1.15,
+    "cc": -1.92,
+    "range_pct": 1.85,
+    "up": -0.13,
+    "down": -1.96
+   },
+   "ATHERENERG": {
+    "gap": 0.35,
+    "oc": -1.78,
+    "cc": -1.43,
+    "range_pct": 2.6,
+    "up": 0.35,
+    "down": -2.25
+   },
+   "AEGISLOG": {
+    "gap": 0.07,
+    "oc": -2.17,
+    "cc": -2.1,
+    "range_pct": 7.24,
+    "up": 1.07,
+    "down": -6.17
+   },
+   "ACUTAAS": {
+    "gap": 1.49,
+    "oc": -4.16,
+    "cc": -2.72,
+    "range_pct": 7.53,
+    "up": 4.79,
+    "down": -2.86
+   },
+   "NETWEB": {
+    "gap": 0.57,
+    "oc": 0.61,
+    "cc": 1.19,
+    "range_pct": 2.83,
+    "up": 3.16,
+    "down": 0.31
+   },
+   "PGEL": {
+    "gap": 1.89,
+    "oc": 5.18,
+    "cc": 7.16,
+    "range_pct": 7.18,
+    "up": 8.48,
+    "down": 1.17
+   },
+   "BELRISE": {
+    "gap": 0.02,
+    "oc": -0.56,
+    "cc": -0.54,
+    "range_pct": 3.58,
+    "up": 2.22,
+    "down": -1.36
+   },
+   "NAZARA": {
+    "gap": 1.17,
+    "oc": -1.24,
+    "cc": -0.09,
+    "range_pct": 3.3,
+    "up": 1.17,
+    "down": -2.17
+   },
+   "KFINTECH": {
+    "gap": -0.07,
+    "oc": -1.61,
+    "cc": -1.68,
+    "range_pct": 3.3,
+    "up": 0.18,
+    "down": -3.12
+   },
+   "PAYTM": {
+    "gap": 0.65,
+    "oc": 1.21,
+    "cc": 1.87,
+    "range_pct": 2.74,
+    "up": 2.51,
+    "down": -0.25
+   },
+   "BANDHANBNK": {
+    "gap": 0.06,
+    "oc": 2.21,
+    "cc": 2.27,
+    "range_pct": 4.01,
+    "up": 3.34,
+    "down": -0.67
+   },
+   "PWL": {
+    "gap": 0.08,
+    "oc": 0.85,
+    "cc": 0.93,
+    "range_pct": 4.46,
+    "up": 3.78,
+    "down": -0.69
+   }
   }
- }
+ },
+ "wide": [
+  {
+   "symbol": "AEQUS",
+   "sector": "Capital Goods",
+   "close": 218.4,
+   "today_ret": -9.901,
+   "score": 97.931
+  },
+  {
+   "symbol": "SKYGOLD",
+   "sector": "Consumer Durables",
+   "close": 920.0,
+   "today_ret": -1.971,
+   "score": 96.552
+  },
+  {
+   "symbol": "M&MFIN",
+   "sector": "Financial Services",
+   "close": 261.15,
+   "today_ret": -6.482,
+   "score": 89.828
+  },
+  {
+   "symbol": "APOLLO",
+   "sector": "Capital Goods",
+   "close": 425.45,
+   "today_ret": 3.541,
+   "score": 89.741
+  },
+  {
+   "symbol": "AVALON",
+   "sector": "Capital Goods",
+   "close": 2165.0,
+   "today_ret": 8.131,
+   "score": 88.707
+  },
+  {
+   "symbol": "PARAS",
+   "sector": "Capital Goods",
+   "close": 1285.9,
+   "today_ret": 2.544,
+   "score": 86.983
+  },
+  {
+   "symbol": "PFOCUS",
+   "sector": "Media Entertainment & Publication",
+   "close": 299.0,
+   "today_ret": 8.985,
+   "score": 86.207
+  },
+  {
+   "symbol": "MRPL",
+   "sector": "Oil Gas & Consumable Fuels",
+   "close": 188.35,
+   "today_ret": 3.143,
+   "score": 85.086
+  },
+  {
+   "symbol": "WABAG",
+   "sector": "Utilities",
+   "close": 1826.2,
+   "today_ret": 6.958,
+   "score": 85.086
+  },
+  {
+   "symbol": "ATHERENERG",
+   "sector": "Automobile and Auto Components",
+   "close": 1674.0,
+   "today_ret": 6.286,
+   "score": 84.655
+  },
+  {
+   "symbol": "AEGISLOG",
+   "sector": "Oil Gas & Consumable Fuels",
+   "close": 1200.1,
+   "today_ret": -7.048,
+   "score": 84.397
+  },
+  {
+   "symbol": "ACUTAAS",
+   "sector": "Healthcare",
+   "close": 3796.0,
+   "today_ret": 13.354,
+   "score": 84.138
+  },
+  {
+   "symbol": "NETWEB",
+   "sector": "Information Technology",
+   "close": 4352.0,
+   "today_ret": 1.54,
+   "score": 82.672
+  },
+  {
+   "symbol": "PGEL",
+   "sector": "Consumer Durables",
+   "close": 500.55,
+   "today_ret": 5.379,
+   "score": 81.466
+  },
+  {
+   "symbol": "BELRISE",
+   "sector": "Automobile and Auto Components",
+   "close": 212.7,
+   "today_ret": 5.068,
+   "score": 81.121
+  },
+  {
+   "symbol": "NAZARA",
+   "sector": "Media Entertainment & Publication",
+   "close": 402.15,
+   "today_ret": 0.475,
+   "score": 79.655
+  },
+  {
+   "symbol": "KFINTECH",
+   "sector": "Financial Services",
+   "close": 869.65,
+   "today_ret": 4.903,
+   "score": 78.879
+  },
+  {
+   "symbol": "PAYTM",
+   "sector": "Financial Services",
+   "close": 1601.6,
+   "today_ret": -3.209,
+   "score": 77.759
+  },
+  {
+   "symbol": "BANDHANBNK",
+   "sector": "Financial Services",
+   "close": 151.91,
+   "today_ret": 0.696,
+   "score": 77.414
+  },
+  {
+   "symbol": "PWL",
+   "sector": "Consumer Services",
+   "close": 129.5,
+   "today_ret": 3.733,
+   "score": 75.345
+  }
+ ]
 }

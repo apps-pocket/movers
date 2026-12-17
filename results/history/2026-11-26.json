@@ -576,6 +576,310 @@
     "up": 3.9,
     "down": 0.22
    }
+  },
+  "wide_rows": {
+   "AVALON": {
+    "gap": 0.15,
+    "oc": 1.24,
+    "cc": 1.39,
+    "range_pct": 4.25,
+    "up": 4.41,
+    "down": 0.15
+   },
+   "WELCORP": {
+    "gap": 1.26,
+    "oc": 2.22,
+    "cc": 3.5,
+    "range_pct": 4.78,
+    "up": 4.62,
+    "down": -0.22
+   },
+   "URBANCO": {
+    "gap": 1.0,
+    "oc": 1.66,
+    "cc": 2.68,
+    "range_pct": 3.84,
+    "up": 3.0,
+    "down": -0.88
+   },
+   "WOCKPHARMA": {
+    "gap": 0.0,
+    "oc": 0.68,
+    "cc": 0.68,
+    "range_pct": 3.2,
+    "up": 2.0,
+    "down": -1.2
+   },
+   "CRAFTSMAN": {
+    "gap": 0.0,
+    "oc": 1.18,
+    "cc": 1.18,
+    "range_pct": 2.9,
+    "up": 1.9,
+    "down": -1.0
+   },
+   "COFORGE": {
+    "gap": 1.0,
+    "oc": 2.52,
+    "cc": 3.55,
+    "range_pct": 3.51,
+    "up": 4.55,
+    "down": 1.0
+   },
+   "SHANTIGOLD": {
+    "gap": 1.58,
+    "oc": -2.38,
+    "cc": -0.84,
+    "range_pct": 6.8,
+    "up": 4.45,
+    "down": -2.46
+   },
+   "LODHA": {
+    "gap": 0.3,
+    "oc": -1.04,
+    "cc": -0.75,
+    "range_pct": 4.55,
+    "up": 2.97,
+    "down": -1.59
+   },
+   "BALRAMCHIN": {
+    "gap": -0.71,
+    "oc": 5.25,
+    "cc": 4.51,
+    "range_pct": 5.35,
+    "up": 4.6,
+    "down": -0.71
+   },
+   "POLICYBZR": {
+    "gap": 0.0,
+    "oc": 1.41,
+    "cc": 1.41,
+    "range_pct": 4.15,
+    "up": 3.95,
+    "down": -0.2
+   },
+   "IIFL": {
+    "gap": 1.44,
+    "oc": -0.5,
+    "cc": 0.93,
+    "range_pct": 1.98,
+    "up": 1.86,
+    "down": -0.14
+   },
+   "LLOYDSENGG": {
+    "gap": 0.37,
+    "oc": -0.14,
+    "cc": 0.23,
+    "range_pct": 3.35,
+    "up": 1.46,
+    "down": -1.9
+   },
+   "MCX": {
+    "gap": 0.91,
+    "oc": 0.78,
+    "cc": 1.69,
+    "range_pct": 2.68,
+    "up": 2.73,
+    "down": 0.03
+   },
+   "ENRIN": {
+    "gap": 0.56,
+    "oc": 0.88,
+    "cc": 1.44,
+    "range_pct": 4.83,
+    "up": 3.42,
+    "down": -1.44
+   },
+   "WELSPUNLIV": {
+    "gap": 0.23,
+    "oc": 1.9,
+    "cc": 2.14,
+    "range_pct": 2.26,
+    "up": 2.26,
+    "down": 0.0
+   },
+   "UJJIVANSFB": {
+    "gap": 0.23,
+    "oc": 0.65,
+    "cc": 0.88,
+    "range_pct": 3.26,
+    "up": 3.02,
+    "down": -0.25
+   },
+   "RAIN": {
+    "gap": -0.24,
+    "oc": -0.86,
+    "cc": -1.09,
+    "range_pct": 4.87,
+    "up": 3.26,
+    "down": -1.6
+   },
+   "SWIGGY": {
+    "gap": 0.0,
+    "oc": -1.6,
+    "cc": -1.6,
+    "range_pct": 2.87,
+    "up": 1.27,
+    "down": -1.6
+   },
+   "PRESTIGE": {
+    "gap": -0.66,
+    "oc": -1.28,
+    "cc": -1.93,
+    "range_pct": 4.32,
+    "up": 1.35,
+    "down": -2.95
+   },
+   "REDINGTON": {
+    "gap": -0.08,
+    "oc": 1.53,
+    "cc": 1.45,
+    "range_pct": 2.7,
+    "up": 2.24,
+    "down": -0.45
+   }
   }
- }
+ },
+ "wide": [
+  {
+   "symbol": "AVALON",
+   "sector": "Capital Goods",
+   "close": 1801.0,
+   "today_ret": 6.682,
+   "score": 92.736
+  },
+  {
+   "symbol": "WELCORP",
+   "sector": "Capital Goods",
+   "close": 2238.0,
+   "today_ret": 5.691,
+   "score": 89.358
+  },
+  {
+   "symbol": "URBANCO",
+   "sector": "Consumer Services",
+   "close": 170.15,
+   "today_ret": 3.215,
+   "score": 89.189
+  },
+  {
+   "symbol": "WOCKPHARMA",
+   "sector": "Healthcare",
+   "close": 2237.0,
+   "today_ret": 7.652,
+   "score": 88.936
+  },
+  {
+   "symbol": "CRAFTSMAN",
+   "sector": "Automobile and Auto Components",
+   "close": 12055.0,
+   "today_ret": 2.43,
+   "score": 88.091
+  },
+  {
+   "symbol": "COFORGE",
+   "sector": "Information Technology",
+   "close": 2000.0,
+   "today_ret": -2.913,
+   "score": 86.571
+  },
+  {
+   "symbol": "SHANTIGOLD",
+   "sector": null,
+   "close": 221.0,
+   "today_ret": 6.148,
+   "score": 86.233
+  },
+  {
+   "symbol": "LODHA",
+   "sector": "Realty",
+   "close": 1261.2,
+   "today_ret": 4.925,
+   "score": 85.473
+  },
+  {
+   "symbol": "BALRAMCHIN",
+   "sector": "Fast Moving Consumer Goods",
+   "close": 645.3,
+   "today_ret": 5.476,
+   "score": 85.389
+  },
+  {
+   "symbol": "POLICYBZR",
+   "sector": "Financial Services",
+   "close": 1170.0,
+   "today_ret": 4.111,
+   "score": 85.135
+  },
+  {
+   "symbol": "IIFL",
+   "sector": "Financial Services",
+   "close": 593.0,
+   "today_ret": -2.867,
+   "score": 84.459
+  },
+  {
+   "symbol": "LLOYDSENGG",
+   "sector": "Capital Goods",
+   "close": 79.61,
+   "today_ret": -2.844,
+   "score": 84.037
+  },
+  {
+   "symbol": "MCX",
+   "sector": "Financial Services",
+   "close": 3835.0,
+   "today_ret": 7.574,
+   "score": 83.024
+  },
+  {
+   "symbol": "ENRIN",
+   "sector": "Capital Goods",
+   "close": 3058.0,
+   "today_ret": 2.963,
+   "score": 82.939
+  },
+  {
+   "symbol": "WELSPUNLIV",
+   "sector": "Textiles",
+   "close": 280.0,
+   "today_ret": 1.24,
+   "score": 82.095
+  },
+  {
+   "symbol": "UJJIVANSFB",
+   "sector": "Financial Services",
+   "close": 56.87,
+   "today_ret": -6.387,
+   "score": 80.912
+  },
+  {
+   "symbol": "RAIN",
+   "sector": "Chemicals",
+   "close": 164.0,
+   "today_ret": 2.06,
+   "score": 78.463
+  },
+  {
+   "symbol": "SWIGGY",
+   "sector": "Consumer Services",
+   "close": 182.93,
+   "today_ret": 3.309,
+   "score": 77.027
+  },
+  {
+   "symbol": "PRESTIGE",
+   "sector": "Realty",
+   "close": 1832.1,
+   "today_ret": 8.724,
+   "score": 75.929
+  },
+  {
+   "symbol": "REDINGTON",
+   "sector": "Services",
+   "close": 329.9,
+   "today_ret": 1.586,
+   "score": 75.76
+  }
+ ]
 }

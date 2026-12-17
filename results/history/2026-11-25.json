@@ -576,6 +576,310 @@
     "up": -0.01,
     "down": -3.53
    }
+  },
+  "wide_rows": {
+   "APLAPOLLO": {
+    "gap": 1.9,
+    "oc": -1.5,
+    "cc": 0.37,
+    "range_pct": 3.24,
+    "up": 2.09,
+    "down": -1.21
+   },
+   "POLICYBZR": {
+    "gap": -0.44,
+    "oc": 4.58,
+    "cc": 4.11,
+    "range_pct": 5.45,
+    "up": 4.98,
+    "down": -0.44
+   },
+   "PPLPHARMA": {
+    "gap": 0.2,
+    "oc": 0.86,
+    "cc": 1.06,
+    "range_pct": 4.28,
+    "up": 3.33,
+    "down": -0.96
+   },
+   "DIACABS": {
+    "gap": 1.18,
+    "oc": -0.34,
+    "cc": 0.83,
+    "range_pct": 3.31,
+    "up": 3.15,
+    "down": -0.2
+   },
+   "KAYNES": {
+    "gap": 0.82,
+    "oc": -0.61,
+    "cc": 0.2,
+    "range_pct": 1.79,
+    "up": 0.96,
+    "down": -0.85
+   },
+   "WELCORP": {
+    "gap": 0.45,
+    "oc": 5.22,
+    "cc": 5.69,
+    "range_pct": 6.52,
+    "up": 6.4,
+    "down": -0.15
+   },
+   "CHENNPETRO": {
+    "gap": 0.43,
+    "oc": -0.3,
+    "cc": 0.13,
+    "range_pct": 2.75,
+    "up": 2.06,
+    "down": -0.7
+   },
+   "EDELWEISS": {
+    "gap": 0.0,
+    "oc": 0.14,
+    "cc": 0.14,
+    "range_pct": 3.31,
+    "up": 3.07,
+    "down": -0.24
+   },
+   "WOCKPHARMA": {
+    "gap": 0.06,
+    "oc": 7.58,
+    "cc": 7.65,
+    "range_pct": 9.38,
+    "up": 8.09,
+    "down": -1.3
+   },
+   "MEESHO": {
+    "gap": 0.96,
+    "oc": -1.13,
+    "cc": -0.18,
+    "range_pct": 3.56,
+    "up": 2.2,
+    "down": -1.4
+   },
+   "URBANCO": {
+    "gap": 0.39,
+    "oc": 2.81,
+    "cc": 3.22,
+    "range_pct": 6.67,
+    "up": 6.0,
+    "down": -0.7
+   },
+   "LODHA": {
+    "gap": 0.83,
+    "oc": 4.06,
+    "cc": 4.93,
+    "range_pct": 5.78,
+    "up": 5.57,
+    "down": -0.26
+   },
+   "MFSL": {
+    "gap": 0.23,
+    "oc": 0.44,
+    "cc": 0.67,
+    "range_pct": 2.42,
+    "up": 2.63,
+    "down": 0.21
+   },
+   "ADANIENSOL": {
+    "gap": 0.85,
+    "oc": -2.68,
+    "cc": -1.85,
+    "range_pct": 3.46,
+    "up": 1.65,
+    "down": -1.85
+   },
+   "TATASTEEL": {
+    "gap": 0.82,
+    "oc": 1.83,
+    "cc": 2.66,
+    "range_pct": 2.09,
+    "up": 2.66,
+    "down": 0.56
+   },
+   "ZEEL": {
+    "gap": -0.01,
+    "oc": -2.02,
+    "cc": -2.04,
+    "range_pct": 3.51,
+    "up": -0.01,
+    "down": -3.53
+   },
+   "DIXON": {
+    "gap": 1.21,
+    "oc": -3.17,
+    "cc": -2.0,
+    "range_pct": 4.35,
+    "up": 1.7,
+    "down": -2.7
+   },
+   "COFORGE": {
+    "gap": 1.26,
+    "oc": -4.12,
+    "cc": -2.91,
+    "range_pct": 8.37,
+    "up": 2.92,
+    "down": -5.55
+   },
+   "ATHERENERG": {
+    "gap": 0.11,
+    "oc": 1.71,
+    "cc": 1.82,
+    "range_pct": 2.23,
+    "up": 2.04,
+    "down": -0.2
+   },
+   "NATIONALUM": {
+    "gap": 1.01,
+    "oc": 1.46,
+    "cc": 2.48,
+    "range_pct": 3.01,
+    "up": 4.03,
+    "down": 0.99
+   }
   }
- }
+ },
+ "wide": [
+  {
+   "symbol": "APLAPOLLO",
+   "sector": "Capital Goods",
+   "close": 1476.0,
+   "today_ret": -11.617,
+   "score": 97.559
+  },
+  {
+   "symbol": "POLICYBZR",
+   "sector": "Financial Services",
+   "close": 1123.8,
+   "today_ret": 3.186,
+   "score": 88.215
+  },
+  {
+   "symbol": "PPLPHARMA",
+   "sector": "Healthcare",
+   "close": 232.2,
+   "today_ret": -1.98,
+   "score": 86.953
+  },
+  {
+   "symbol": "DIACABS",
+   "sector": "Capital Goods",
+   "close": 346.8,
+   "today_ret": -4.738,
+   "score": 85.69
+  },
+  {
+   "symbol": "KAYNES",
+   "sector": "Capital Goods",
+   "close": 2698.0,
+   "today_ret": -3.952,
+   "score": 85.185
+  },
+  {
+   "symbol": "WELCORP",
+   "sector": "Capital Goods",
+   "close": 2122.9,
+   "today_ret": -1.389,
+   "score": 83.67
+  },
+  {
+   "symbol": "CHENNPETRO",
+   "sector": "Oil Gas & Consumable Fuels",
+   "close": 1360.0,
+   "today_ret": -5.804,
+   "score": 82.912
+  },
+  {
+   "symbol": "EDELWEISS",
+   "sector": "Financial Services",
+   "close": 123.65,
+   "today_ret": -3.512,
+   "score": 82.492
+  },
+  {
+   "symbol": "WOCKPHARMA",
+   "sector": "Healthcare",
+   "close": 2077.9,
+   "today_ret": -3.457,
+   "score": 80.051
+  },
+  {
+   "symbol": "MEESHO",
+   "sector": "Consumer Services",
+   "close": 251.75,
+   "today_ret": -0.537,
+   "score": 79.461
+  },
+  {
+   "symbol": "URBANCO",
+   "sector": "Consumer Services",
+   "close": 164.99,
+   "today_ret": -2.188,
+   "score": 79.125
+  },
+  {
+   "symbol": "LODHA",
+   "sector": "Realty",
+   "close": 1202.0,
+   "today_ret": -1.395,
+   "score": 78.114
+  },
+  {
+   "symbol": "MFSL",
+   "sector": "Financial Services",
+   "close": 1444.0,
+   "today_ret": 0.845,
+   "score": 77.189
+  },
+  {
+   "symbol": "ADANIENSOL",
+   "sector": "Power",
+   "close": 1408.0,
+   "today_ret": -4.218,
+   "score": 75.589
+  },
+  {
+   "symbol": "TATASTEEL",
+   "sector": "Metals & Mining",
+   "close": 159.3,
+   "today_ret": -2.27,
+   "score": 74.747
+  },
+  {
+   "symbol": "ZEEL",
+   "sector": "Media Entertainment & Publication",
+   "close": 66.9,
+   "today_ret": -6.616,
+   "score": 74.242
+  },
+  {
+   "symbol": "DIXON",
+   "sector": "Consumer Durables",
+   "close": 12978.0,
+   "today_ret": -3.077,
+   "score": 73.401
+  },
+  {
+   "symbol": "COFORGE",
+   "sector": "Information Technology",
+   "close": 2060.0,
+   "today_ret": -3.842,
+   "score": 72.896
+  },
+  {
+   "symbol": "ATHERENERG",
+   "sector": "Automobile and Auto Components",
+   "close": 1871.9,
+   "today_ret": -5.421,
+   "score": 72.222
+  },
+  {
+   "symbol": "NATIONALUM",
+   "sector": "Metals & Mining",
+   "close": 287.8,
+   "today_ret": -3.633,
+   "score": 72.138
+  }
+ ]
 }

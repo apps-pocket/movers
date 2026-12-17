@@ -576,6 +576,310 @@
     "up": 3.81,
     "down": -0.18
    }
+  },
+  "wide_rows": {
+   "MRPL": {
+    "gap": -1.16,
+    "oc": 4.35,
+    "cc": 3.14,
+    "range_pct": 6.05,
+    "up": 4.21,
+    "down": -1.77
+   },
+   "AVALON": {
+    "gap": 0.89,
+    "oc": 7.18,
+    "cc": 8.13,
+    "range_pct": 9.17,
+    "up": 8.92,
+    "down": -0.34
+   },
+   "SKYGOLD": {
+    "gap": 0.0,
+    "oc": -1.97,
+    "cc": -1.97,
+    "range_pct": 11.29,
+    "up": 5.17,
+    "down": -6.13
+   },
+   "SWIGGY": {
+    "gap": 1.27,
+    "oc": 0.45,
+    "cc": 1.72,
+    "range_pct": 3.72,
+    "up": 3.47,
+    "down": -0.3
+   },
+   "NETWEB": {
+    "gap": 1.26,
+    "oc": 0.28,
+    "cc": 1.54,
+    "range_pct": 5.73,
+    "up": 4.63,
+    "down": -1.17
+   },
+   "PAISALO": {
+    "gap": -0.01,
+    "oc": 2.26,
+    "cc": 2.25,
+    "range_pct": 3.63,
+    "up": 2.96,
+    "down": -0.67
+   },
+   "APOLLO": {
+    "gap": 1.19,
+    "oc": 2.32,
+    "cc": 3.54,
+    "range_pct": 8.01,
+    "up": 8.79,
+    "down": 0.68
+   },
+   "ATHERENERG": {
+    "gap": 2.03,
+    "oc": 4.17,
+    "cc": 6.29,
+    "range_pct": 5.91,
+    "up": 8.06,
+    "down": 2.03
+   },
+   "TDPOWERSYS": {
+    "gap": 0.44,
+    "oc": -0.92,
+    "cc": -0.49,
+    "range_pct": 4.78,
+    "up": 3.75,
+    "down": -1.05
+   },
+   "FINCABLES": {
+    "gap": 0.16,
+    "oc": 1.69,
+    "cc": 1.85,
+    "range_pct": 3.49,
+    "up": 3.08,
+    "down": -0.41
+   },
+   "CHENNPETRO": {
+    "gap": 0.35,
+    "oc": 2.5,
+    "cc": 2.86,
+    "range_pct": 4.32,
+    "up": 3.98,
+    "down": -0.35
+   },
+   "HSCL": {
+    "gap": 0.66,
+    "oc": 2.72,
+    "cc": 3.4,
+    "range_pct": 4.34,
+    "up": 4.28,
+    "down": -0.09
+   },
+   "CARTRADE": {
+    "gap": -0.32,
+    "oc": 0.35,
+    "cc": 0.02,
+    "range_pct": 2.38,
+    "up": 0.85,
+    "down": -1.53
+   },
+   "BLUESTONE": {
+    "gap": -1.98,
+    "oc": 1.17,
+    "cc": -0.83,
+    "range_pct": 4.64,
+    "up": 0.9,
+    "down": -3.64
+   },
+   "UJJIVANSFB": {
+    "gap": 0.18,
+    "oc": 0.6,
+    "cc": 0.78,
+    "range_pct": 3.01,
+    "up": 2.55,
+    "down": -0.47
+   },
+   "EDELWEISS": {
+    "gap": -0.25,
+    "oc": 0.49,
+    "cc": 0.24,
+    "range_pct": 2.77,
+    "up": 1.7,
+    "down": -1.07
+   },
+   "SHANTIGOLD": {
+    "gap": -0.79,
+    "oc": 4.31,
+    "cc": 3.48,
+    "range_pct": 5.85,
+    "up": 4.7,
+    "down": -1.1
+   },
+   "AEGISLOG": {
+    "gap": -4.73,
+    "oc": -2.43,
+    "cc": -7.05,
+    "range_pct": 5.41,
+    "up": -4.5,
+    "down": -9.66
+   },
+   "BELRISE": {
+    "gap": 0.29,
+    "oc": 4.77,
+    "cc": 5.07,
+    "range_pct": 6.74,
+    "up": 7.04,
+    "down": 0.29
+   },
+   "ACUTAAS": {
+    "gap": 0.48,
+    "oc": 12.81,
+    "cc": 13.35,
+    "range_pct": 16.03,
+    "up": 16.46,
+    "down": 0.35
+   }
   }
- }
+ },
+ "wide": [
+  {
+   "symbol": "MRPL",
+   "sector": "Oil Gas & Consumable Fuels",
+   "close": 182.81,
+   "today_ret": 12.672,
+   "score": 95.205
+  },
+  {
+   "symbol": "AVALON",
+   "sector": "Capital Goods",
+   "close": 2020.0,
+   "today_ret": 8.801,
+   "score": 94.521
+  },
+  {
+   "symbol": "SKYGOLD",
+   "sector": "Consumer Durables",
+   "close": 953.0,
+   "today_ret": -8.965,
+   "score": 94.264
+  },
+  {
+   "symbol": "SWIGGY",
+   "sector": "Consumer Services",
+   "close": 185.75,
+   "today_ret": 5.54,
+   "score": 92.723
+  },
+  {
+   "symbol": "NETWEB",
+   "sector": "Information Technology",
+   "close": 4282.0,
+   "today_ret": -1.241,
+   "score": 92.123
+  },
+  {
+   "symbol": "PAISALO",
+   "sector": "Financial Services",
+   "close": 75.84,
+   "today_ret": -0.42,
+   "score": 92.038
+  },
+  {
+   "symbol": "APOLLO",
+   "sector": "Capital Goods",
+   "close": 411.3,
+   "today_ret": 9.753,
+   "score": 90.668
+  },
+  {
+   "symbol": "ATHERENERG",
+   "sector": "Automobile and Auto Components",
+   "close": 1575.0,
+   "today_ret": 14.13,
+   "score": 90.325
+  },
+  {
+   "symbol": "TDPOWERSYS",
+   "sector": "Capital Goods",
+   "close": 692.0,
+   "today_ret": 8.201,
+   "score": 87.5
+  },
+  {
+   "symbol": "FINCABLES",
+   "sector": "Capital Goods",
+   "close": 1140.0,
+   "today_ret": 4.558,
+   "score": 86.986
+  },
+  {
+   "symbol": "CHENNPETRO",
+   "sector": "Oil Gas & Consumable Fuels",
+   "close": 1525.0,
+   "today_ret": 3.348,
+   "score": 86.644
+  },
+  {
+   "symbol": "HSCL",
+   "sector": "Chemicals",
+   "close": 521.8,
+   "today_ret": 6.057,
+   "score": 86.13
+  },
+  {
+   "symbol": "CARTRADE",
+   "sector": "Consumer Services",
+   "close": 2805.0,
+   "today_ret": -0.542,
+   "score": 85.274
+  },
+  {
+   "symbol": "BLUESTONE",
+   "sector": "Consumer Durables",
+   "close": 740.0,
+   "today_ret": 1.204,
+   "score": 85.017
+  },
+  {
+   "symbol": "UJJIVANSFB",
+   "sector": "Financial Services",
+   "close": 55.0,
+   "today_ret": -5.336,
+   "score": 84.075
+  },
+  {
+   "symbol": "EDELWEISS",
+   "sector": "Financial Services",
+   "close": 122.69,
+   "today_ret": 2.644,
+   "score": 83.476
+  },
+  {
+   "symbol": "SHANTIGOLD",
+   "sector": null,
+   "close": 325.0,
+   "today_ret": -11.805,
+   "score": 82.62
+  },
+  {
+   "symbol": "AEGISLOG",
+   "sector": "Oil Gas & Consumable Fuels",
+   "close": 1296.0,
+   "today_ret": 3.913,
+   "score": 82.534
+  },
+  {
+   "symbol": "BELRISE",
+   "sector": "Automobile and Auto Components",
+   "close": 203.19,
+   "today_ret": -0.426,
+   "score": 82.192
+  },
+  {
+   "symbol": "ACUTAAS",
+   "sector": "Healthcare",
+   "close": 3355.0,
+   "today_ret": 6.925,
+   "score": 80.394
+  }
+ ]
 }

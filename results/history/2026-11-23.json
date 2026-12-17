@@ -576,6 +576,310 @@
     "up": 0.9,
     "down": -1.57
    }
+  },
+  "wide_rows": {
+   "APLAPOLLO": {
+    "gap": -10.0,
+    "oc": -1.8,
+    "cc": -11.62,
+    "range_pct": 13.76,
+    "up": -7.25,
+    "down": -19.63
+   },
+   "POLICYBZR": {
+    "gap": 5.87,
+    "oc": -2.53,
+    "cc": 3.19,
+    "range_pct": 5.48,
+    "up": 8.02,
+    "down": 2.21
+   },
+   "RATNAVEER": {
+    "gap": 0.42,
+    "oc": 0.0,
+    "cc": 0.42,
+    "range_pct": 3.68,
+    "up": 1.09,
+    "down": -2.6
+   },
+   "MANAPPURAM": {
+    "gap": 0.35,
+    "oc": -1.64,
+    "cc": -1.29,
+    "range_pct": 2.96,
+    "up": 0.83,
+    "down": -2.14
+   },
+   "SHILPAMED": {
+    "gap": 0.33,
+    "oc": -1.44,
+    "cc": -1.11,
+    "range_pct": 4.59,
+    "up": 1.37,
+    "down": -3.24
+   },
+   "KAYNES": {
+    "gap": 1.28,
+    "oc": -5.17,
+    "cc": -3.95,
+    "range_pct": 5.67,
+    "up": 1.33,
+    "down": -4.41
+   },
+   "RVNL": {
+    "gap": 1.02,
+    "oc": -1.01,
+    "cc": -0.01,
+    "range_pct": 3.45,
+    "up": 2.89,
+    "down": -0.59
+   },
+   "INOXWIND": {
+    "gap": 1.36,
+    "oc": -3.8,
+    "cc": -2.5,
+    "range_pct": 4.15,
+    "up": 1.45,
+    "down": -2.76
+   },
+   "WELSPUNLIV": {
+    "gap": 0.81,
+    "oc": 1.12,
+    "cc": 1.94,
+    "range_pct": 2.83,
+    "up": 2.98,
+    "down": 0.13
+   },
+   "SHANTIGOLD": {
+    "gap": 0.96,
+    "oc": -3.47,
+    "cc": -2.54,
+    "range_pct": 5.77,
+    "up": 2.7,
+    "down": -3.13
+   },
+   "CUB": {
+    "gap": -0.1,
+    "oc": 0.69,
+    "cc": 0.59,
+    "range_pct": 3.9,
+    "up": 1.41,
+    "down": -2.49
+   },
+   "PFOCUS": {
+    "gap": -0.27,
+    "oc": 1.27,
+    "cc": 0.99,
+    "range_pct": 5.51,
+    "up": 2.26,
+    "down": -3.23
+   },
+   "KALYANKJIL": {
+    "gap": 1.27,
+    "oc": -3.76,
+    "cc": -2.53,
+    "range_pct": 5.82,
+    "up": 1.46,
+    "down": -4.43
+   },
+   "MTARTECH": {
+    "gap": 2.14,
+    "oc": -2.7,
+    "cc": -0.62,
+    "range_pct": 4.84,
+    "up": 2.14,
+    "down": -2.81
+   },
+   "PAGEIND": {
+    "gap": 1.13,
+    "oc": 1.2,
+    "cc": 2.34,
+    "range_pct": 2.58,
+    "up": 3.02,
+    "down": 0.42
+   },
+   "PWL": {
+    "gap": 0.53,
+    "oc": -3.45,
+    "cc": -2.94,
+    "range_pct": 4.06,
+    "up": 0.74,
+    "down": -3.34
+   },
+   "PVRINOX": {
+    "gap": -0.45,
+    "oc": 0.95,
+    "cc": 0.49,
+    "range_pct": 2.71,
+    "up": 1.02,
+    "down": -1.68
+   },
+   "TATASTEEL": {
+    "gap": 0.1,
+    "oc": -2.37,
+    "cc": -2.27,
+    "range_pct": 5.03,
+    "up": 1.17,
+    "down": -3.87
+   },
+   "SKYGOLD": {
+    "gap": 0.0,
+    "oc": -1.94,
+    "cc": -1.94,
+    "range_pct": 4.49,
+    "up": 1.04,
+    "down": -3.45
+   },
+   "KARURVYSYA": {
+    "gap": 0.38,
+    "oc": -1.76,
+    "cc": -1.39,
+    "range_pct": 3.37,
+    "up": 0.69,
+    "down": -2.69
+   }
   }
- }
+ },
+ "wide": [
+  {
+   "symbol": "APLAPOLLO",
+   "sector": "Capital Goods",
+   "close": 1670.0,
+   "today_ret": -21.286,
+   "score": 94.257
+  },
+  {
+   "symbol": "POLICYBZR",
+   "sector": "Financial Services",
+   "close": 1089.1,
+   "today_ret": 6.482,
+   "score": 91.554
+  },
+  {
+   "symbol": "RATNAVEER",
+   "sector": null,
+   "close": 369.516,
+   "today_ret": 8.71,
+   "score": 91.385
+  },
+  {
+   "symbol": "MANAPPURAM",
+   "sector": "Financial Services",
+   "close": 271.0,
+   "today_ret": -3.387,
+   "score": 87.162
+  },
+  {
+   "symbol": "SHILPAMED",
+   "sector": "Healthcare",
+   "close": 859.8,
+   "today_ret": 1.254,
+   "score": 87.162
+  },
+  {
+   "symbol": "KAYNES",
+   "sector": "Capital Goods",
+   "close": 2809.0,
+   "today_ret": -3.471,
+   "score": 84.122
+  },
+  {
+   "symbol": "RVNL",
+   "sector": "Construction",
+   "close": 185.1,
+   "today_ret": -3.089,
+   "score": 83.953
+  },
+  {
+   "symbol": "INOXWIND",
+   "sector": "Capital Goods",
+   "close": 53.7,
+   "today_ret": -3.173,
+   "score": 82.855
+  },
+  {
+   "symbol": "WELSPUNLIV",
+   "sector": "Textiles",
+   "close": 269.5,
+   "today_ret": 0.268,
+   "score": 82.855
+  },
+  {
+   "symbol": "SHANTIGOLD",
+   "sector": null,
+   "close": 212.0,
+   "today_ret": -6.69,
+   "score": 82.348
+  },
+  {
+   "symbol": "CUB",
+   "sector": "Financial Services",
+   "close": 245.54,
+   "today_ret": -1.31,
+   "score": 82.179
+  },
+  {
+   "symbol": "PFOCUS",
+   "sector": "Media Entertainment & Publication",
+   "close": 238.25,
+   "today_ret": -5.718,
+   "score": 81.588
+  },
+  {
+   "symbol": "KALYANKJIL",
+   "sector": "Consumer Durables",
+   "close": 652.9,
+   "today_ret": 2.223,
+   "score": 80.236
+  },
+  {
+   "symbol": "MTARTECH",
+   "sector": "Capital Goods",
+   "close": 5642.0,
+   "today_ret": 0.49,
+   "score": 77.618
+  },
+  {
+   "symbol": "PAGEIND",
+   "sector": "Textiles",
+   "close": 30100.0,
+   "today_ret": -2.966,
+   "score": 77.365
+  },
+  {
+   "symbol": "PWL",
+   "sector": "Consumer Services",
+   "close": 139.5,
+   "today_ret": 2.123,
+   "score": 76.014
+  },
+  {
+   "symbol": "PVRINOX",
+   "sector": "Media Entertainment & Publication",
+   "close": 1697.1,
+   "today_ret": 2.718,
+   "score": 73.818
+  },
+  {
+   "symbol": "TATASTEEL",
+   "sector": "Metals & Mining",
+   "close": 163.0,
+   "today_ret": -8.427,
+   "score": 73.48
+  },
+  {
+   "symbol": "SKYGOLD",
+   "sector": "Consumer Durables",
+   "close": 818.1,
+   "today_ret": -6.492,
+   "score": 73.057
+  },
+  {
+   "symbol": "KARURVYSYA",
+   "sector": "Financial Services",
+   "close": 384.1,
+   "today_ret": 1.883,
+   "score": 72.551
+  }
+ ]
 }

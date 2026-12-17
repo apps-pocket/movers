@@ -576,6 +576,310 @@
     "up": 1.75,
     "down": -1.49
    }
+  },
+  "wide_rows": {
+   "AMBER": {
+    "gap": -1.0,
+    "oc": 1.67,
+    "cc": 0.65,
+    "range_pct": 3.5,
+    "up": 1.96,
+    "down": -1.51
+   },
+   "PWL": {
+    "gap": 2.2,
+    "oc": -2.22,
+    "cc": -0.07,
+    "range_pct": 3.48,
+    "up": 2.71,
+    "down": -0.85
+   },
+   "SHADOWFAX": {
+    "gap": -0.99,
+    "oc": -1.77,
+    "cc": -2.74,
+    "range_pct": 5.96,
+    "up": 0.53,
+    "down": -5.37
+   },
+   "BBOX": {
+    "gap": -0.5,
+    "oc": -0.54,
+    "cc": -1.04,
+    "range_pct": 2.37,
+    "up": 0.51,
+    "down": -1.85
+   },
+   "AZAD": {
+    "gap": -1.46,
+    "oc": -1.52,
+    "cc": -2.95,
+    "range_pct": 2.76,
+    "up": -0.61,
+    "down": -3.33
+   },
+   "IIFL": {
+    "gap": -1.93,
+    "oc": -2.85,
+    "cc": -4.72,
+    "range_pct": 3.64,
+    "up": -1.78,
+    "down": -5.35
+   },
+   "PAYTM": {
+    "gap": 0.24,
+    "oc": 0.58,
+    "cc": 0.82,
+    "range_pct": 3.43,
+    "up": 2.57,
+    "down": -0.87
+   },
+   "POLICYBZR": {
+    "gap": 0.0,
+    "oc": 0.77,
+    "cc": 0.77,
+    "range_pct": 3.78,
+    "up": 2.2,
+    "down": -1.59
+   },
+   "BLUESTARCO": {
+    "gap": -0.28,
+    "oc": 1.81,
+    "cc": 1.53,
+    "range_pct": 3.96,
+    "up": 3.17,
+    "down": -0.77
+   },
+   "WOCKPHARMA": {
+    "gap": -1.23,
+    "oc": 0.68,
+    "cc": -0.57,
+    "range_pct": 3.22,
+    "up": 1.26,
+    "down": -1.92
+   },
+   "URBANCO": {
+    "gap": -1.16,
+    "oc": -2.82,
+    "cc": -3.95,
+    "range_pct": 5.13,
+    "up": -0.07,
+    "down": -5.14
+   },
+   "PFOCUS": {
+    "gap": 0.6,
+    "oc": -5.64,
+    "cc": -5.07,
+    "range_pct": 7.89,
+    "up": 0.77,
+    "down": -7.17
+   },
+   "RAYMOND": {
+    "gap": -0.99,
+    "oc": 0.94,
+    "cc": -0.06,
+    "range_pct": 5.66,
+    "up": 0.81,
+    "down": -4.79
+   },
+   "PINELABS": {
+    "gap": -0.3,
+    "oc": -0.41,
+    "cc": -0.71,
+    "range_pct": 5.1,
+    "up": 3.88,
+    "down": -1.2
+   },
+   "VOLTAS": {
+    "gap": -0.4,
+    "oc": 0.24,
+    "cc": -0.16,
+    "range_pct": 2.19,
+    "up": 1.62,
+    "down": -0.57
+   },
+   "SYRMA": {
+    "gap": -1.12,
+    "oc": 1.04,
+    "cc": -0.09,
+    "range_pct": 3.02,
+    "up": 1.19,
+    "down": -1.8
+   },
+   "SANSERA": {
+    "gap": -1.18,
+    "oc": 2.89,
+    "cc": 1.68,
+    "range_pct": 4.01,
+    "up": 2.5,
+    "down": -1.46
+   },
+   "CROMPTON": {
+    "gap": -0.5,
+    "oc": 2.06,
+    "cc": 1.55,
+    "range_pct": 3.26,
+    "up": 1.9,
+    "down": -1.35
+   },
+   "RVNL": {
+    "gap": -1.15,
+    "oc": -0.91,
+    "cc": -2.05,
+    "range_pct": 2.28,
+    "up": 0.0,
+    "down": -2.25
+   },
+   "POLYCAB": {
+    "gap": -1.01,
+    "oc": 1.28,
+    "cc": 0.26,
+    "range_pct": 3.24,
+    "up": 0.33,
+    "down": -2.87
+   }
   }
- }
+ },
+ "wide": [
+  {
+   "symbol": "AMBER",
+   "sector": "Consumer Durables",
+   "close": 6697.0,
+   "today_ret": 7.384,
+   "score": 90.709
+  },
+  {
+   "symbol": "PWL",
+   "sector": "Consumer Services",
+   "close": 135.9,
+   "today_ret": 6.072,
+   "score": 89.865
+  },
+  {
+   "symbol": "SHADOWFAX",
+   "sector": "Services",
+   "close": 314.95,
+   "today_ret": 5.458,
+   "score": 89.527
+  },
+  {
+   "symbol": "BBOX",
+   "sector": "Information Technology",
+   "close": 909.75,
+   "today_ret": 3.381,
+   "score": 89.105
+  },
+  {
+   "symbol": "AZAD",
+   "sector": "Capital Goods",
+   "close": 2390.3,
+   "today_ret": 3.079,
+   "score": 88.936
+  },
+  {
+   "symbol": "IIFL",
+   "sector": "Financial Services",
+   "close": 645.9,
+   "today_ret": -2.425,
+   "score": 88.26
+  },
+  {
+   "symbol": "PAYTM",
+   "sector": "Financial Services",
+   "close": 1725.9,
+   "today_ret": -8.683,
+   "score": 87.753
+  },
+  {
+   "symbol": "POLICYBZR",
+   "sector": "Financial Services",
+   "close": 1015.0,
+   "today_ret": -1.951,
+   "score": 87.416
+  },
+  {
+   "symbol": "BLUESTARCO",
+   "sector": "Consumer Durables",
+   "close": 1764.0,
+   "today_ret": 8.768,
+   "score": 83.699
+  },
+  {
+   "symbol": "WOCKPHARMA",
+   "sector": "Healthcare",
+   "close": 2186.0,
+   "today_ret": 7.865,
+   "score": 83.615
+  },
+  {
+   "symbol": "URBANCO",
+   "sector": "Consumer Services",
+   "close": 175.5,
+   "today_ret": 1.604,
+   "score": 82.855
+  },
+  {
+   "symbol": "PFOCUS",
+   "sector": "Media Entertainment & Publication",
+   "close": 268.75,
+   "today_ret": -2.539,
+   "score": 82.095
+  },
+  {
+   "symbol": "RAYMOND",
+   "sector": null,
+   "close": 1189.9,
+   "today_ret": -1.702,
+   "score": 82.01
+  },
+  {
+   "symbol": "PINELABS",
+   "sector": "Financial Services",
+   "close": 160.95,
+   "today_ret": -4.96,
+   "score": 81.672
+  },
+  {
+   "symbol": "VOLTAS",
+   "sector": "Consumer Durables",
+   "close": 1237.0,
+   "today_ret": 9.025,
+   "score": 79.561
+  },
+  {
+   "symbol": "SYRMA",
+   "sector": "Capital Goods",
+   "close": 1517.0,
+   "today_ret": 2.847,
+   "score": 76.774
+  },
+  {
+   "symbol": "SANSERA",
+   "sector": "Automobile and Auto Components",
+   "close": 4744.2,
+   "today_ret": 5.427,
+   "score": 76.689
+  },
+  {
+   "symbol": "CROMPTON",
+   "sector": "Consumer Durables",
+   "close": 220.0,
+   "today_ret": 6.126,
+   "score": 76.267
+  },
+  {
+   "symbol": "RVNL",
+   "sector": "Construction",
+   "close": 195.0,
+   "today_ret": 3.175,
+   "score": 74.747
+  },
+  {
+   "symbol": "POLYCAB",
+   "sector": "Capital Goods",
+   "close": 7550.0,
+   "today_ret": 3.319,
+   "score": 74.578
+  }
+ ]
 }

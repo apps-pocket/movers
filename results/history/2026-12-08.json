@@ -576,6 +576,310 @@
     "up": 0.32,
     "down": -1.3
    }
+  },
+  "wide_rows": {
+   "BBOX": {
+    "gap": -0.17,
+    "oc": 4.37,
+    "cc": 4.19,
+    "range_pct": 7.32,
+    "up": 6.98,
+    "down": -0.33
+   },
+   "AVALON": {
+    "gap": -0.0,
+    "oc": -2.6,
+    "cc": -2.61,
+    "range_pct": 4.8,
+    "up": 0.26,
+    "down": -4.54
+   },
+   "DIACABS": {
+    "gap": 0.26,
+    "oc": 2.86,
+    "cc": 3.13,
+    "range_pct": 4.92,
+    "up": 4.93,
+    "down": 0.0
+   },
+   "RRKABEL": {
+    "gap": -0.99,
+    "oc": -2.64,
+    "cc": -3.6,
+    "range_pct": 4.46,
+    "up": 0.6,
+    "down": -3.82
+   },
+   "PFOCUS": {
+    "gap": -0.53,
+    "oc": -4.21,
+    "cc": -4.72,
+    "range_pct": 6.23,
+    "up": 1.05,
+    "down": -5.15
+   },
+   "IFCI": {
+    "gap": -0.57,
+    "oc": -1.21,
+    "cc": -1.78,
+    "range_pct": 2.3,
+    "up": 0.04,
+    "down": -2.25
+   },
+   "DATAPATTNS": {
+    "gap": 0.0,
+    "oc": -4.2,
+    "cc": -4.2,
+    "range_pct": 7.73,
+    "up": 2.3,
+    "down": -5.43
+   },
+   "REDINGTON": {
+    "gap": 0.48,
+    "oc": 2.43,
+    "cc": 2.92,
+    "range_pct": 3.1,
+    "up": 3.56,
+    "down": 0.44
+   },
+   "RAYMOND": {
+    "gap": -1.02,
+    "oc": -2.99,
+    "cc": -3.98,
+    "range_pct": 3.48,
+    "up": -1.02,
+    "down": -4.47
+   },
+   "CROMPTON": {
+    "gap": 0.59,
+    "oc": -0.88,
+    "cc": -0.29,
+    "range_pct": 1.79,
+    "up": 0.93,
+    "down": -0.87
+   },
+   "CARTRADE": {
+    "gap": 0.1,
+    "oc": 2.72,
+    "cc": 2.82,
+    "range_pct": 4.06,
+    "up": 3.26,
+    "down": -0.8
+   },
+   "TECHM": {
+    "gap": 0.0,
+    "oc": 0.4,
+    "cc": 0.4,
+    "range_pct": 2.99,
+    "up": 1.5,
+    "down": -1.5
+   },
+   "FORCEMOT": {
+    "gap": 0.14,
+    "oc": -0.64,
+    "cc": -0.5,
+    "range_pct": 4.11,
+    "up": 0.66,
+    "down": -3.45
+   },
+   "BANKINDIA": {
+    "gap": 0.29,
+    "oc": 2.83,
+    "cc": 3.12,
+    "range_pct": 4.35,
+    "up": 4.5,
+    "down": 0.14
+   },
+   "TATAELXSI": {
+    "gap": 0.46,
+    "oc": 5.96,
+    "cc": 6.44,
+    "range_pct": 6.24,
+    "up": 6.5,
+    "down": 0.23
+   },
+   "AMBER": {
+    "gap": 1.34,
+    "oc": -3.13,
+    "cc": -1.83,
+    "range_pct": 4.45,
+    "up": 1.34,
+    "down": -3.17
+   },
+   "GODREJPROP": {
+    "gap": 1.08,
+    "oc": -1.97,
+    "cc": -0.91,
+    "range_pct": 4.42,
+    "up": 1.96,
+    "down": -2.5
+   },
+   "AARTIPHARM": {
+    "gap": 0.43,
+    "oc": -1.23,
+    "cc": -0.81,
+    "range_pct": 3.23,
+    "up": 1.15,
+    "down": -2.09
+   },
+   "SHILPAMED": {
+    "gap": 1.17,
+    "oc": -4.78,
+    "cc": -3.66,
+    "range_pct": 6.82,
+    "up": 3.18,
+    "down": -3.72
+   },
+   "CUPID": {
+    "gap": 0.11,
+    "oc": 5.84,
+    "cc": 5.96,
+    "range_pct": 8.29,
+    "up": 5.96,
+    "down": -2.33
+   }
   }
- }
+ },
+ "wide": [
+  {
+   "symbol": "BBOX",
+   "sector": "Information Technology",
+   "close": 1073.8,
+   "today_ret": 2.594,
+   "score": 97.382
+  },
+  {
+   "symbol": "AVALON",
+   "sector": "Capital Goods",
+   "close": 2217.7,
+   "today_ret": 8.387,
+   "score": 96.791
+  },
+  {
+   "symbol": "DIACABS",
+   "sector": "Capital Goods",
+   "close": 382.3,
+   "today_ret": 2.342,
+   "score": 92.483
+  },
+  {
+   "symbol": "RRKABEL",
+   "sector": "Capital Goods",
+   "close": 1780.0,
+   "today_ret": 7.716,
+   "score": 92.314
+  },
+  {
+   "symbol": "PFOCUS",
+   "sector": "Media Entertainment & Publication",
+   "close": 245.2,
+   "today_ret": 5.295,
+   "score": 91.047
+  },
+  {
+   "symbol": "IFCI",
+   "sector": "Financial Services",
+   "close": 56.01,
+   "today_ret": 3.282,
+   "score": 90.372
+  },
+  {
+   "symbol": "DATAPATTNS",
+   "sector": "Capital Goods",
+   "close": 4812.0,
+   "today_ret": 9.613,
+   "score": 86.571
+  },
+  {
+   "symbol": "REDINGTON",
+   "sector": "Services",
+   "close": 315.85,
+   "today_ret": -2.756,
+   "score": 86.064
+  },
+  {
+   "symbol": "RAYMOND",
+   "sector": null,
+   "close": 1391.0,
+   "today_ret": 0.549,
+   "score": 85.557
+  },
+  {
+   "symbol": "CROMPTON",
+   "sector": "Consumer Durables",
+   "close": 194.5,
+   "today_ret": -0.669,
+   "score": 85.389
+  },
+  {
+   "symbol": "CARTRADE",
+   "sector": "Consumer Services",
+   "close": 2524.6,
+   "today_ret": -0.751,
+   "score": 85.135
+  },
+  {
+   "symbol": "TECHM",
+   "sector": "Information Technology",
+   "close": 958.45,
+   "today_ret": -0.478,
+   "score": 84.375
+  },
+  {
+   "symbol": "FORCEMOT",
+   "sector": "Automobile and Auto Components",
+   "close": 24190.0,
+   "today_ret": 6.47,
+   "score": 83.615
+  },
+  {
+   "symbol": "BANKINDIA",
+   "sector": "Financial Services",
+   "close": 176.07,
+   "today_ret": 0.445,
+   "score": 81.334
+  },
+  {
+   "symbol": "TATAELXSI",
+   "sector": "Information Technology",
+   "close": 3927.0,
+   "today_ret": -3.537,
+   "score": 80.152
+  },
+  {
+   "symbol": "AMBER",
+   "sector": "Consumer Durables",
+   "close": 7100.0,
+   "today_ret": 3.892,
+   "score": 78.547
+  },
+  {
+   "symbol": "GODREJPROP",
+   "sector": "Realty",
+   "close": 1873.1,
+   "today_ret": 4.584,
+   "score": 77.787
+  },
+  {
+   "symbol": "AARTIPHARM",
+   "sector": "Healthcare",
+   "close": 1111.0,
+   "today_ret": -2.08,
+   "score": 77.534
+  },
+  {
+   "symbol": "SHILPAMED",
+   "sector": "Healthcare",
+   "close": 923.0,
+   "today_ret": 2.979,
+   "score": 77.28
+  },
+  {
+   "symbol": "CUPID",
+   "sector": "Fast Moving Consumer Goods",
+   "close": 444.55,
+   "today_ret": -2.028,
+   "score": 77.196
+  }
+ ]
 }

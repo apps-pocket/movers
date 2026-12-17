@@ -576,6 +576,310 @@
     "up": 0.03,
     "down": -1.38
    }
+  },
+  "wide_rows": {
+   "CARTRADE": {
+    "gap": 0.43,
+    "oc": -6.27,
+    "cc": -5.87,
+    "range_pct": 7.19,
+    "up": 0.63,
+    "down": -6.59
+   },
+   "SKYGOLD": {
+    "gap": 4.86,
+    "oc": -3.13,
+    "cc": 1.57,
+    "range_pct": 7.51,
+    "up": 5.44,
+    "down": -2.43
+   },
+   "RAYMOND": {
+    "gap": 0.18,
+    "oc": 4.05,
+    "cc": 4.24,
+    "range_pct": 8.95,
+    "up": 4.71,
+    "down": -4.25
+   },
+   "MRPL": {
+    "gap": 0.06,
+    "oc": -0.01,
+    "cc": 0.05,
+    "range_pct": 2.43,
+    "up": 0.98,
+    "down": -1.45
+   },
+   "AEGISLOG": {
+    "gap": -0.67,
+    "oc": -0.3,
+    "cc": -0.96,
+    "range_pct": 3.23,
+    "up": 1.95,
+    "down": -1.26
+   },
+   "VIYASH": {
+    "gap": 0.84,
+    "oc": -1.97,
+    "cc": -1.15,
+    "range_pct": 4.76,
+    "up": 2.64,
+    "down": -2.15
+   },
+   "KAYNES": {
+    "gap": 0.09,
+    "oc": 1.42,
+    "cc": 1.51,
+    "range_pct": 2.51,
+    "up": 2.58,
+    "down": 0.06
+   },
+   "ACUTAAS": {
+    "gap": -0.27,
+    "oc": 6.49,
+    "cc": 6.2,
+    "range_pct": 9.7,
+    "up": 8.68,
+    "down": -0.99
+   },
+   "ZEEL": {
+    "gap": -0.13,
+    "oc": 1.74,
+    "cc": 1.61,
+    "range_pct": 4.39,
+    "up": 2.52,
+    "down": -1.87
+   },
+   "KPITTECH": {
+    "gap": -0.15,
+    "oc": -1.44,
+    "cc": -1.59,
+    "range_pct": 3.8,
+    "up": 0.64,
+    "down": -3.15
+   },
+   "PGEL": {
+    "gap": -0.45,
+    "oc": 0.78,
+    "cc": 0.33,
+    "range_pct": 3.02,
+    "up": 1.96,
+    "down": -1.05
+   },
+   "PVRINOX": {
+    "gap": 0.24,
+    "oc": 2.3,
+    "cc": 2.54,
+    "range_pct": 5.16,
+    "up": 4.82,
+    "down": -0.35
+   },
+   "PINELABS": {
+    "gap": -0.12,
+    "oc": 0.8,
+    "cc": 0.68,
+    "range_pct": 8.41,
+    "up": 7.5,
+    "down": -0.89
+   },
+   "APOLLO": {
+    "gap": 0.0,
+    "oc": 1.95,
+    "cc": 1.95,
+    "range_pct": 4.09,
+    "up": 2.58,
+    "down": -1.51
+   },
+   "NAUKRI": {
+    "gap": 0.0,
+    "oc": -1.43,
+    "cc": -1.43,
+    "range_pct": 4.11,
+    "up": 1.47,
+    "down": -2.64
+   },
+   "RAIN": {
+    "gap": 0.05,
+    "oc": -1.77,
+    "cc": -1.72,
+    "range_pct": 5.17,
+    "up": 2.73,
+    "down": -2.45
+   },
+   "SYRMA": {
+    "gap": 0.0,
+    "oc": 6.78,
+    "cc": 6.78,
+    "range_pct": 7.8,
+    "up": 7.8,
+    "down": 0.0
+   },
+   "MAZDOCK": {
+    "gap": 0.01,
+    "oc": 1.71,
+    "cc": 1.73,
+    "range_pct": 2.69,
+    "up": 1.97,
+    "down": -0.73
+   },
+   "FCL": {
+    "gap": -0.02,
+    "oc": 2.64,
+    "cc": 2.62,
+    "range_pct": 4.9,
+    "up": 3.38,
+    "down": -1.52
+   },
+   "ANANTRAJ": {
+    "gap": -0.22,
+    "oc": -0.03,
+    "cc": -0.25,
+    "range_pct": 3.39,
+    "up": 1.07,
+    "down": -2.32
+   }
   }
- }
+ },
+ "wide": [
+  {
+   "symbol": "CARTRADE",
+   "sector": "Consumer Services",
+   "close": 2432.0,
+   "today_ret": -13.796,
+   "score": 98.895
+  },
+  {
+   "symbol": "SKYGOLD",
+   "sector": "Consumer Durables",
+   "close": 890.0,
+   "today_ret": -4.828,
+   "score": 98.724
+  },
+  {
+   "symbol": "RAYMOND",
+   "sector": null,
+   "close": 1045.0,
+   "today_ret": -3.348,
+   "score": 93.027
+  },
+  {
+   "symbol": "MRPL",
+   "sector": "Oil Gas & Consumable Fuels",
+   "close": 172.9,
+   "today_ret": -8.731,
+   "score": 91.412
+  },
+  {
+   "symbol": "AEGISLOG",
+   "sector": "Oil Gas & Consumable Fuels",
+   "close": 1174.9,
+   "today_ret": -2.1,
+   "score": 87.67
+  },
+  {
+   "symbol": "VIYASH",
+   "sector": "Healthcare",
+   "close": 227.98,
+   "today_ret": 6.101,
+   "score": 87.16
+  },
+  {
+   "symbol": "KAYNES",
+   "sector": "Capital Goods",
+   "close": 3140.0,
+   "today_ret": -6.28,
+   "score": 86.905
+  },
+  {
+   "symbol": "ACUTAAS",
+   "sector": "Healthcare",
+   "close": 3690.0,
+   "today_ret": -2.723,
+   "score": 86.565
+  },
+  {
+   "symbol": "ZEEL",
+   "sector": "Media Entertainment & Publication",
+   "close": 69.51,
+   "today_ret": 7.634,
+   "score": 85.629
+  },
+  {
+   "symbol": "KPITTECH",
+   "sector": "Information Technology",
+   "close": 552.5,
+   "today_ret": 3.873,
+   "score": 83.588
+  },
+  {
+   "symbol": "PGEL",
+   "sector": "Consumer Durables",
+   "close": 536.4,
+   "today_ret": 7.162,
+   "score": 82.653
+  },
+  {
+   "symbol": "PVRINOX",
+   "sector": "Media Entertainment & Publication",
+   "close": 1429.6,
+   "today_ret": -2.35,
+   "score": 82.143
+  },
+  {
+   "symbol": "PINELABS",
+   "sector": "Financial Services",
+   "close": 161.0,
+   "today_ret": 4.688,
+   "score": 82.058
+  },
+  {
+   "symbol": "APOLLO",
+   "sector": "Capital Goods",
+   "close": 412.8,
+   "today_ret": -2.962,
+   "score": 82.058
+  },
+  {
+   "symbol": "NAUKRI",
+   "sector": "Consumer Services",
+   "close": 1190.0,
+   "today_ret": -2.162,
+   "score": 81.973
+  },
+  {
+   "symbol": "RAIN",
+   "sector": "Chemicals",
+   "close": 210.0,
+   "today_ret": 3.888,
+   "score": 81.463
+  },
+  {
+   "symbol": "SYRMA",
+   "sector": "Capital Goods",
+   "close": 1563.0,
+   "today_ret": 2.856,
+   "score": 81.122
+  },
+  {
+   "symbol": "MAZDOCK",
+   "sector": "Capital Goods",
+   "close": 1732.8,
+   "today_ret": -1.209,
+   "score": 80.612
+  },
+  {
+   "symbol": "FCL",
+   "sector": null,
+   "close": 50.01,
+   "today_ret": 3.519,
+   "score": 80.527
+  },
+  {
+   "symbol": "ANANTRAJ",
+   "sector": "Realty",
+   "close": 461.85,
+   "today_ret": -1.082,
+   "score": 79.677
+  }
+ ]
 }

@@ -576,6 +576,310 @@
     "up": 6.44,
     "down": -0.09
    }
+  },
+  "wide_rows": {
+   "MANINDS": {
+    "gap": 0.86,
+    "oc": 1.19,
+    "cc": 2.06,
+    "range_pct": 6.41,
+    "up": 2.52,
+    "down": -3.95
+   },
+   "WELSPUNLIV": {
+    "gap": 1.79,
+    "oc": 7.94,
+    "cc": 9.87,
+    "range_pct": 9.97,
+    "up": 11.83,
+    "down": 1.68
+   },
+   "PINELABS": {
+    "gap": 1.08,
+    "oc": 1.29,
+    "cc": 2.38,
+    "range_pct": 4.97,
+    "up": 4.08,
+    "down": -0.95
+   },
+   "SHADOWFAX": {
+    "gap": 0.18,
+    "oc": -0.4,
+    "cc": -0.22,
+    "range_pct": 4.64,
+    "up": 1.16,
+    "down": -3.49
+   },
+   "REDINGTON": {
+    "gap": -3.47,
+    "oc": 4.96,
+    "cc": 1.32,
+    "range_pct": 6.31,
+    "up": 2.43,
+    "down": -3.65
+   },
+   "PARAS": {
+    "gap": 0.0,
+    "oc": -2.78,
+    "cc": -2.78,
+    "range_pct": 4.35,
+    "up": 0.58,
+    "down": -3.77
+   },
+   "CARTRADE": {
+    "gap": 0.47,
+    "oc": 3.11,
+    "cc": 3.59,
+    "range_pct": 7.14,
+    "up": 6.13,
+    "down": -1.04
+   },
+   "MOTILALOFS": {
+    "gap": 0.38,
+    "oc": 2.0,
+    "cc": 2.38,
+    "range_pct": 3.34,
+    "up": 3.3,
+    "down": -0.06
+   },
+   "POONAWALLA": {
+    "gap": -1.45,
+    "oc": 2.64,
+    "cc": 1.15,
+    "range_pct": 10.49,
+    "up": 6.51,
+    "down": -3.83
+   },
+   "AEROFLEX": {
+    "gap": -2.31,
+    "oc": -2.1,
+    "cc": -4.36,
+    "range_pct": 7.65,
+    "up": -1.71,
+    "down": -9.18
+   },
+   "WELCORP": {
+    "gap": -0.03,
+    "oc": -0.72,
+    "cc": -0.75,
+    "range_pct": 4.94,
+    "up": 1.46,
+    "down": -3.48
+   },
+   "ATHERENERG": {
+    "gap": 0.67,
+    "oc": 0.38,
+    "cc": 1.06,
+    "range_pct": 3.05,
+    "up": 1.94,
+    "down": -1.14
+   },
+   "URBANCO": {
+    "gap": -0.01,
+    "oc": 2.62,
+    "cc": 2.61,
+    "range_pct": 4.81,
+    "up": 3.3,
+    "down": -1.51
+   },
+   "RATNAVEER": {
+    "gap": 0.21,
+    "oc": 4.71,
+    "cc": 4.93,
+    "range_pct": 8.61,
+    "up": 7.68,
+    "down": -0.96
+   },
+   "INOXWIND": {
+    "gap": 1.09,
+    "oc": 7.13,
+    "cc": 8.3,
+    "range_pct": 12.99,
+    "up": 14.06,
+    "down": 0.92
+   },
+   "SHANTIGOLD": {
+    "gap": -1.79,
+    "oc": 4.31,
+    "cc": 2.44,
+    "range_pct": 11.41,
+    "up": 4.98,
+    "down": -6.23
+   },
+   "SWIGGY": {
+    "gap": 0.79,
+    "oc": -0.15,
+    "cc": 0.64,
+    "range_pct": 2.61,
+    "up": 2.68,
+    "down": 0.05
+   },
+   "RAIN": {
+    "gap": 0.4,
+    "oc": 0.52,
+    "cc": 0.92,
+    "range_pct": 3.48,
+    "up": 3.51,
+    "down": 0.02
+   },
+   "AMBER": {
+    "gap": 0.15,
+    "oc": 5.94,
+    "cc": 6.1,
+    "range_pct": 6.66,
+    "up": 6.83,
+    "down": 0.15
+   },
+   "PPLPHARMA": {
+    "gap": 0.04,
+    "oc": 0.29,
+    "cc": 0.33,
+    "range_pct": 3.7,
+    "up": 1.8,
+    "down": -1.9
+   }
   }
- }
+ },
+ "wide": [
+  {
+   "symbol": "MANINDS",
+   "sector": null,
+   "close": 722.1,
+   "today_ret": -10.013,
+   "score": 94.426
+  },
+  {
+   "symbol": "WELSPUNLIV",
+   "sector": "Textiles",
+   "close": 220.1,
+   "today_ret": 3.738,
+   "score": 94.257
+  },
+  {
+   "symbol": "PINELABS",
+   "sector": "Financial Services",
+   "close": 151.81,
+   "today_ret": -7.551,
+   "score": 93.919
+  },
+  {
+   "symbol": "SHADOWFAX",
+   "sector": "Services",
+   "close": 270.0,
+   "today_ret": -8.272,
+   "score": 91.47
+  },
+  {
+   "symbol": "REDINGTON",
+   "sector": "Services",
+   "close": 327.0,
+   "today_ret": -8.442,
+   "score": 90.878
+  },
+  {
+   "symbol": "PARAS",
+   "sector": "Capital Goods",
+   "close": 1242.0,
+   "today_ret": -6.595,
+   "score": 88.936
+  },
+  {
+   "symbol": "CARTRADE",
+   "sector": "Consumer Services",
+   "close": 2165.0,
+   "today_ret": -6.882,
+   "score": 88.429
+  },
+  {
+   "symbol": "MOTILALOFS",
+   "sector": "Financial Services",
+   "close": 941.95,
+   "today_ret": -4.477,
+   "score": 87.669
+  },
+  {
+   "symbol": "POONAWALLA",
+   "sector": "Financial Services",
+   "close": 465.0,
+   "today_ret": 5.323,
+   "score": 87.331
+  },
+  {
+   "symbol": "AEROFLEX",
+   "sector": "Capital Goods",
+   "close": 527.0,
+   "today_ret": -2.108,
+   "score": 86.909
+  },
+  {
+   "symbol": "WELCORP",
+   "sector": "Capital Goods",
+   "close": 2320.0,
+   "today_ret": -7.167,
+   "score": 86.824
+  },
+  {
+   "symbol": "ATHERENERG",
+   "sector": "Automobile and Auto Components",
+   "close": 1756.0,
+   "today_ret": 5.592,
+   "score": 85.389
+  },
+  {
+   "symbol": "URBANCO",
+   "sector": "Consumer Services",
+   "close": 152.5,
+   "today_ret": 4.302,
+   "score": 85.304
+  },
+  {
+   "symbol": "RATNAVEER",
+   "sector": null,
+   "close": 329.58,
+   "today_ret": 1.743,
+   "score": 84.797
+  },
+  {
+   "symbol": "INOXWIND",
+   "sector": "Capital Goods",
+   "close": 55.2,
+   "today_ret": -6.725,
+   "score": 84.375
+  },
+  {
+   "symbol": "SHANTIGOLD",
+   "sector": null,
+   "close": 292.9,
+   "today_ret": -11.737,
+   "score": 81.926
+  },
+  {
+   "symbol": "SWIGGY",
+   "sector": "Consumer Services",
+   "close": 176.6,
+   "today_ret": -4.669,
+   "score": 81.926
+  },
+  {
+   "symbol": "RAIN",
+   "sector": "Chemicals",
+   "close": 194.15,
+   "today_ret": -5.858,
+   "score": 80.405
+  },
+  {
+   "symbol": "AMBER",
+   "sector": "Consumer Durables",
+   "close": 5865.0,
+   "today_ret": -5.927,
+   "score": 80.236
+  },
+  {
+   "symbol": "PPLPHARMA",
+   "sector": "Healthcare",
+   "close": 237.77,
+   "today_ret": 3.029,
+   "score": 79.307
+  }
+ ]
 }

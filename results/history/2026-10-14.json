@@ -576,6 +576,310 @@
     "up": 1.26,
     "down": -3.73
    }
+  },
+  "wide_rows": {
+   "AEROFLEX": {
+    "gap": -1.51,
+    "oc": -9.48,
+    "cc": -10.85,
+    "range_pct": 10.12,
+    "up": -1.39,
+    "down": -11.36
+   },
+   "AEGISLOG": {
+    "gap": 0.66,
+    "oc": -6.08,
+    "cc": -5.45,
+    "range_pct": 6.52,
+    "up": 0.66,
+    "down": -5.9
+   },
+   "FCL": {
+    "gap": -0.85,
+    "oc": -2.44,
+    "cc": -3.27,
+    "range_pct": 3.69,
+    "up": -0.28,
+    "down": -3.94
+   },
+   "CHENNPETRO": {
+    "gap": 0.45,
+    "oc": -7.34,
+    "cc": -6.93,
+    "range_pct": 8.07,
+    "up": 0.9,
+    "down": -7.21
+   },
+   "CPPLUS": {
+    "gap": -0.23,
+    "oc": -8.13,
+    "cc": -8.34,
+    "range_pct": 9.44,
+    "up": -0.23,
+    "down": -9.64
+   },
+   "RAIN": {
+    "gap": -0.24,
+    "oc": -4.9,
+    "cc": -5.14,
+    "range_pct": 6.0,
+    "up": -0.12,
+    "down": -6.11
+   },
+   "MRPL": {
+    "gap": 2.34,
+    "oc": -7.86,
+    "cc": -5.71,
+    "range_pct": 10.7,
+    "up": 3.36,
+    "down": -7.59
+   },
+   "AEQUS": {
+    "gap": 0.13,
+    "oc": -1.97,
+    "cc": -1.84,
+    "range_pct": 4.18,
+    "up": 0.68,
+    "down": -3.51
+   },
+   "REDINGTON": {
+    "gap": 0.1,
+    "oc": -2.74,
+    "cc": -2.64,
+    "range_pct": 3.35,
+    "up": 0.46,
+    "down": -2.89
+   },
+   "IDBI": {
+    "gap": -0.59,
+    "oc": -7.56,
+    "cc": -8.1,
+    "range_pct": 8.19,
+    "up": -0.59,
+    "down": -8.73
+   },
+   "MEESHO": {
+    "gap": -0.37,
+    "oc": -1.39,
+    "cc": -1.76,
+    "range_pct": 2.87,
+    "up": 0.18,
+    "down": -2.68
+   },
+   "APOLLO": {
+    "gap": -0.17,
+    "oc": -1.07,
+    "cc": -1.23,
+    "range_pct": 3.68,
+    "up": 1.02,
+    "down": -2.66
+   },
+   "BALRAMCHIN": {
+    "gap": 0.15,
+    "oc": 0.8,
+    "cc": 0.95,
+    "range_pct": 3.13,
+    "up": 2.18,
+    "down": -0.96
+   },
+   "TIINDIA": {
+    "gap": -0.02,
+    "oc": -1.59,
+    "cc": -1.62,
+    "range_pct": 2.59,
+    "up": 0.21,
+    "down": -2.39
+   },
+   "LICHSGFIN": {
+    "gap": -0.37,
+    "oc": 0.04,
+    "cc": -0.34,
+    "range_pct": 1.46,
+    "up": 0.54,
+    "down": -0.92
+   },
+   "ADANIPOWER": {
+    "gap": 0.0,
+    "oc": 0.69,
+    "cc": 0.69,
+    "range_pct": 2.49,
+    "up": 1.28,
+    "down": -1.2
+   },
+   "URBANCO": {
+    "gap": -0.49,
+    "oc": -4.53,
+    "cc": -4.99,
+    "range_pct": 4.71,
+    "up": -0.37,
+    "down": -5.06
+   },
+   "PIRAMALFIN": {
+    "gap": -0.47,
+    "oc": 1.39,
+    "cc": 0.91,
+    "range_pct": 2.7,
+    "up": 1.83,
+    "down": -0.86
+   },
+   "KPITTECH": {
+    "gap": 1.02,
+    "oc": -0.6,
+    "cc": 0.42,
+    "range_pct": 2.72,
+    "up": 2.86,
+    "down": 0.11
+   },
+   "TATAELXSI": {
+    "gap": 0.71,
+    "oc": 1.4,
+    "cc": 2.12,
+    "range_pct": 2.28,
+    "up": 2.59,
+    "down": 0.3
+   }
   }
- }
+ },
+ "wide": [
+  {
+   "symbol": "AEROFLEX",
+   "sector": "Capital Goods",
+   "close": 567.5,
+   "today_ret": 1.775,
+   "score": 97.27
+  },
+  {
+   "symbol": "AEGISLOG",
+   "sector": "Oil Gas & Consumable Fuels",
+   "close": 1485.0,
+   "today_ret": 6.681,
+   "score": 96.331
+  },
+  {
+   "symbol": "FCL",
+   "sector": null,
+   "close": 59.1,
+   "today_ret": 4.528,
+   "score": 93.771
+  },
+  {
+   "symbol": "CHENNPETRO",
+   "sector": "Oil Gas & Consumable Fuels",
+   "close": 1543.1,
+   "today_ret": 5.699,
+   "score": 93.089
+  },
+  {
+   "symbol": "CPPLUS",
+   "sector": "Capital Goods",
+   "close": 4423.0,
+   "today_ret": 1.062,
+   "score": 91.638
+  },
+  {
+   "symbol": "RAIN",
+   "sector": "Chemicals",
+   "close": 236.0,
+   "today_ret": 7.395,
+   "score": 90.102
+  },
+  {
+   "symbol": "MRPL",
+   "sector": "Oil Gas & Consumable Fuels",
+   "close": 185.35,
+   "today_ret": 5.378,
+   "score": 87.969
+  },
+  {
+   "symbol": "AEQUS",
+   "sector": "Capital Goods",
+   "close": 264.0,
+   "today_ret": -0.415,
+   "score": 86.433
+  },
+  {
+   "symbol": "REDINGTON",
+   "sector": "Services",
+   "close": 403.8,
+   "today_ret": 3.023,
+   "score": 85.154
+  },
+  {
+   "symbol": "IDBI",
+   "sector": "Financial Services",
+   "close": 89.85,
+   "today_ret": 8.331,
+   "score": 82.253
+  },
+  {
+   "symbol": "MEESHO",
+   "sector": "Consumer Services",
+   "close": 226.6,
+   "today_ret": -5.846,
+   "score": 81.911
+  },
+  {
+   "symbol": "APOLLO",
+   "sector": "Capital Goods",
+   "close": 420.45,
+   "today_ret": 3.292,
+   "score": 81.399
+  },
+  {
+   "symbol": "BALRAMCHIN",
+   "sector": "Fast Moving Consumer Goods",
+   "close": 708.2,
+   "today_ret": -1.666,
+   "score": 81.229
+  },
+  {
+   "symbol": "TIINDIA",
+   "sector": "Automobile and Auto Components",
+   "close": 2220.5,
+   "today_ret": 1.166,
+   "score": 80.973
+  },
+  {
+   "symbol": "LICHSGFIN",
+   "sector": "Financial Services",
+   "close": 535.0,
+   "today_ret": -5.142,
+   "score": 80.802
+  },
+  {
+   "symbol": "ADANIPOWER",
+   "sector": "Power",
+   "close": 195.15,
+   "today_ret": 4.942,
+   "score": 80.717
+  },
+  {
+   "symbol": "URBANCO",
+   "sector": "Consumer Services",
+   "close": 160.8,
+   "today_ret": -1.489,
+   "score": 78.498
+  },
+  {
+   "symbol": "PIRAMALFIN",
+   "sector": "Financial Services",
+   "close": 1940.0,
+   "today_ret": -4.729,
+   "score": 76.024
+  },
+  {
+   "symbol": "KPITTECH",
+   "sector": "Information Technology",
+   "close": 523.8,
+   "today_ret": 1.956,
+   "score": 74.829
+  },
+  {
+   "symbol": "TATAELXSI",
+   "sector": "Information Technology",
+   "close": 3623.1,
+   "today_ret": 5.731,
+   "score": 74.488
+  }
+ ]
 }

@@ -576,6 +576,302 @@
     "up": 0.19,
     "down": -2.36
    }
+  },
+  "wide_rows": {
+   "SWIGGY": {
+    "gap": -0.21,
+    "oc": 12.91,
+    "cc": 12.67,
+    "range_pct": 14.67,
+    "up": 13.96,
+    "down": -0.67
+   },
+   "PTCIL": {
+    "gap": -1.11,
+    "oc": 3.13,
+    "cc": 1.99,
+    "range_pct": 5.14,
+    "up": 3.3,
+    "down": -1.78
+   },
+   "AARTIPHARM": {
+    "gap": -0.43,
+    "oc": 2.18,
+    "cc": 1.74,
+    "range_pct": 4.1,
+    "up": 3.23,
+    "down": -0.86
+   },
+   "HFCL": {
+    "gap": -2.64,
+    "oc": 1.08,
+    "cc": -1.59,
+    "range_pct": 5.52,
+    "up": 0.38,
+    "down": -5.0
+   },
+   "BBOX": {
+    "gap": -2.94,
+    "oc": -1.3,
+    "cc": -4.2,
+    "range_pct": 4.16,
+    "up": -0.76,
+    "down": -4.8
+   },
+   "ENGINERSIN": {
+    "gap": -0.4,
+    "oc": -0.71,
+    "cc": -1.11,
+    "range_pct": 1.79,
+    "up": 0.11,
+    "down": -1.67
+   },
+   "SYRMA": {
+    "gap": -0.29,
+    "oc": 0.36,
+    "cc": 0.07,
+    "range_pct": 2.42,
+    "up": 0.96,
+    "down": -1.45
+   },
+   "CARTRADE": {
+    "gap": -0.29,
+    "oc": -1.72,
+    "cc": -2.01,
+    "range_pct": 4.13,
+    "up": 1.32,
+    "down": -2.81
+   },
+   "CPPLUS": {
+    "gap": -0.65,
+    "oc": -2.51,
+    "cc": -3.14,
+    "range_pct": 2.69,
+    "up": -0.47,
+    "down": -3.14
+   },
+   "DATAPATTNS": {
+    "gap": 0.0,
+    "oc": 2.31,
+    "cc": 2.31,
+    "range_pct": 4.91,
+    "up": 3.75,
+    "down": -1.16
+   },
+   "MOTHERSON": {
+    "gap": -0.24,
+    "oc": 2.82,
+    "cc": 2.58,
+    "range_pct": 3.19,
+    "up": 2.61,
+    "down": -0.58
+   },
+   "JSWINFRA": {
+    "gap": -0.26,
+    "oc": 0.53,
+    "cc": 0.27,
+    "range_pct": 3.58,
+    "up": 1.11,
+    "down": -2.46
+   },
+   "GESHIP": {
+    "gap": -1.48,
+    "oc": -0.87,
+    "cc": -2.34,
+    "range_pct": 4.19,
+    "up": 0.87,
+    "down": -3.26
+   },
+   "WOCKPHARMA": {
+    "gap": -0.9,
+    "oc": -0.99,
+    "cc": -1.88,
+    "range_pct": 2.09,
+    "up": -0.06,
+    "down": -2.14
+   },
+   "SKYGOLD": {
+    "gap": -1.29,
+    "oc": -2.97,
+    "cc": -4.21,
+    "range_pct": 5.59,
+    "up": -0.76,
+    "down": -6.28
+   },
+   "UJJIVANSFB": {
+    "gap": -0.33,
+    "oc": 0.67,
+    "cc": 0.34,
+    "range_pct": 5.73,
+    "up": 3.56,
+    "down": -2.14
+   },
+   "ADANIENSOL": {
+    "gap": -0.16,
+    "oc": -0.13,
+    "cc": -0.29,
+    "range_pct": 2.11,
+    "up": 0.39,
+    "down": -1.72
+   },
+   "POLICYBZR": {
+    "gap": -1.18,
+    "oc": 1.63,
+    "cc": 0.42,
+    "range_pct": 2.85,
+    "up": 1.62,
+    "down": -1.19
+   },
+   "EXIDEIND": {
+    "gap": -0.61,
+    "oc": -0.15,
+    "cc": -0.76,
+    "range_pct": 1.64,
+    "up": 0.0,
+    "down": -1.63
+   }
   }
- }
+ },
+ "wide": [
+  {
+   "symbol": "RAYMOND",
+   "sector": null,
+   "close": 1322.0,
+   "today_ret": -2.212,
+   "score": 97.119
+  },
+  {
+   "symbol": "SWIGGY",
+   "sector": "Consumer Services",
+   "close": 192.8,
+   "today_ret": 5.754,
+   "score": 95.678
+  },
+  {
+   "symbol": "PTCIL",
+   "sector": "Capital Goods",
+   "close": 24395.0,
+   "today_ret": 2.824,
+   "score": 95.593
+  },
+  {
+   "symbol": "AARTIPHARM",
+   "sector": "Healthcare",
+   "close": 1165.0,
+   "today_ret": 6.083,
+   "score": 94.068
+  },
+  {
+   "symbol": "HFCL",
+   "sector": "Telecommunication",
+   "close": 186.3,
+   "today_ret": 2.735,
+   "score": 87.203
+  },
+  {
+   "symbol": "BBOX",
+   "sector": "Information Technology",
+   "close": 1124.0,
+   "today_ret": 0.586,
+   "score": 87.119
+  },
+  {
+   "symbol": "ENGINERSIN",
+   "sector": "Construction",
+   "close": 310.4,
+   "today_ret": -2.436,
+   "score": 86.78
+  },
+  {
+   "symbol": "SYRMA",
+   "sector": "Capital Goods",
+   "close": 1636.4,
+   "today_ret": -1.457,
+   "score": 86.102
+  },
+  {
+   "symbol": "CARTRADE",
+   "sector": "Consumer Services",
+   "close": 2635.0,
+   "today_ret": 1.37,
+   "score": 86.017
+  },
+  {
+   "symbol": "CPPLUS",
+   "sector": "Capital Goods",
+   "close": 4406.0,
+   "today_ret": -2.705,
+   "score": 84.492
+  },
+  {
+   "symbol": "DATAPATTNS",
+   "sector": "Capital Goods",
+   "close": 4587.0,
+   "today_ret": -0.497,
+   "score": 84.068
+  },
+  {
+   "symbol": "MOTHERSON",
+   "sector": "Automobile and Auto Components",
+   "close": 165.0,
+   "today_ret": -2.827,
+   "score": 83.983
+  },
+  {
+   "symbol": "JSWINFRA",
+   "sector": "Services",
+   "close": 328.55,
+   "today_ret": -5.752,
+   "score": 83.22
+  },
+  {
+   "symbol": "GESHIP",
+   "sector": "Services",
+   "close": 1624.9,
+   "today_ret": -5.852,
+   "score": 82.712
+  },
+  {
+   "symbol": "WOCKPHARMA",
+   "sector": "Healthcare",
+   "close": 2370.0,
+   "today_ret": -2.09,
+   "score": 79.661
+  },
+  {
+   "symbol": "SKYGOLD",
+   "sector": "Consumer Durables",
+   "close": 914.65,
+   "today_ret": 2.706,
+   "score": 79.068
+  },
+  {
+   "symbol": "UJJIVANSFB",
+   "sector": "Financial Services",
+   "close": 52.22,
+   "today_ret": -0.967,
+   "score": 78.644
+  },
+  {
+   "symbol": "ADANIENSOL",
+   "sector": "Power",
+   "close": 1327.8,
+   "today_ret": 2.93,
+   "score": 78.136
+  },
+  {
+   "symbol": "POLICYBZR",
+   "sector": "Financial Services",
+   "close": 1226.5,
+   "today_ret": -0.285,
+   "score": 77.627
+  },
+  {
+   "symbol": "EXIDEIND",
+   "sector": "Automobile and Auto Components",
+   "close": 392.45,
+   "today_ret": 1.75,
+   "score": 77.542
+  }
+ ]
 }

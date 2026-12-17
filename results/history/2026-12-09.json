@@ -576,6 +576,310 @@
     "up": 0.31,
     "down": -2.75
    }
+  },
+  "wide_rows": {
+   "SWIGGY": {
+    "gap": 2.02,
+    "oc": 3.66,
+    "cc": 5.75,
+    "range_pct": 7.81,
+    "up": 7.72,
+    "down": -0.24
+   },
+   "BBOX": {
+    "gap": 0.94,
+    "oc": -0.35,
+    "cc": 0.59,
+    "range_pct": 5.22,
+    "up": 4.26,
+    "down": -1.02
+   },
+   "SHILPAMED": {
+    "gap": 0.0,
+    "oc": -2.18,
+    "cc": -2.18,
+    "range_pct": 3.47,
+    "up": 1.17,
+    "down": -2.3
+   },
+   "CUPID": {
+    "gap": -0.11,
+    "oc": 0.3,
+    "cc": 0.19,
+    "range_pct": 3.89,
+    "up": 1.17,
+    "down": -2.72
+   },
+   "PARAS": {
+    "gap": 0.24,
+    "oc": -0.59,
+    "cc": -0.35,
+    "range_pct": 4.31,
+    "up": 3.57,
+    "down": -0.75
+   },
+   "PWL": {
+    "gap": 0.57,
+    "oc": -0.74,
+    "cc": -0.18,
+    "range_pct": 3.52,
+    "up": 2.08,
+    "down": -1.46
+   },
+   "DIXON": {
+    "gap": -0.35,
+    "oc": -2.33,
+    "cc": -2.68,
+    "range_pct": 2.88,
+    "up": 0.19,
+    "down": -2.68
+   },
+   "ADANIENSOL": {
+    "gap": 0.84,
+    "oc": 2.07,
+    "cc": 2.93,
+    "range_pct": 3.9,
+    "up": 4.45,
+    "down": 0.52
+   },
+   "ENGINERSIN": {
+    "gap": 0.52,
+    "oc": -2.94,
+    "cc": -2.44,
+    "range_pct": 5.46,
+    "up": 1.29,
+    "down": -4.2
+   },
+   "FINCABLES": {
+    "gap": -0.45,
+    "oc": 1.09,
+    "cc": 0.63,
+    "range_pct": 2.73,
+    "up": 1.69,
+    "down": -1.03
+   },
+   "SAMMAANCAP": {
+    "gap": -0.56,
+    "oc": -1.32,
+    "cc": -1.87,
+    "range_pct": 3.39,
+    "up": 0.54,
+    "down": -2.83
+   },
+   "DATAPATTNS": {
+    "gap": 0.91,
+    "oc": -1.4,
+    "cc": -0.5,
+    "range_pct": 4.65,
+    "up": 3.58,
+    "down": -1.11
+   },
+   "MOTILALOFS": {
+    "gap": 0.0,
+    "oc": 0.27,
+    "cc": 0.27,
+    "range_pct": 1.83,
+    "up": 0.37,
+    "down": -1.46
+   },
+   "GODREJPROP": {
+    "gap": -0.48,
+    "oc": -1.27,
+    "cc": -1.75,
+    "range_pct": 3.43,
+    "up": 1.39,
+    "down": -2.02
+   },
+   "POLICYBZR": {
+    "gap": 0.5,
+    "oc": -0.78,
+    "cc": -0.28,
+    "range_pct": 4.64,
+    "up": 3.12,
+    "down": -1.54
+   },
+   "NAM-INDIA": {
+    "gap": 0.06,
+    "oc": -0.6,
+    "cc": -0.53,
+    "range_pct": 2.59,
+    "up": 0.26,
+    "down": -2.33
+   },
+   "UPL": {
+    "gap": -0.51,
+    "oc": 0.09,
+    "cc": -0.42,
+    "range_pct": 2.1,
+    "up": 1.2,
+    "down": -0.9
+   },
+   "TATAELXSI": {
+    "gap": -0.86,
+    "oc": -2.65,
+    "cc": -3.49,
+    "range_pct": 3.47,
+    "up": -0.77,
+    "down": -4.21
+   },
+   "SANSERA": {
+    "gap": 0.0,
+    "oc": -0.13,
+    "cc": -0.13,
+    "range_pct": 3.67,
+    "up": 1.41,
+    "down": -2.26
+   },
+   "KPITTECH": {
+    "gap": -0.06,
+    "oc": -1.93,
+    "cc": -1.99,
+    "range_pct": 3.89,
+    "up": -0.03,
+    "down": -3.91
+   }
   }
- }
+ },
+ "wide": [
+  {
+   "symbol": "SWIGGY",
+   "sector": "Consumer Services",
+   "close": 182.31,
+   "today_ret": 4.356,
+   "score": 98.214
+  },
+  {
+   "symbol": "BBOX",
+   "sector": "Information Technology",
+   "close": 1118.8,
+   "today_ret": 4.191,
+   "score": 93.878
+  },
+  {
+   "symbol": "SHILPAMED",
+   "sector": "Healthcare",
+   "close": 885.55,
+   "today_ret": -3.661,
+   "score": 92.857
+  },
+  {
+   "symbol": "CUPID",
+   "sector": "Fast Moving Consumer Goods",
+   "close": 469.95,
+   "today_ret": 5.964,
+   "score": 92.347
+  },
+  {
+   "symbol": "PARAS",
+   "sector": "Capital Goods",
+   "close": 1527.0,
+   "today_ret": 2.828,
+   "score": 91.922
+  },
+  {
+   "symbol": "PWL",
+   "sector": "Consumer Services",
+   "close": 147.3,
+   "today_ret": 6.801,
+   "score": 91.837
+  },
+  {
+   "symbol": "DIXON",
+   "sector": "Consumer Durables",
+   "close": 12895.0,
+   "today_ret": -5.642,
+   "score": 90.051
+  },
+  {
+   "symbol": "ADANIENSOL",
+   "sector": "Power",
+   "close": 1290.0,
+   "today_ret": -4.032,
+   "score": 88.605
+  },
+  {
+   "symbol": "ENGINERSIN",
+   "sector": "Construction",
+   "close": 318.05,
+   "today_ret": 5.019,
+   "score": 88.52
+  },
+  {
+   "symbol": "FINCABLES",
+   "sector": "Capital Goods",
+   "close": 1198.7,
+   "today_ret": 1.636,
+   "score": 88.35
+  },
+  {
+   "symbol": "SAMMAANCAP",
+   "sector": "Financial Services",
+   "close": 130.0,
+   "today_ret": 9.143,
+   "score": 88.095
+  },
+  {
+   "symbol": "DATAPATTNS",
+   "sector": "Capital Goods",
+   "close": 4609.9,
+   "today_ret": -4.2,
+   "score": 87.585
+  },
+  {
+   "symbol": "MOTILALOFS",
+   "sector": "Financial Services",
+   "close": 1279.5,
+   "today_ret": 4.458,
+   "score": 86.905
+  },
+  {
+   "symbol": "GODREJPROP",
+   "sector": "Realty",
+   "close": 1856.1,
+   "today_ret": -0.908,
+   "score": 84.014
+  },
+  {
+   "symbol": "POLICYBZR",
+   "sector": "Financial Services",
+   "close": 1230.0,
+   "today_ret": 2.62,
+   "score": 83.588
+  },
+  {
+   "symbol": "NAM-INDIA",
+   "sector": "Financial Services",
+   "close": 1007.35,
+   "today_ret": 2.66,
+   "score": 83.078
+  },
+  {
+   "symbol": "UPL",
+   "sector": "Chemicals",
+   "close": 551.8,
+   "today_ret": -2.336,
+   "score": 82.823
+  },
+  {
+   "symbol": "TATAELXSI",
+   "sector": "Information Technology",
+   "close": 4180.0,
+   "today_ret": 6.443,
+   "score": 82.058
+  },
+  {
+   "symbol": "SANSERA",
+   "sector": "Automobile and Auto Components",
+   "close": 5419.9,
+   "today_ret": 4.474,
+   "score": 81.973
+  },
+  {
+   "symbol": "KPITTECH",
+   "sector": "Information Technology",
+   "close": 588.0,
+   "today_ret": 5.803,
+   "score": 81.633
+  }
+ ]
 }

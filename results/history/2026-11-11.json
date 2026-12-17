@@ -576,6 +576,310 @@
     "up": 4.54,
     "down": -0.36
    }
+  },
+  "wide_rows": {
+   "APOLLO": {
+    "gap": 1.54,
+    "oc": -4.38,
+    "cc": -2.91,
+    "range_pct": 5.64,
+    "up": 2.17,
+    "down": -3.56
+   },
+   "IIFL": {
+    "gap": -0.49,
+    "oc": 0.12,
+    "cc": -0.37,
+    "range_pct": 3.11,
+    "up": 1.46,
+    "down": -1.64
+   },
+   "TDPOWERSYS": {
+    "gap": 3.3,
+    "oc": -0.16,
+    "cc": 3.13,
+    "range_pct": 4.9,
+    "up": 5.89,
+    "down": 0.84
+   },
+   "NETWEB": {
+    "gap": 0.49,
+    "oc": -0.74,
+    "cc": -0.26,
+    "range_pct": 4.06,
+    "up": 3.14,
+    "down": -0.93
+   },
+   "ENGINERSIN": {
+    "gap": -0.39,
+    "oc": -0.53,
+    "cc": -0.92,
+    "range_pct": 3.66,
+    "up": 2.06,
+    "down": -1.59
+   },
+   "AVALON": {
+    "gap": 0.0,
+    "oc": 3.43,
+    "cc": 3.44,
+    "range_pct": 6.72,
+    "up": 5.08,
+    "down": -1.63
+   },
+   "BLUESTONE": {
+    "gap": -0.18,
+    "oc": -3.39,
+    "cc": -3.57,
+    "range_pct": 3.76,
+    "up": -0.18,
+    "down": -3.93
+   },
+   "KIRLOSENG": {
+    "gap": 1.08,
+    "oc": -0.67,
+    "cc": 0.4,
+    "range_pct": 2.25,
+    "up": 2.33,
+    "down": 0.05
+   },
+   "SWIGGY": {
+    "gap": 0.5,
+    "oc": 1.16,
+    "cc": 1.67,
+    "range_pct": 4.08,
+    "up": 3.33,
+    "down": -0.77
+   },
+   "VIYASH": {
+    "gap": 0.5,
+    "oc": -1.53,
+    "cc": -1.04,
+    "range_pct": 4.1,
+    "up": 1.52,
+    "down": -2.6
+   },
+   "GRANULES": {
+    "gap": 0.34,
+    "oc": 4.49,
+    "cc": 4.85,
+    "range_pct": 6.23,
+    "up": 5.97,
+    "down": -0.28
+   },
+   "PFOCUS": {
+    "gap": -0.36,
+    "oc": 5.08,
+    "cc": 4.71,
+    "range_pct": 5.9,
+    "up": 5.05,
+    "down": -0.83
+   },
+   "RVNL": {
+    "gap": 0.64,
+    "oc": -2.53,
+    "cc": -1.91,
+    "range_pct": 3.67,
+    "up": 1.48,
+    "down": -2.22
+   },
+   "KALYANKJIL": {
+    "gap": 1.69,
+    "oc": 5.32,
+    "cc": 7.1,
+    "range_pct": 7.11,
+    "up": 8.02,
+    "down": 0.79
+   },
+   "AMBER": {
+    "gap": 0.73,
+    "oc": -0.5,
+    "cc": 0.23,
+    "range_pct": 3.21,
+    "up": 2.99,
+    "down": -0.24
+   },
+   "FORCEMOT": {
+    "gap": 0.64,
+    "oc": -0.82,
+    "cc": -0.18,
+    "range_pct": 6.33,
+    "up": 3.05,
+    "down": -3.32
+   },
+   "SAILIFE": {
+    "gap": -0.44,
+    "oc": -0.21,
+    "cc": -0.65,
+    "range_pct": 2.4,
+    "up": 0.43,
+    "down": -1.96
+   },
+   "IOLCP": {
+    "gap": -0.5,
+    "oc": -0.85,
+    "cc": -1.34,
+    "range_pct": 2.43,
+    "up": -0.4,
+    "down": -2.82
+   },
+   "MANINDS": {
+    "gap": 1.72,
+    "oc": 2.18,
+    "cc": 3.94,
+    "range_pct": 9.21,
+    "up": 8.94,
+    "down": -0.43
+   },
+   "KTKBANK": {
+    "gap": 0.14,
+    "oc": 4.44,
+    "cc": 4.59,
+    "range_pct": 5.43,
+    "up": 5.29,
+    "down": -0.14
+   }
   }
- }
+ },
+ "wide": [
+  {
+   "symbol": "APOLLO",
+   "sector": "Capital Goods",
+   "close": 456.1,
+   "today_ret": 10.156,
+   "score": 92.881
+  },
+  {
+   "symbol": "IIFL",
+   "sector": "Financial Services",
+   "close": 664.6,
+   "today_ret": 5.997,
+   "score": 92.458
+  },
+  {
+   "symbol": "TDPOWERSYS",
+   "sector": "Capital Goods",
+   "close": 614.8,
+   "today_ret": 7.548,
+   "score": 91.864
+  },
+  {
+   "symbol": "NETWEB",
+   "sector": "Information Technology",
+   "close": 4149.0,
+   "today_ret": 8.075,
+   "score": 90.593
+  },
+  {
+   "symbol": "ENGINERSIN",
+   "sector": "Construction",
+   "close": 313.0,
+   "today_ret": 4.56,
+   "score": 90.339
+  },
+  {
+   "symbol": "AVALON",
+   "sector": "Capital Goods",
+   "close": 2029.8,
+   "today_ret": 9.394,
+   "score": 90.169
+  },
+  {
+   "symbol": "BLUESTONE",
+   "sector": "Consumer Durables",
+   "close": 798.0,
+   "today_ret": 8.013,
+   "score": 88.051
+  },
+  {
+   "symbol": "KIRLOSENG",
+   "sector": "Capital Goods",
+   "close": 1635.0,
+   "today_ret": 0.758,
+   "score": 85.763
+  },
+  {
+   "symbol": "SWIGGY",
+   "sector": "Consumer Services",
+   "close": 189.05,
+   "today_ret": 0.559,
+   "score": 85.085
+  },
+  {
+   "symbol": "VIYASH",
+   "sector": "Healthcare",
+   "close": 257.0,
+   "today_ret": 8.206,
+   "score": 84.407
+  },
+  {
+   "symbol": "GRANULES",
+   "sector": "Healthcare",
+   "close": 797.8,
+   "today_ret": -0.175,
+   "score": 81.864
+  },
+  {
+   "symbol": "PFOCUS",
+   "sector": "Media Entertainment & Publication",
+   "close": 263.2,
+   "today_ret": -5.866,
+   "score": 80.932
+  },
+  {
+   "symbol": "RVNL",
+   "sector": "Construction",
+   "close": 209.4,
+   "today_ret": 3.818,
+   "score": 80.0
+  },
+  {
+   "symbol": "KALYANKJIL",
+   "sector": "Consumer Durables",
+   "close": 663.75,
+   "today_ret": 8.633,
+   "score": 78.22
+  },
+  {
+   "symbol": "AMBER",
+   "sector": "Consumer Durables",
+   "close": 6195.0,
+   "today_ret": -0.562,
+   "score": 76.864
+  },
+  {
+   "symbol": "FORCEMOT",
+   "sector": "Automobile and Auto Components",
+   "close": 19872.0,
+   "today_ret": 5.495,
+   "score": 76.78
+  },
+  {
+   "symbol": "SAILIFE",
+   "sector": "Healthcare",
+   "close": 1925.0,
+   "today_ret": 4.802,
+   "score": 76.695
+  },
+  {
+   "symbol": "IOLCP",
+   "sector": null,
+   "close": 209.0,
+   "today_ret": 2.981,
+   "score": 76.61
+  },
+  {
+   "symbol": "MANINDS",
+   "sector": null,
+   "close": 846.0,
+   "today_ret": 6.328,
+   "score": 76.186
+  },
+  {
+   "symbol": "KTKBANK",
+   "sector": "Financial Services",
+   "close": 347.5,
+   "today_ret": 4.7,
+   "score": 76.017
+  }
+ ]
 }

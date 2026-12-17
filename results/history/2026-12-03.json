@@ -576,6 +576,310 @@
     "up": 2.39,
     "down": -0.66
    }
+  },
+  "wide_rows": {
+   "URBANCO": {
+    "gap": -0.96,
+    "oc": 2.05,
+    "cc": 1.06,
+    "range_pct": 4.71,
+    "up": 2.61,
+    "down": -2.06
+   },
+   "SWIGGY": {
+    "gap": 0.13,
+    "oc": -2.55,
+    "cc": -2.42,
+    "range_pct": 4.55,
+    "up": 0.35,
+    "down": -4.21
+   },
+   "CUB": {
+    "gap": -0.27,
+    "oc": -5.47,
+    "cc": -5.72,
+    "range_pct": 6.3,
+    "up": -0.27,
+    "down": -6.55
+   },
+   "KARURVYSYA": {
+    "gap": 0.29,
+    "oc": -1.64,
+    "cc": -1.36,
+    "range_pct": 4.08,
+    "up": 1.91,
+    "down": -2.18
+   },
+   "KAYNES": {
+    "gap": 0.09,
+    "oc": -6.65,
+    "cc": -6.56,
+    "range_pct": 7.27,
+    "up": 0.37,
+    "down": -6.9
+   },
+   "CROMPTON": {
+    "gap": 0.45,
+    "oc": -1.26,
+    "cc": -0.81,
+    "range_pct": 2.65,
+    "up": 0.45,
+    "down": -2.21
+   },
+   "MEESHO": {
+    "gap": -1.06,
+    "oc": 2.12,
+    "cc": 1.04,
+    "range_pct": 4.71,
+    "up": 1.93,
+    "down": -2.74
+   },
+   "THERMAX": {
+    "gap": 0.07,
+    "oc": -2.56,
+    "cc": -2.48,
+    "range_pct": 3.0,
+    "up": 0.17,
+    "down": -2.83
+   },
+   "APARINDS": {
+    "gap": 0.62,
+    "oc": -1.47,
+    "cc": -0.85,
+    "range_pct": 4.61,
+    "up": 1.1,
+    "down": -3.53
+   },
+   "SOUTHBANK": {
+    "gap": 0.61,
+    "oc": 0.66,
+    "cc": 1.27,
+    "range_pct": 3.18,
+    "up": 3.73,
+    "down": 0.53
+   },
+   "UJJIVANSFB": {
+    "gap": 0.0,
+    "oc": -0.59,
+    "cc": -0.59,
+    "range_pct": 2.87,
+    "up": 0.37,
+    "down": -2.51
+   },
+   "APOLLO": {
+    "gap": 0.26,
+    "oc": -1.97,
+    "cc": -1.72,
+    "range_pct": 5.07,
+    "up": 2.42,
+    "down": -2.66
+   },
+   "AARTIPHARM": {
+    "gap": 1.62,
+    "oc": 4.5,
+    "cc": 6.19,
+    "range_pct": 7.59,
+    "up": 6.85,
+    "down": -0.87
+   },
+   "RAIN": {
+    "gap": -0.04,
+    "oc": -0.03,
+    "cc": -0.08,
+    "range_pct": 4.0,
+    "up": 2.2,
+    "down": -1.8
+   },
+   "AEGISLOG": {
+    "gap": 0.0,
+    "oc": 1.94,
+    "cc": 1.94,
+    "range_pct": 3.96,
+    "up": 2.7,
+    "down": -1.27
+   },
+   "FORCEMOT": {
+    "gap": 0.35,
+    "oc": -0.24,
+    "cc": 0.11,
+    "range_pct": 2.48,
+    "up": 0.7,
+    "down": -1.79
+   },
+   "TEJASNET": {
+    "gap": 0.0,
+    "oc": -2.45,
+    "cc": -2.45,
+    "range_pct": 2.95,
+    "up": 0.09,
+    "down": -2.86
+   },
+   "RAYMOND": {
+    "gap": 0.08,
+    "oc": -1.16,
+    "cc": -1.07,
+    "range_pct": 2.65,
+    "up": 0.84,
+    "down": -1.82
+   },
+   "NETWEB": {
+    "gap": -0.63,
+    "oc": -1.24,
+    "cc": -1.86,
+    "range_pct": 3.37,
+    "up": 0.82,
+    "down": -2.53
+   },
+   "LODHA": {
+    "gap": -0.05,
+    "oc": -0.03,
+    "cc": -0.08,
+    "range_pct": 4.3,
+    "up": -0.05,
+    "down": -4.35
+   }
   }
- }
+ },
+ "wide": [
+  {
+   "symbol": "URBANCO",
+   "sector": "Consumer Services",
+   "close": 194.8,
+   "today_ret": 5.263,
+   "score": 95.578
+  },
+  {
+   "symbol": "SWIGGY",
+   "sector": "Consumer Services",
+   "close": 181.76,
+   "today_ret": -5.834,
+   "score": 94.728
+  },
+  {
+   "symbol": "CUB",
+   "sector": "Financial Services",
+   "close": 225.4,
+   "today_ret": -4.774,
+   "score": 93.367
+  },
+  {
+   "symbol": "KARURVYSYA",
+   "sector": "Financial Services",
+   "close": 332.0,
+   "today_ret": -5.869,
+   "score": 93.197
+  },
+  {
+   "symbol": "KAYNES",
+   "sector": "Capital Goods",
+   "close": 2940.0,
+   "today_ret": 8.647,
+   "score": 90.136
+  },
+  {
+   "symbol": "CROMPTON",
+   "sector": "Consumer Durables",
+   "close": 193.57,
+   "today_ret": -8.607,
+   "score": 89.966
+  },
+  {
+   "symbol": "MEESHO",
+   "sector": "Consumer Services",
+   "close": 263.8,
+   "today_ret": 1.971,
+   "score": 86.65
+  },
+  {
+   "symbol": "THERMAX",
+   "sector": "Capital Goods",
+   "close": 2800.0,
+   "today_ret": 4.431,
+   "score": 86.139
+  },
+  {
+   "symbol": "APARINDS",
+   "sector": "Capital Goods",
+   "close": 15701.0,
+   "today_ret": 4.604,
+   "score": 86.054
+  },
+  {
+   "symbol": "SOUTHBANK",
+   "sector": "Financial Services",
+   "close": 54.47,
+   "today_ret": -6.521,
+   "score": 85.629
+  },
+  {
+   "symbol": "UJJIVANSFB",
+   "sector": "Financial Services",
+   "close": 54.62,
+   "today_ret": -4.494,
+   "score": 84.354
+  },
+  {
+   "symbol": "APOLLO",
+   "sector": "Capital Goods",
+   "close": 454.7,
+   "today_ret": 3.47,
+   "score": 84.099
+  },
+  {
+   "symbol": "AARTIPHARM",
+   "sector": "Healthcare",
+   "close": 1070.9,
+   "today_ret": 3.07,
+   "score": 83.248
+  },
+  {
+   "symbol": "RAIN",
+   "sector": "Chemicals",
+   "close": 156.47,
+   "today_ret": -1.081,
+   "score": 83.163
+  },
+  {
+   "symbol": "AEGISLOG",
+   "sector": "Oil Gas & Consumable Fuels",
+   "close": 1372.0,
+   "today_ret": 2.023,
+   "score": 80.187
+  },
+  {
+   "symbol": "FORCEMOT",
+   "sector": "Automobile and Auto Components",
+   "close": 22920.0,
+   "today_ret": 0.858,
+   "score": 80.102
+  },
+  {
+   "symbol": "TEJASNET",
+   "sector": "Telecommunication",
+   "close": 434.2,
+   "today_ret": -1.262,
+   "score": 79.167
+  },
+  {
+   "symbol": "RAYMOND",
+   "sector": null,
+   "close": 1308.9,
+   "today_ret": -1.349,
+   "score": 79.082
+  },
+  {
+   "symbol": "NETWEB",
+   "sector": "Information Technology",
+   "close": 4465.0,
+   "today_ret": 6.348,
+   "score": 79.082
+  },
+  {
+   "symbol": "LODHA",
+   "sector": "Realty",
+   "close": 1245.0,
+   "today_ret": -0.272,
+   "score": 78.741
+  }
+ ]
 }

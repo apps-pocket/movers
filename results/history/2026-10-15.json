@@ -576,6 +576,310 @@
     "up": 1.49,
     "down": -0.68
    }
+  },
+  "wide_rows": {
+   "AEROFLEX": {
+    "gap": 1.07,
+    "oc": 1.86,
+    "cc": 2.95,
+    "range_pct": 5.61,
+    "up": 4.79,
+    "down": -0.87
+   },
+   "MRPL": {
+    "gap": 0.69,
+    "oc": -1.73,
+    "cc": -1.05,
+    "range_pct": 3.98,
+    "up": 0.98,
+    "down": -3.03
+   },
+   "EMMVEE": {
+    "gap": 0.32,
+    "oc": -2.12,
+    "cc": -1.81,
+    "range_pct": 5.44,
+    "up": 0.55,
+    "down": -4.91
+   },
+   "CPPLUS": {
+    "gap": -0.22,
+    "oc": -0.86,
+    "cc": -1.07,
+    "range_pct": 3.78,
+    "up": 1.38,
+    "down": -2.39
+   },
+   "QPOWER": {
+    "gap": 0.08,
+    "oc": 1.47,
+    "cc": 1.55,
+    "range_pct": 4.17,
+    "up": 3.49,
+    "down": -0.69
+   },
+   "TATATECH": {
+    "gap": -0.03,
+    "oc": -2.83,
+    "cc": -2.87,
+    "range_pct": 3.1,
+    "up": 0.24,
+    "down": -2.87
+   },
+   "IDBI": {
+    "gap": 0.3,
+    "oc": 0.44,
+    "cc": 0.74,
+    "range_pct": 3.7,
+    "up": 1.26,
+    "down": -2.46
+   },
+   "NETWEB": {
+    "gap": 0.8,
+    "oc": -0.36,
+    "cc": 0.44,
+    "range_pct": 2.33,
+    "up": 1.2,
+    "down": -1.15
+   },
+   "ANANTRAJ": {
+    "gap": -0.01,
+    "oc": -2.1,
+    "cc": -2.11,
+    "range_pct": 3.0,
+    "up": 0.31,
+    "down": -2.68
+   },
+   "SKYGOLD": {
+    "gap": 0.85,
+    "oc": 5.45,
+    "cc": 6.35,
+    "range_pct": 6.41,
+    "up": 7.31,
+    "down": 0.85
+   },
+   "RAIN": {
+    "gap": 0.74,
+    "oc": 0.79,
+    "cc": 1.54,
+    "range_pct": 4.01,
+    "up": 3.45,
+    "down": -0.59
+   },
+   "CHENNPETRO": {
+    "gap": 0.04,
+    "oc": -2.4,
+    "cc": -2.36,
+    "range_pct": 3.91,
+    "up": 0.3,
+    "down": -3.61
+   },
+   "ICICIGI": {
+    "gap": -0.38,
+    "oc": -0.3,
+    "cc": -0.67,
+    "range_pct": 2.55,
+    "up": 0.69,
+    "down": -1.85
+   },
+   "SAMMAANCAP": {
+    "gap": 0.38,
+    "oc": -2.55,
+    "cc": -2.18,
+    "range_pct": 4.42,
+    "up": 0.38,
+    "down": -4.06
+   },
+   "CARTRADE": {
+    "gap": -0.13,
+    "oc": 1.85,
+    "cc": 1.71,
+    "range_pct": 4.86,
+    "up": 2.06,
+    "down": -2.8
+   },
+   "SHILPAMED": {
+    "gap": -0.23,
+    "oc": 2.17,
+    "cc": 1.94,
+    "range_pct": 5.33,
+    "up": 4.33,
+    "down": -0.99
+   },
+   "AEGISLOG": {
+    "gap": 1.01,
+    "oc": -3.85,
+    "cc": -2.88,
+    "range_pct": 5.47,
+    "up": 1.3,
+    "down": -4.22
+   },
+   "MAHABANK": {
+    "gap": 0.14,
+    "oc": -0.6,
+    "cc": -0.46,
+    "range_pct": 1.94,
+    "up": 1.12,
+    "down": -0.82
+   },
+   "SAILIFE": {
+    "gap": 0.38,
+    "oc": -0.79,
+    "cc": -0.42,
+    "range_pct": 2.28,
+    "up": 0.62,
+    "down": -1.67
+   },
+   "NESTLEIND": {
+    "gap": 1.09,
+    "oc": -1.88,
+    "cc": -0.81,
+    "range_pct": 3.05,
+    "up": 1.09,
+    "down": -2.0
+   }
   }
- }
+ },
+ "wide": [
+  {
+   "symbol": "AEROFLEX",
+   "sector": "Capital Goods",
+   "close": 507.0,
+   "today_ret": -10.849,
+   "score": 96.672
+  },
+  {
+   "symbol": "MRPL",
+   "sector": "Oil Gas & Consumable Fuels",
+   "close": 174.69,
+   "today_ret": -5.705,
+   "score": 94.198
+  },
+  {
+   "symbol": "EMMVEE",
+   "sector": "Capital Goods",
+   "close": 280.3,
+   "today_ret": -6.379,
+   "score": 93.43
+  },
+  {
+   "symbol": "CPPLUS",
+   "sector": "Capital Goods",
+   "close": 4070.0,
+   "today_ret": -8.34,
+   "score": 92.491
+  },
+  {
+   "symbol": "QPOWER",
+   "sector": "Capital Goods",
+   "close": 1435.0,
+   "today_ret": -5.036,
+   "score": 90.102
+  },
+  {
+   "symbol": "TATATECH",
+   "sector": "Information Technology",
+   "close": 740.05,
+   "today_ret": -0.738,
+   "score": 89.761
+  },
+  {
+   "symbol": "IDBI",
+   "sector": "Financial Services",
+   "close": 83.07,
+   "today_ret": -8.098,
+   "score": 88.993
+  },
+  {
+   "symbol": "NETWEB",
+   "sector": "Information Technology",
+   "close": 4696.0,
+   "today_ret": -7.335,
+   "score": 87.116
+  },
+  {
+   "symbol": "ANANTRAJ",
+   "sector": "Realty",
+   "close": 520.0,
+   "today_ret": -6.835,
+   "score": 86.689
+  },
+  {
+   "symbol": "SKYGOLD",
+   "sector": "Consumer Durables",
+   "close": 1007.0,
+   "today_ret": 4.061,
+   "score": 84.727
+  },
+  {
+   "symbol": "RAIN",
+   "sector": "Chemicals",
+   "close": 224.9,
+   "today_ret": -5.138,
+   "score": 83.276
+  },
+  {
+   "symbol": "CHENNPETRO",
+   "sector": "Oil Gas & Consumable Fuels",
+   "close": 1439.0,
+   "today_ret": -6.927,
+   "score": 83.02
+  },
+  {
+   "symbol": "ICICIGI",
+   "sector": "Financial Services",
+   "close": 1691.5,
+   "today_ret": -1.255,
+   "score": 79.949
+  },
+  {
+   "symbol": "SAMMAANCAP",
+   "sector": "Financial Services",
+   "close": 135.4,
+   "today_ret": 2.027,
+   "score": 79.181
+  },
+  {
+   "symbol": "CARTRADE",
+   "sector": "Consumer Services",
+   "close": 2954.0,
+   "today_ret": -6.267,
+   "score": 79.181
+  },
+  {
+   "symbol": "SHILPAMED",
+   "sector": "Healthcare",
+   "close": 925.0,
+   "today_ret": -3.856,
+   "score": 78.072
+  },
+  {
+   "symbol": "AEGISLOG",
+   "sector": "Oil Gas & Consumable Fuels",
+   "close": 1407.9,
+   "today_ret": -5.453,
+   "score": 77.816
+  },
+  {
+   "symbol": "MAHABANK",
+   "sector": "Financial Services",
+   "close": 80.16,
+   "today_ret": -3.538,
+   "score": 75.597
+  },
+  {
+   "symbol": "SAILIFE",
+   "sector": "Healthcare",
+   "close": 1391.7,
+   "today_ret": -2.821,
+   "score": 74.659
+  },
+  {
+   "symbol": "NESTLEIND",
+   "sector": "Fast Moving Consumer Goods",
+   "close": 1275.8,
+   "today_ret": -7.765,
+   "score": 73.805
+  }
+ ]
 }

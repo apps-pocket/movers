@@ -576,6 +576,310 @@
     "up": 5.15,
     "down": 0.04
    }
+  },
+  "wide_rows": {
+   "RAIN": {
+    "gap": 1.77,
+    "oc": 1.57,
+    "cc": 3.37,
+    "range_pct": 3.83,
+    "up": 4.8,
+    "down": 0.9
+   },
+   "IOLCP": {
+    "gap": 0.0,
+    "oc": 2.98,
+    "cc": 2.98,
+    "range_pct": 5.96,
+    "up": 4.61,
+    "down": -1.36
+   },
+   "FINCABLES": {
+    "gap": -1.01,
+    "oc": 0.15,
+    "cc": -0.86,
+    "range_pct": 4.98,
+    "up": 2.56,
+    "down": -2.36
+   },
+   "DATAPATTNS": {
+    "gap": 0.05,
+    "oc": 0.62,
+    "cc": 0.67,
+    "range_pct": 2.46,
+    "up": 1.99,
+    "down": -0.47
+   },
+   "TDPOWERSYS": {
+    "gap": 1.52,
+    "oc": 5.94,
+    "cc": 7.55,
+    "range_pct": 8.44,
+    "up": 8.63,
+    "down": 0.06
+   },
+   "RRKABEL": {
+    "gap": 0.69,
+    "oc": -1.77,
+    "cc": -1.09,
+    "range_pct": 2.72,
+    "up": 1.3,
+    "down": -1.44
+   },
+   "SANSERA": {
+    "gap": 0.57,
+    "oc": -0.06,
+    "cc": 0.51,
+    "range_pct": 2.66,
+    "up": 0.93,
+    "down": -1.75
+   },
+   "NEULANDLAB": {
+    "gap": 0.01,
+    "oc": -0.59,
+    "cc": -0.58,
+    "range_pct": 2.81,
+    "up": 0.27,
+    "down": -2.54
+   },
+   "AEGISLOG": {
+    "gap": 0.92,
+    "oc": -1.04,
+    "cc": -0.13,
+    "range_pct": 3.84,
+    "up": 1.57,
+    "down": -2.31
+   },
+   "SAILIFE": {
+    "gap": 0.72,
+    "oc": 4.05,
+    "cc": 4.8,
+    "range_pct": 5.29,
+    "up": 5.72,
+    "down": 0.39
+   },
+   "ZEEL": {
+    "gap": 0.47,
+    "oc": 1.28,
+    "cc": 1.76,
+    "range_pct": 3.12,
+    "up": 3.14,
+    "down": 0.0
+   },
+   "EXIDEIND": {
+    "gap": 1.8,
+    "oc": -1.71,
+    "cc": 0.06,
+    "range_pct": 4.23,
+    "up": 4.06,
+    "down": -0.25
+   },
+   "BLUESTONE": {
+    "gap": 0.16,
+    "oc": 7.84,
+    "cc": 8.01,
+    "range_pct": 9.16,
+    "up": 8.28,
+    "down": -0.89
+   },
+   "VOLTAS": {
+    "gap": 0.83,
+    "oc": 2.15,
+    "cc": 2.99,
+    "range_pct": 3.17,
+    "up": 3.74,
+    "down": 0.55
+   },
+   "WOCKPHARMA": {
+    "gap": 1.3,
+    "oc": -1.36,
+    "cc": -0.07,
+    "range_pct": 2.69,
+    "up": 1.92,
+    "down": -0.81
+   },
+   "E2E": {
+    "gap": 2.77,
+    "oc": 2.16,
+    "cc": 4.99,
+    "range_pct": 2.64,
+    "up": 4.99,
+    "down": 2.28
+   },
+   "GLAND": {
+    "gap": 1.28,
+    "oc": -2.53,
+    "cc": -1.28,
+    "range_pct": 4.11,
+    "up": 2.06,
+    "down": -2.1
+   },
+   "GESHIP": {
+    "gap": 0.34,
+    "oc": 0.12,
+    "cc": 0.46,
+    "range_pct": 2.81,
+    "up": 1.66,
+    "down": -1.16
+   },
+   "AMBER": {
+    "gap": 0.87,
+    "oc": -1.42,
+    "cc": -0.56,
+    "range_pct": 4.84,
+    "up": 3.9,
+    "down": -0.98
+   },
+   "RVNL": {
+    "gap": 0.69,
+    "oc": 3.1,
+    "cc": 3.82,
+    "range_pct": 8.67,
+    "up": 9.23,
+    "down": 0.51
+   }
   }
- }
+ },
+ "wide": [
+  {
+   "symbol": "RAIN",
+   "sector": "Chemicals",
+   "close": 162.7,
+   "today_ret": -7.055,
+   "score": 96.98
+  },
+  {
+   "symbol": "IOLCP",
+   "sector": null,
+   "close": 183.7,
+   "today_ret": 9.773,
+   "score": 96.812
+  },
+  {
+   "symbol": "FINCABLES",
+   "sector": "Capital Goods",
+   "close": 1229.2,
+   "today_ret": -6.096,
+   "score": 94.128
+  },
+  {
+   "symbol": "DATAPATTNS",
+   "sector": "Capital Goods",
+   "close": 4025.0,
+   "today_ret": 8.666,
+   "score": 92.953
+  },
+  {
+   "symbol": "TDPOWERSYS",
+   "sector": "Capital Goods",
+   "close": 570.55,
+   "today_ret": -6.444,
+   "score": 91.862
+  },
+  {
+   "symbol": "RRKABEL",
+   "sector": "Capital Goods",
+   "close": 1958.9,
+   "today_ret": -7.398,
+   "score": 89.597
+  },
+  {
+   "symbol": "SANSERA",
+   "sector": "Automobile and Auto Components",
+   "close": 4650.0,
+   "today_ret": 5.339,
+   "score": 86.829
+  },
+  {
+   "symbol": "NEULANDLAB",
+   "sector": "Healthcare",
+   "close": 20320.0,
+   "today_ret": 2.44,
+   "score": 84.564
+  },
+  {
+   "symbol": "AEGISLOG",
+   "sector": "Oil Gas & Consumable Fuels",
+   "close": 1227.5,
+   "today_ret": 4.619,
+   "score": 84.312
+  },
+  {
+   "symbol": "SAILIFE",
+   "sector": "Healthcare",
+   "close": 1836.0,
+   "today_ret": 5.275,
+   "score": 82.55
+  },
+  {
+   "symbol": "ZEEL",
+   "sector": "Media Entertainment & Publication",
+   "close": 69.26,
+   "today_ret": 1.228,
+   "score": 80.369
+  },
+  {
+   "symbol": "EXIDEIND",
+   "sector": "Automobile and Auto Components",
+   "close": 384.95,
+   "today_ret": 5.077,
+   "score": 79.95
+  },
+  {
+   "symbol": "BLUESTONE",
+   "sector": "Consumer Durables",
+   "close": 741.5,
+   "today_ret": 3.844,
+   "score": 79.195
+  },
+  {
+   "symbol": "VOLTAS",
+   "sector": "Consumer Durables",
+   "close": 1090.1,
+   "today_ret": 3.18,
+   "score": 78.44
+  },
+  {
+   "symbol": "WOCKPHARMA",
+   "sector": "Healthcare",
+   "close": 2032.0,
+   "today_ret": 1.281,
+   "score": 77.097
+  },
+  {
+   "symbol": "E2E",
+   "sector": "Information Technology",
+   "close": 488.0,
+   "today_ret": -3.538,
+   "score": 75.336
+  },
+  {
+   "symbol": "GLAND",
+   "sector": "Healthcare",
+   "close": 3285.0,
+   "today_ret": 4.858,
+   "score": 74.916
+  },
+  {
+   "symbol": "GESHIP",
+   "sector": "Services",
+   "close": 1424.0,
+   "today_ret": -3.063,
+   "score": 74.161
+  },
+  {
+   "symbol": "AMBER",
+   "sector": "Consumer Durables",
+   "close": 6230.0,
+   "today_ret": -1.952,
+   "score": 73.993
+  },
+  {
+   "symbol": "RVNL",
+   "sector": "Construction",
+   "close": 201.7,
+   "today_ret": 3.841,
+   "score": 73.238
+  }
+ ]
 }

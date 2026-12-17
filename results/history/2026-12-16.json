@@ -412,5 +412,474 @@
    "score": 71.47
   }
  ],
- "outcomes": null
+ "outcomes": {
+  "next_date": "2026-12-17",
+  "ref": "pc",
+  "rows": {
+   "MAHABANK": {
+    "gap": -0.05,
+    "oc": -1.31,
+    "cc": -1.36,
+    "range_pct": 2.22,
+    "up": 0.53,
+    "down": -1.69
+   },
+   "PFOCUS": {
+    "gap": -0.97,
+    "oc": -1.1,
+    "cc": -2.06,
+    "range_pct": 2.53,
+    "up": 0.21,
+    "down": -2.3
+   },
+   "DATAPATTNS": {
+    "gap": -0.42,
+    "oc": 0.8,
+    "cc": 0.38,
+    "range_pct": 2.97,
+    "up": 1.94,
+    "down": -1.01
+   },
+   "PATANJALI": {
+    "gap": 3.0,
+    "oc": -7.91,
+    "cc": -5.15,
+    "range_pct": 11.97,
+    "up": 3.0,
+    "down": -9.33
+   },
+   "VAML": {
+    "gap": -0.14,
+    "oc": -4.96,
+    "cc": -5.1,
+    "range_pct": 6.47,
+    "up": 0.87,
+    "down": -5.59
+   },
+   "BANKINDIA": {
+    "gap": -0.03,
+    "oc": 0.96,
+    "cc": 0.93,
+    "range_pct": 2.87,
+    "up": 2.69,
+    "down": -0.18
+   },
+   "SWIGGY": {
+    "gap": 0.33,
+    "oc": -4.98,
+    "cc": -4.67,
+    "range_pct": 7.07,
+    "up": 0.41,
+    "down": -6.69
+   },
+   "WOCKPHARMA": {
+    "gap": -0.11,
+    "oc": -0.22,
+    "cc": -0.33,
+    "range_pct": 3.2,
+    "up": 1.18,
+    "down": -2.02
+   },
+   "POLICYBZR": {
+    "gap": 0.93,
+    "oc": -3.05,
+    "cc": -2.15,
+    "range_pct": 3.91,
+    "up": 1.3,
+    "down": -2.65
+   },
+   "TATAELXSI": {
+    "gap": -0.78,
+    "oc": 4.64,
+    "cc": 3.82,
+    "range_pct": 6.61,
+    "up": 5.78,
+    "down": -0.78
+   },
+   "FORCEMOT": {
+    "gap": -0.02,
+    "oc": -1.74,
+    "cc": -1.76,
+    "range_pct": 4.04,
+    "up": 1.35,
+    "down": -2.69
+   },
+   "APARINDS": {
+    "gap": 0.55,
+    "oc": 5.03,
+    "cc": 5.61,
+    "range_pct": 6.45,
+    "up": 6.92,
+    "down": 0.44
+   },
+   "MOTHERSON": {
+    "gap": 0.0,
+    "oc": 0.37,
+    "cc": 0.37,
+    "range_pct": 2.75,
+    "up": 2.44,
+    "down": -0.31
+   },
+   "AEGISLOG": {
+    "gap": 0.0,
+    "oc": 3.17,
+    "cc": 3.17,
+    "range_pct": 4.4,
+    "up": 3.72,
+    "down": -0.68
+   },
+   "LAURUSLABS": {
+    "gap": 0.3,
+    "oc": 2.81,
+    "cc": 3.12,
+    "range_pct": 3.17,
+    "up": 3.23,
+    "down": 0.05
+   },
+   "PVRINOX": {
+    "gap": -0.11,
+    "oc": 1.16,
+    "cc": 1.05,
+    "range_pct": 4.43,
+    "up": 1.77,
+    "down": -2.65
+   },
+   "HCLTECH": {
+    "gap": -1.09,
+    "oc": -0.86,
+    "cc": -1.95,
+    "range_pct": 2.13,
+    "up": 0.1,
+    "down": -2.01
+   },
+   "RADICO": {
+    "gap": 0.0,
+    "oc": 0.62,
+    "cc": 0.62,
+    "range_pct": 2.11,
+    "up": 1.21,
+    "down": -0.9
+   },
+   "APLAPOLLO": {
+    "gap": -0.3,
+    "oc": 5.36,
+    "cc": 5.05,
+    "range_pct": 5.7,
+    "up": 5.36,
+    "down": -0.32
+   },
+   "ATHERENERG": {
+    "gap": 0.65,
+    "oc": 5.41,
+    "cc": 6.09,
+    "range_pct": 6.93,
+    "up": 6.09,
+    "down": -0.88
+   }
+  },
+  "wide_rows": {
+   "MAHABANK": {
+    "gap": -0.05,
+    "oc": -1.31,
+    "cc": -1.36,
+    "range_pct": 2.22,
+    "up": 0.53,
+    "down": -1.69
+   },
+   "KIRLOSENG": {
+    "gap": -0.5,
+    "oc": -1.2,
+    "cc": -1.69,
+    "range_pct": 2.87,
+    "up": -0.5,
+    "down": -3.36
+   },
+   "PFOCUS": {
+    "gap": -0.97,
+    "oc": -1.1,
+    "cc": -2.06,
+    "range_pct": 2.53,
+    "up": 0.21,
+    "down": -2.3
+   },
+   "PARAS": {
+    "gap": 0.25,
+    "oc": -0.39,
+    "cc": -0.15,
+    "range_pct": 4.57,
+    "up": 3.02,
+    "down": -1.56
+   },
+   "PTCIL": {
+    "gap": 0.02,
+    "oc": 0.75,
+    "cc": 0.77,
+    "range_pct": 1.78,
+    "up": 1.8,
+    "down": 0.02
+   },
+   "DATAPATTNS": {
+    "gap": -0.42,
+    "oc": 0.8,
+    "cc": 0.38,
+    "range_pct": 2.97,
+    "up": 1.94,
+    "down": -1.01
+   },
+   "UJJIVANSFB": {
+    "gap": -0.31,
+    "oc": 2.14,
+    "cc": 1.82,
+    "range_pct": 4.61,
+    "up": 2.33,
+    "down": -2.27
+   },
+   "PATANJALI": {
+    "gap": 3.0,
+    "oc": -7.91,
+    "cc": -5.15,
+    "range_pct": 11.97,
+    "up": 3.0,
+    "down": -9.33
+   },
+   "STYLEBAAZA": {
+    "gap": 0.42,
+    "oc": -4.98,
+    "cc": -4.58,
+    "range_pct": 8.53,
+    "up": 1.47,
+    "down": -7.09
+   },
+   "SANSERA": {
+    "gap": -0.67,
+    "oc": 0.26,
+    "cc": -0.41,
+    "range_pct": 2.55,
+    "up": 0.65,
+    "down": -1.88
+   },
+   "PIIND": {
+    "gap": 0.5,
+    "oc": 1.25,
+    "cc": 1.75,
+    "range_pct": 2.74,
+    "up": 2.79,
+    "down": 0.04
+   },
+   "SWIGGY": {
+    "gap": 0.33,
+    "oc": -4.98,
+    "cc": -4.67,
+    "range_pct": 7.07,
+    "up": 0.41,
+    "down": -6.69
+   },
+   "WOCKPHARMA": {
+    "gap": -0.11,
+    "oc": -0.22,
+    "cc": -0.33,
+    "range_pct": 3.2,
+    "up": 1.18,
+    "down": -2.02
+   },
+   "BANKINDIA": {
+    "gap": -0.03,
+    "oc": 0.96,
+    "cc": 0.93,
+    "range_pct": 2.87,
+    "up": 2.69,
+    "down": -0.18
+   },
+   "RAIN": {
+    "gap": 1.03,
+    "oc": 1.37,
+    "cc": 2.42,
+    "range_pct": 3.49,
+    "up": 4.35,
+    "down": 0.82
+   },
+   "CARTRADE": {
+    "gap": -0.47,
+    "oc": -3.33,
+    "cc": -3.78,
+    "range_pct": 4.47,
+    "up": 0.06,
+    "down": -4.39
+   },
+   "POLICYBZR": {
+    "gap": 0.93,
+    "oc": -3.05,
+    "cc": -2.15,
+    "range_pct": 3.91,
+    "up": 1.3,
+    "down": -2.65
+   },
+   "TATAELXSI": {
+    "gap": -0.78,
+    "oc": 4.64,
+    "cc": 3.82,
+    "range_pct": 6.61,
+    "up": 5.78,
+    "down": -0.78
+   },
+   "CROMPTON": {
+    "gap": 0.2,
+    "oc": 2.44,
+    "cc": 2.64,
+    "range_pct": 6.24,
+    "up": 3.61,
+    "down": -2.64
+   },
+   "AARTIPHARM": {
+    "gap": 0.13,
+    "oc": 4.58,
+    "cc": 4.72,
+    "range_pct": 5.38,
+    "up": 5.06,
+    "down": -0.32
+   }
+  }
+ },
+ "wide": [
+  {
+   "symbol": "MAHABANK",
+   "sector": "Financial Services",
+   "close": 94.85,
+   "today_ret": -9.026,
+   "score": 96.587
+  },
+  {
+   "symbol": "KIRLOSENG",
+   "sector": "Capital Goods",
+   "close": 1674.0,
+   "today_ret": 7.819,
+   "score": 94.881
+  },
+  {
+   "symbol": "PFOCUS",
+   "sector": "Media Entertainment & Publication",
+   "close": 243.74,
+   "today_ret": 1.108,
+   "score": 92.321
+  },
+  {
+   "symbol": "PARAS",
+   "sector": "Capital Goods",
+   "close": 1518.0,
+   "today_ret": 5.212,
+   "score": 92.235
+  },
+  {
+   "symbol": "PTCIL",
+   "sector": "Capital Goods",
+   "close": 25300.0,
+   "today_ret": 1.709,
+   "score": 90.444
+  },
+  {
+   "symbol": "DATAPATTNS",
+   "sector": "Capital Goods",
+   "close": 5049.0,
+   "today_ret": 8.698,
+   "score": 89.59
+  },
+  {
+   "symbol": "UJJIVANSFB",
+   "sector": "Financial Services",
+   "close": 51.16,
+   "today_ret": -2.086,
+   "score": 88.993
+  },
+  {
+   "symbol": "PATANJALI",
+   "sector": "Fast Moving Consumer Goods",
+   "close": 330.0,
+   "today_ret": 0.152,
+   "score": 88.396
+  },
+  {
+   "symbol": "STYLEBAAZA",
+   "sector": null,
+   "close": 717.0,
+   "today_ret": 3.136,
+   "score": 87.713
+  },
+  {
+   "symbol": "SANSERA",
+   "sector": "Automobile and Auto Components",
+   "close": 5290.0,
+   "today_ret": -2.274,
+   "score": 86.945
+  },
+  {
+   "symbol": "PIIND",
+   "sector": "Chemicals",
+   "close": 1312.0,
+   "today_ret": -3.784,
+   "score": 86.433
+  },
+  {
+   "symbol": "SWIGGY",
+   "sector": "Consumer Services",
+   "close": 219.28,
+   "today_ret": 1.509,
+   "score": 86.092
+  },
+  {
+   "symbol": "WOCKPHARMA",
+   "sector": "Healthcare",
+   "close": 2254.6,
+   "today_ret": -3.617,
+   "score": 86.007
+  },
+  {
+   "symbol": "BANKINDIA",
+   "sector": "Financial Services",
+   "close": 163.3,
+   "today_ret": -6.359,
+   "score": 85.495
+  },
+  {
+   "symbol": "RAIN",
+   "sector": "Chemicals",
+   "close": 144.68,
+   "today_ret": -2.507,
+   "score": 85.41
+  },
+  {
+   "symbol": "CARTRADE",
+   "sector": "Consumer Services",
+   "close": 2625.0,
+   "today_ret": 2.836,
+   "score": 85.068
+  },
+  {
+   "symbol": "POLICYBZR",
+   "sector": "Financial Services",
+   "close": 1232.5,
+   "today_ret": 2.163,
+   "score": 83.532
+  },
+  {
+   "symbol": "TATAELXSI",
+   "sector": "Information Technology",
+   "close": 3658.6,
+   "today_ret": -3.207,
+   "score": 81.399
+  },
+  {
+   "symbol": "CROMPTON",
+   "sector": "Consumer Durables",
+   "close": 204.6,
+   "today_ret": -3.134,
+   "score": 81.143
+  },
+  {
+   "symbol": "AARTIPHARM",
+   "sector": "Healthcare",
+   "close": 1140.0,
+   "today_ret": -3.903,
+   "score": 79.693
+  }
+ ]
 }

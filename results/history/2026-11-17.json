@@ -576,6 +576,310 @@
     "up": 2.63,
     "down": -0.53
    }
+  },
+  "wide_rows": {
+   "KAYNES": {
+    "gap": 0.29,
+    "oc": 0.54,
+    "cc": 0.84,
+    "range_pct": 2.84,
+    "up": 2.85,
+    "down": 0.0
+   },
+   "URBANCO": {
+    "gap": 0.04,
+    "oc": 6.68,
+    "cc": 6.73,
+    "range_pct": 8.6,
+    "up": 7.59,
+    "down": -1.01
+   },
+   "WELSPUNLIV": {
+    "gap": -0.67,
+    "oc": -2.6,
+    "cc": -3.25,
+    "range_pct": 3.99,
+    "up": -0.64,
+    "down": -4.6
+   },
+   "RAYMOND": {
+    "gap": 0.0,
+    "oc": -0.49,
+    "cc": -0.49,
+    "range_pct": 3.09,
+    "up": 0.0,
+    "down": -3.09
+   },
+   "PFOCUS": {
+    "gap": 0.95,
+    "oc": -3.57,
+    "cc": -2.65,
+    "range_pct": 5.29,
+    "up": 1.94,
+    "down": -3.41
+   },
+   "IIFL": {
+    "gap": 2.29,
+    "oc": 2.0,
+    "cc": 4.34,
+    "range_pct": 4.87,
+    "up": 7.17,
+    "down": 2.18
+   },
+   "AVALON": {
+    "gap": 0.0,
+    "oc": -2.23,
+    "cc": -2.23,
+    "range_pct": 4.07,
+    "up": 1.57,
+    "down": -2.5
+   },
+   "SHADOWFAX": {
+    "gap": 0.05,
+    "oc": 1.81,
+    "cc": 1.86,
+    "range_pct": 3.67,
+    "up": 3.4,
+    "down": -0.27
+   },
+   "MOTILALOFS": {
+    "gap": -0.42,
+    "oc": -0.49,
+    "cc": -0.91,
+    "range_pct": 4.57,
+    "up": 1.96,
+    "down": -2.6
+   },
+   "EXIDEIND": {
+    "gap": -0.04,
+    "oc": 2.29,
+    "cc": 2.25,
+    "range_pct": 3.47,
+    "up": 2.83,
+    "down": -0.64
+   },
+   "LAURUSLABS": {
+    "gap": 0.3,
+    "oc": -0.96,
+    "cc": -0.66,
+    "range_pct": 1.94,
+    "up": 1.05,
+    "down": -0.9
+   },
+   "KALYANKJIL": {
+    "gap": 0.0,
+    "oc": -4.8,
+    "cc": -4.8,
+    "range_pct": 6.09,
+    "up": 0.68,
+    "down": -5.41
+   },
+   "WELCORP": {
+    "gap": 0.03,
+    "oc": -1.39,
+    "cc": -1.36,
+    "range_pct": 2.37,
+    "up": 0.47,
+    "down": -1.89
+   },
+   "ANGELONE": {
+    "gap": 0.99,
+    "oc": -4.23,
+    "cc": -3.29,
+    "range_pct": 8.1,
+    "up": 3.43,
+    "down": -4.75
+   },
+   "KFINTECH": {
+    "gap": -0.22,
+    "oc": -3.13,
+    "cc": -3.34,
+    "range_pct": 3.84,
+    "up": 0.0,
+    "down": -3.83
+   },
+   "KEI": {
+    "gap": -0.71,
+    "oc": -2.58,
+    "cc": -3.27,
+    "range_pct": 3.26,
+    "up": -0.34,
+    "down": -3.57
+   },
+   "BLUESTARCO": {
+    "gap": -0.19,
+    "oc": 1.05,
+    "cc": 0.86,
+    "range_pct": 2.18,
+    "up": 1.31,
+    "down": -0.87
+   },
+   "SAILIFE": {
+    "gap": 0.0,
+    "oc": 2.11,
+    "cc": 2.11,
+    "range_pct": 3.93,
+    "up": 3.87,
+    "down": -0.06
+   },
+   "SANSERA": {
+    "gap": -0.32,
+    "oc": -3.54,
+    "cc": -3.85,
+    "range_pct": 4.91,
+    "up": 0.74,
+    "down": -4.15
+   },
+   "E2E": {
+    "gap": 1.83,
+    "oc": 2.33,
+    "cc": 4.2,
+    "range_pct": 5.79,
+    "up": 4.99,
+    "down": -0.9
+   }
   }
- }
+ },
+ "wide": [
+  {
+   "symbol": "KAYNES",
+   "sector": "Capital Goods",
+   "close": 2858.0,
+   "today_ret": -4.094,
+   "score": 91.023
+  },
+  {
+   "symbol": "URBANCO",
+   "sector": "Consumer Services",
+   "close": 162.31,
+   "today_ret": -5.469,
+   "score": 90.688
+  },
+  {
+   "symbol": "WELSPUNLIV",
+   "sector": "Textiles",
+   "close": 266.0,
+   "today_ret": 8.073,
+   "score": 89.597
+  },
+  {
+   "symbol": "RAYMOND",
+   "sector": null,
+   "close": 1224.9,
+   "today_ret": 3.297,
+   "score": 88.591
+  },
+  {
+   "symbol": "PFOCUS",
+   "sector": "Media Entertainment & Publication",
+   "close": 280.0,
+   "today_ret": 4.634,
+   "score": 88.507
+  },
+  {
+   "symbol": "IIFL",
+   "sector": "Financial Services",
+   "close": 635.0,
+   "today_ret": -2.66,
+   "score": 88.423
+  },
+  {
+   "symbol": "AVALON",
+   "sector": "Capital Goods",
+   "close": 1826.0,
+   "today_ret": -2.883,
+   "score": 88.339
+  },
+  {
+   "symbol": "SHADOWFAX",
+   "sector": "Services",
+   "close": 293.0,
+   "today_ret": 1.104,
+   "score": 85.906
+  },
+  {
+   "symbol": "MOTILALOFS",
+   "sector": "Financial Services",
+   "close": 1240.25,
+   "today_ret": 1.91,
+   "score": 85.151
+  },
+  {
+   "symbol": "EXIDEIND",
+   "sector": "Automobile and Auto Components",
+   "close": 380.0,
+   "today_ret": 3.967,
+   "score": 84.228
+  },
+  {
+   "symbol": "LAURUSLABS",
+   "sector": "Healthcare",
+   "close": 2338.0,
+   "today_ret": 5.315,
+   "score": 83.305
+  },
+  {
+   "symbol": "KALYANKJIL",
+   "sector": "Consumer Durables",
+   "close": 682.75,
+   "today_ret": -3.587,
+   "score": 82.718
+  },
+  {
+   "symbol": "WELCORP",
+   "sector": "Capital Goods",
+   "close": 2279.9,
+   "today_ret": 3.13,
+   "score": 81.544
+  },
+  {
+   "symbol": "ANGELONE",
+   "sector": "Financial Services",
+   "close": 349.8,
+   "today_ret": 0.474,
+   "score": 80.872
+  },
+  {
+   "symbol": "KFINTECH",
+   "sector": "Financial Services",
+   "close": 965.0,
+   "today_ret": 2.846,
+   "score": 79.866
+  },
+  {
+   "symbol": "KEI",
+   "sector": "Capital Goods",
+   "close": 3851.0,
+   "today_ret": -4.204,
+   "score": 79.027
+  },
+  {
+   "symbol": "BLUESTARCO",
+   "sector": "Consumer Durables",
+   "close": 1608.0,
+   "today_ret": -0.985,
+   "score": 78.607
+  },
+  {
+   "symbol": "SAILIFE",
+   "sector": "Healthcare",
+   "close": 1750.0,
+   "today_ret": -2.789,
+   "score": 77.685
+  },
+  {
+   "symbol": "SANSERA",
+   "sector": "Automobile and Auto Components",
+   "close": 4614.5,
+   "today_ret": -3.13,
+   "score": 76.258
+  },
+  {
+   "symbol": "E2E",
+   "sector": "Information Technology",
+   "close": 506.5,
+   "today_ret": -4.802,
+   "score": 76.174
+  }
+ ]
 }

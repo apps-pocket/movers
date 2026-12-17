@@ -576,6 +576,310 @@
     "up": 2.29,
     "down": -0.06
    }
+  },
+  "wide_rows": {
+   "SYRMA": {
+    "gap": 0.49,
+    "oc": -1.87,
+    "cc": -1.39,
+    "range_pct": 3.63,
+    "up": 0.97,
+    "down": -2.68
+   },
+   "WELSPUNLIV": {
+    "gap": 1.1,
+    "oc": 2.57,
+    "cc": 3.7,
+    "range_pct": 8.45,
+    "up": 6.09,
+    "down": -2.46
+   },
+   "INOXWIND": {
+    "gap": 0.4,
+    "oc": -1.0,
+    "cc": -0.6,
+    "range_pct": 3.67,
+    "up": 2.38,
+    "down": -1.3
+   },
+   "ENGINERSIN": {
+    "gap": -1.05,
+    "oc": 0.99,
+    "cc": -0.07,
+    "range_pct": 5.55,
+    "up": 2.09,
+    "down": -3.4
+   },
+   "ZEEL": {
+    "gap": 1.01,
+    "oc": -0.96,
+    "cc": 0.03,
+    "range_pct": 3.28,
+    "up": 2.22,
+    "down": -1.09
+   },
+   "POLICYBZR": {
+    "gap": 0.43,
+    "oc": -0.75,
+    "cc": -0.32,
+    "range_pct": 4.29,
+    "up": 2.7,
+    "down": -1.61
+   },
+   "RATNAVEER": {
+    "gap": 0.74,
+    "oc": -0.79,
+    "cc": -0.05,
+    "range_pct": 5.09,
+    "up": 2.25,
+    "down": -2.87
+   },
+   "RRKABEL": {
+    "gap": 0.75,
+    "oc": 1.52,
+    "cc": 2.28,
+    "range_pct": 5.28,
+    "up": 3.31,
+    "down": -2.01
+   },
+   "CPPLUS": {
+    "gap": 1.67,
+    "oc": -0.61,
+    "cc": 1.06,
+    "range_pct": 2.73,
+    "up": 1.99,
+    "down": -0.78
+   },
+   "AEGISLOG": {
+    "gap": 2.17,
+    "oc": 3.79,
+    "cc": 6.04,
+    "range_pct": 15.12,
+    "up": 14.0,
+    "down": -1.45
+   },
+   "POONAWALLA": {
+    "gap": -1.41,
+    "oc": -0.82,
+    "cc": -2.23,
+    "range_pct": 6.27,
+    "up": 1.91,
+    "down": -4.26
+   },
+   "REDINGTON": {
+    "gap": 0.47,
+    "oc": 1.66,
+    "cc": 2.13,
+    "range_pct": 5.38,
+    "up": 2.36,
+    "down": -3.04
+   },
+   "SHANTIGOLD": {
+    "gap": 2.41,
+    "oc": -4.13,
+    "cc": -1.82,
+    "range_pct": 8.63,
+    "up": 5.36,
+    "down": -3.49
+   },
+   "NAM-INDIA": {
+    "gap": 0.44,
+    "oc": 2.29,
+    "cc": 2.74,
+    "range_pct": 3.43,
+    "up": 3.83,
+    "down": 0.39
+   },
+   "PIRAMALFIN": {
+    "gap": 0.55,
+    "oc": -0.97,
+    "cc": -0.42,
+    "range_pct": 2.51,
+    "up": 1.31,
+    "down": -1.22
+   },
+   "IOLCP": {
+    "gap": 0.98,
+    "oc": -4.79,
+    "cc": -3.86,
+    "range_pct": 5.33,
+    "up": 0.98,
+    "down": -4.41
+   },
+   "AMBER": {
+    "gap": 0.27,
+    "oc": 0.33,
+    "cc": 0.6,
+    "range_pct": 1.84,
+    "up": 1.64,
+    "down": -0.21
+   },
+   "UPL": {
+    "gap": -0.02,
+    "oc": 0.36,
+    "cc": 0.34,
+    "range_pct": 3.59,
+    "up": 2.31,
+    "down": -1.29
+   },
+   "DIXON": {
+    "gap": 0.19,
+    "oc": -0.58,
+    "cc": -0.4,
+    "range_pct": 4.12,
+    "up": 1.45,
+    "down": -2.67
+   },
+   "TEJASNET": {
+    "gap": 0.36,
+    "oc": -1.54,
+    "cc": -1.19,
+    "range_pct": 3.68,
+    "up": 1.45,
+    "down": -2.24
+   }
   }
- }
+ },
+ "wide": [
+  {
+   "symbol": "SYRMA",
+   "sector": "Capital Goods",
+   "close": 1512.0,
+   "today_ret": -6.971,
+   "score": 92.698
+  },
+  {
+   "symbol": "WELSPUNLIV",
+   "sector": "Textiles",
+   "close": 240.7,
+   "today_ret": 9.869,
+   "score": 92.526
+  },
+  {
+   "symbol": "INOXWIND",
+   "sector": "Capital Goods",
+   "close": 59.78,
+   "today_ret": 8.297,
+   "score": 92.182
+  },
+  {
+   "symbol": "ENGINERSIN",
+   "sector": "Construction",
+   "close": 288.0,
+   "today_ret": 14.354,
+   "score": 91.581
+  },
+  {
+   "symbol": "ZEEL",
+   "sector": "Media Entertainment & Publication",
+   "close": 61.42,
+   "today_ret": -7.5,
+   "score": 91.581
+  },
+  {
+   "symbol": "POLICYBZR",
+   "sector": "Financial Services",
+   "close": 931.0,
+   "today_ret": -6.909,
+   "score": 90.464
+  },
+  {
+   "symbol": "RATNAVEER",
+   "sector": null,
+   "close": 347.023,
+   "today_ret": 4.927,
+   "score": 89.347
+  },
+  {
+   "symbol": "RRKABEL",
+   "sector": "Capital Goods",
+   "close": 1975.1,
+   "today_ret": -3.921,
+   "score": 88.66
+  },
+  {
+   "symbol": "CPPLUS",
+   "sector": "Capital Goods",
+   "close": 3846.0,
+   "today_ret": 0.905,
+   "score": 88.23
+  },
+  {
+   "symbol": "AEGISLOG",
+   "sector": "Oil Gas & Consumable Fuels",
+   "close": 1104.0,
+   "today_ret": 0.666,
+   "score": 83.935
+  },
+  {
+   "symbol": "POONAWALLA",
+   "sector": "Financial Services",
+   "close": 467.0,
+   "today_ret": 1.148,
+   "score": 83.677
+  },
+  {
+   "symbol": "REDINGTON",
+   "sector": "Services",
+   "close": 331.25,
+   "today_ret": 1.315,
+   "score": 82.216
+  },
+  {
+   "symbol": "SHANTIGOLD",
+   "sector": null,
+   "close": 302.5,
+   "today_ret": 2.438,
+   "score": 82.131
+  },
+  {
+   "symbol": "NAM-INDIA",
+   "sector": "Financial Services",
+   "close": 957.75,
+   "today_ret": 5.829,
+   "score": 80.326
+  },
+  {
+   "symbol": "PIRAMALFIN",
+   "sector": "Financial Services",
+   "close": 1920.3,
+   "today_ret": 5.685,
+   "score": 80.326
+  },
+  {
+   "symbol": "IOLCP",
+   "sector": null,
+   "close": 163.268,
+   "today_ret": 1.21,
+   "score": 79.983
+  },
+  {
+   "symbol": "AMBER",
+   "sector": "Consumer Durables",
+   "close": 6223.0,
+   "today_ret": 6.104,
+   "score": 79.124
+  },
+  {
+   "symbol": "UPL",
+   "sector": "Chemicals",
+   "close": 516.1,
+   "today_ret": 0.536,
+   "score": 79.124
+  },
+  {
+   "symbol": "DIXON",
+   "sector": "Consumer Durables",
+   "close": 12319.0,
+   "today_ret": 11.991,
+   "score": 78.436
+  },
+  {
+   "symbol": "TEJASNET",
+   "sector": "Telecommunication",
+   "close": 420.0,
+   "today_ret": 4.231,
+   "score": 77.835
+  }
+ ]
 }

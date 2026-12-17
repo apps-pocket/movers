@@ -576,6 +576,310 @@
     "up": 6.26,
     "down": 2.49
    }
+  },
+  "wide_rows": {
+   "REDINGTON": {
+    "gap": 2.25,
+    "oc": -5.0,
+    "cc": -2.86,
+    "range_pct": 7.19,
+    "up": 3.33,
+    "down": -4.02
+   },
+   "ZEEL": {
+    "gap": 0.93,
+    "oc": -1.9,
+    "cc": -0.99,
+    "range_pct": 3.2,
+    "up": 1.94,
+    "down": -1.28
+   },
+   "AEGISLOG": {
+    "gap": 1.64,
+    "oc": -4.98,
+    "cc": -3.42,
+    "range_pct": 5.78,
+    "up": 1.8,
+    "down": -4.07
+   },
+   "APOLLO": {
+    "gap": 1.13,
+    "oc": -1.7,
+    "cc": -0.6,
+    "range_pct": 4.03,
+    "up": 2.45,
+    "down": -1.63
+   },
+   "MARKSANS": {
+    "gap": 1.77,
+    "oc": 1.79,
+    "cc": 3.6,
+    "range_pct": 5.18,
+    "up": 4.84,
+    "down": -0.43
+   },
+   "WELSPUNLIV": {
+    "gap": 0.4,
+    "oc": -5.09,
+    "cc": -4.71,
+    "range_pct": 5.55,
+    "up": 0.54,
+    "down": -5.03
+   },
+   "AEROFLEX": {
+    "gap": 3.06,
+    "oc": -7.45,
+    "cc": -4.62,
+    "range_pct": 8.31,
+    "up": 3.13,
+    "down": -5.43
+   },
+   "FCL": {
+    "gap": 1.87,
+    "oc": -1.05,
+    "cc": 0.8,
+    "range_pct": 4.13,
+    "up": 3.28,
+    "down": -0.94
+   },
+   "TFCILTD": {
+    "gap": 0.69,
+    "oc": -1.05,
+    "cc": -0.37,
+    "range_pct": 1.54,
+    "up": 0.69,
+    "down": -0.86
+   },
+   "SHANTIGOLD": {
+    "gap": 3.52,
+    "oc": -2.13,
+    "cc": 1.32,
+    "range_pct": 5.64,
+    "up": 6.46,
+    "down": 0.62
+   },
+   "NEULANDLAB": {
+    "gap": 0.76,
+    "oc": 0.38,
+    "cc": 1.14,
+    "range_pct": 3.97,
+    "up": 1.37,
+    "down": -2.63
+   },
+   "GRAPHITE": {
+    "gap": 1.83,
+    "oc": -2.41,
+    "cc": -0.63,
+    "range_pct": 3.46,
+    "up": 2.66,
+    "down": -0.86
+   },
+   "INOXWIND": {
+    "gap": 2.27,
+    "oc": 1.17,
+    "cc": 3.46,
+    "range_pct": 2.85,
+    "up": 4.49,
+    "down": 1.57
+   },
+   "HSCL": {
+    "gap": 1.89,
+    "oc": -0.73,
+    "cc": 1.15,
+    "range_pct": 1.74,
+    "up": 2.48,
+    "down": 0.71
+   },
+   "BALRAMCHIN": {
+    "gap": 1.0,
+    "oc": -0.59,
+    "cc": 0.41,
+    "range_pct": 3.73,
+    "up": 2.63,
+    "down": -1.14
+   },
+   "EXIDEIND": {
+    "gap": 2.33,
+    "oc": -4.5,
+    "cc": -2.27,
+    "range_pct": 4.85,
+    "up": 2.38,
+    "down": -2.59
+   },
+   "POLICYBZR": {
+    "gap": 1.24,
+    "oc": -0.51,
+    "cc": 0.73,
+    "range_pct": 2.15,
+    "up": 1.45,
+    "down": -0.73
+   },
+   "KFINTECH": {
+    "gap": 2.03,
+    "oc": 1.25,
+    "cc": 3.3,
+    "range_pct": 2.13,
+    "up": 3.87,
+    "down": 1.69
+   },
+   "IIFL": {
+    "gap": 3.77,
+    "oc": 0.33,
+    "cc": 4.12,
+    "range_pct": 4.63,
+    "up": 5.69,
+    "down": 0.88
+   },
+   "LODHA": {
+    "gap": 1.16,
+    "oc": 3.59,
+    "cc": 4.8,
+    "range_pct": 4.71,
+    "up": 5.27,
+    "down": 0.5
+   }
   }
- }
+ },
+ "wide": [
+  {
+   "symbol": "REDINGTON",
+   "sector": "Services",
+   "close": 367.0,
+   "today_ret": 9.471,
+   "score": 94.764
+  },
+  {
+   "symbol": "ZEEL",
+   "sector": "Media Entertainment & Publication",
+   "close": 68.21,
+   "today_ret": 10.605,
+   "score": 93.919
+  },
+  {
+   "symbol": "AEGISLOG",
+   "sector": "Oil Gas & Consumable Fuels",
+   "close": 1247.0,
+   "today_ret": 5.938,
+   "score": 93.666
+  },
+  {
+   "symbol": "APOLLO",
+   "sector": "Capital Goods",
+   "close": 435.5,
+   "today_ret": 8.549,
+   "score": 89.358
+  },
+  {
+   "symbol": "MARKSANS",
+   "sector": "Healthcare",
+   "close": 301.0,
+   "today_ret": -4.535,
+   "score": 86.993
+  },
+  {
+   "symbol": "WELSPUNLIV",
+   "sector": "Textiles",
+   "close": 264.15,
+   "today_ret": 4.37,
+   "score": 86.655
+  },
+  {
+   "symbol": "AEROFLEX",
+   "sector": "Capital Goods",
+   "close": 568.45,
+   "today_ret": 10.895,
+   "score": 85.135
+  },
+  {
+   "symbol": "FCL",
+   "sector": null,
+   "close": 53.57,
+   "today_ret": 8.993,
+   "score": 85.135
+  },
+  {
+   "symbol": "TFCILTD",
+   "sector": null,
+   "close": 160.84,
+   "today_ret": -0.649,
+   "score": 84.628
+  },
+  {
+   "symbol": "SHANTIGOLD",
+   "sector": null,
+   "close": 273.05,
+   "today_ret": -8.11,
+   "score": 83.784
+  },
+  {
+   "symbol": "NEULANDLAB",
+   "sector": "Healthcare",
+   "close": 19620.0,
+   "today_ret": 1.009,
+   "score": 83.53
+  },
+  {
+   "symbol": "GRAPHITE",
+   "sector": "Capital Goods",
+   "close": 741.0,
+   "today_ret": -1.24,
+   "score": 82.01
+  },
+  {
+   "symbol": "INOXWIND",
+   "sector": "Capital Goods",
+   "close": 63.5,
+   "today_ret": 6.866,
+   "score": 81.334
+  },
+  {
+   "symbol": "HSCL",
+   "sector": "Chemicals",
+   "close": 564.0,
+   "today_ret": 6.616,
+   "score": 80.997
+  },
+  {
+   "symbol": "BALRAMCHIN",
+   "sector": "Fast Moving Consumer Goods",
+   "close": 673.0,
+   "today_ret": 2.779,
+   "score": 80.828
+  },
+  {
+   "symbol": "EXIDEIND",
+   "sector": "Automobile and Auto Components",
+   "close": 368.5,
+   "today_ret": 6.426,
+   "score": 80.405
+  },
+  {
+   "symbol": "POLICYBZR",
+   "sector": "Financial Services",
+   "close": 965.0,
+   "today_ret": 3.987,
+   "score": 79.73
+  },
+  {
+   "symbol": "KFINTECH",
+   "sector": "Financial Services",
+   "close": 896.8,
+   "today_ret": 4.085,
+   "score": 78.041
+  },
+  {
+   "symbol": "IIFL",
+   "sector": "Financial Services",
+   "close": 582.05,
+   "today_ret": 7.479,
+   "score": 77.618
+  },
+  {
+   "symbol": "LODHA",
+   "sector": "Realty",
+   "close": 1122.0,
+   "today_ret": 5.769,
+   "score": 77.196
+  }
+ ]
 }

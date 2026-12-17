@@ -576,6 +576,310 @@
     "up": -0.18,
     "down": -6.32
    }
+  },
+  "wide_rows": {
+   "SHILPAMED": {
+    "gap": 0.0,
+    "oc": 1.75,
+    "cc": 1.75,
+    "range_pct": 5.13,
+    "up": 2.58,
+    "down": -2.56
+   },
+   "FINCABLES": {
+    "gap": 0.89,
+    "oc": -4.78,
+    "cc": -3.94,
+    "range_pct": 8.47,
+    "up": 0.89,
+    "down": -7.66
+   },
+   "CHENNPETRO": {
+    "gap": 0.57,
+    "oc": 0.75,
+    "cc": 1.33,
+    "range_pct": 7.31,
+    "up": 5.24,
+    "down": -2.11
+   },
+   "PIRAMALFIN": {
+    "gap": 0.15,
+    "oc": -4.8,
+    "cc": -4.66,
+    "range_pct": 5.58,
+    "up": 0.92,
+    "down": -4.66
+   },
+   "SWIGGY": {
+    "gap": -3.05,
+    "oc": -14.13,
+    "cc": -16.75,
+    "range_pct": 15.15,
+    "up": -2.55,
+    "down": -17.24
+   },
+   "KEI": {
+    "gap": 0.81,
+    "oc": -4.59,
+    "cc": -3.82,
+    "range_pct": 6.46,
+    "up": 1.17,
+    "down": -5.34
+   },
+   "M&MFIN": {
+    "gap": 0.14,
+    "oc": -3.99,
+    "cc": -3.86,
+    "range_pct": 6.18,
+    "up": 0.7,
+    "down": -5.49
+   },
+   "HSCL": {
+    "gap": -0.55,
+    "oc": -5.01,
+    "cc": -5.54,
+    "range_pct": 6.07,
+    "up": -0.26,
+    "down": -6.29
+   },
+   "NAM-INDIA": {
+    "gap": -0.1,
+    "oc": -5.37,
+    "cc": -5.47,
+    "range_pct": 9.65,
+    "up": -0.03,
+    "down": -9.67
+   },
+   "CUPID": {
+    "gap": 0.25,
+    "oc": -4.25,
+    "cc": -4.01,
+    "range_pct": 6.98,
+    "up": 1.45,
+    "down": -5.55
+   },
+   "TFCILTD": {
+    "gap": 0.43,
+    "oc": -2.52,
+    "cc": -2.1,
+    "range_pct": 5.25,
+    "up": 1.57,
+    "down": -3.7
+   },
+   "TEJASNET": {
+    "gap": 0.05,
+    "oc": -3.5,
+    "cc": -3.46,
+    "range_pct": 5.41,
+    "up": 0.17,
+    "down": -5.25
+   },
+   "AEROFLEX": {
+    "gap": -1.97,
+    "oc": -3.83,
+    "cc": -5.73,
+    "range_pct": 8.09,
+    "up": -1.97,
+    "down": -9.9
+   },
+   "KAYNES": {
+    "gap": -0.58,
+    "oc": -2.66,
+    "cc": -3.22,
+    "range_pct": 3.79,
+    "up": -0.36,
+    "down": -4.13
+   },
+   "ZEEL": {
+    "gap": 0.42,
+    "oc": -4.8,
+    "cc": -4.4,
+    "range_pct": 5.88,
+    "up": 0.66,
+    "down": -5.24
+   },
+   "SHADOWFAX": {
+    "gap": -0.09,
+    "oc": -1.36,
+    "cc": -1.45,
+    "range_pct": 4.73,
+    "up": -0.09,
+    "down": -4.81
+   },
+   "NETWEB": {
+    "gap": -2.02,
+    "oc": -3.48,
+    "cc": -5.43,
+    "range_pct": 6.56,
+    "up": -1.26,
+    "down": -7.68
+   },
+   "VMM": {
+    "gap": 0.0,
+    "oc": -0.73,
+    "cc": -0.73,
+    "range_pct": 3.64,
+    "up": 0.13,
+    "down": -3.51
+   },
+   "ETERNAL": {
+    "gap": 0.54,
+    "oc": 3.69,
+    "cc": 4.25,
+    "range_pct": 5.31,
+    "up": 4.45,
+    "down": -0.89
+   },
+   "IOLCP": {
+    "gap": -1.26,
+    "oc": -1.89,
+    "cc": -3.13,
+    "range_pct": 6.12,
+    "up": -0.27,
+    "down": -6.31
+   }
   }
- }
+ },
+ "wide": [
+  {
+   "symbol": "SHILPAMED",
+   "sector": "Healthcare",
+   "close": 861.0,
+   "today_ret": 1.869,
+   "score": 94.51
+  },
+  {
+   "symbol": "FINCABLES",
+   "sector": "Capital Goods",
+   "close": 1142.9,
+   "today_ret": -4.948,
+   "score": 92.821
+  },
+  {
+   "symbol": "CHENNPETRO",
+   "sector": "Oil Gas & Consumable Fuels",
+   "close": 1450.0,
+   "today_ret": 0.806,
+   "score": 91.301
+  },
+  {
+   "symbol": "PIRAMALFIN",
+   "sector": "Financial Services",
+   "close": 1948.8,
+   "today_ret": -3.477,
+   "score": 88.514
+  },
+  {
+   "symbol": "SWIGGY",
+   "sector": "Consumer Services",
+   "close": 211.4,
+   "today_ret": -5.477,
+   "score": 87.5
+  },
+  {
+   "symbol": "KEI",
+   "sector": "Capital Goods",
+   "close": 3873.0,
+   "today_ret": -8.448,
+   "score": 87.331
+  },
+  {
+   "symbol": "M&MFIN",
+   "sector": "Financial Services",
+   "close": 287.3,
+   "today_ret": -3.412,
+   "score": 87.078
+  },
+  {
+   "symbol": "HSCL",
+   "sector": "Chemicals",
+   "close": 522.95,
+   "today_ret": -3.023,
+   "score": 85.051
+  },
+  {
+   "symbol": "NAM-INDIA",
+   "sector": "Financial Services",
+   "close": 976.0,
+   "today_ret": -2.4,
+   "score": 82.264
+  },
+  {
+   "symbol": "CUPID",
+   "sector": "Fast Moving Consumer Goods",
+   "close": 319.0,
+   "today_ret": -6.383,
+   "score": 82.179
+  },
+  {
+   "symbol": "TFCILTD",
+   "sector": null,
+   "close": 151.4,
+   "today_ret": 0.799,
+   "score": 81.419
+  },
+  {
+   "symbol": "TEJASNET",
+   "sector": "Telecommunication",
+   "close": 424.5,
+   "today_ret": -0.527,
+   "score": 79.054
+  },
+  {
+   "symbol": "AEROFLEX",
+   "sector": "Capital Goods",
+   "close": 477.8,
+   "today_ret": -2.28,
+   "score": 78.378
+  },
+  {
+   "symbol": "KAYNES",
+   "sector": "Capital Goods",
+   "close": 3294.0,
+   "today_ret": 4.073,
+   "score": 78.209
+  },
+  {
+   "symbol": "ZEEL",
+   "sector": "Media Entertainment & Publication",
+   "close": 68.4,
+   "today_ret": -5.473,
+   "score": 78.125
+  },
+  {
+   "symbol": "SHADOWFAX",
+   "sector": "Services",
+   "close": 275.95,
+   "today_ret": 1.266,
+   "score": 77.956
+  },
+  {
+   "symbol": "NETWEB",
+   "sector": "Information Technology",
+   "close": 4598.0,
+   "today_ret": 0.085,
+   "score": 77.787
+  },
+  {
+   "symbol": "VMM",
+   "sector": "Consumer Services",
+   "close": 87.99,
+   "today_ret": -2.233,
+   "score": 77.449
+  },
+  {
+   "symbol": "ETERNAL",
+   "sector": "Consumer Services",
+   "close": 304.45,
+   "today_ret": -2.529,
+   "score": 77.196
+  },
+  {
+   "symbol": "IOLCP",
+   "sector": null,
+   "close": 155.096,
+   "today_ret": -1.974,
+   "score": 75.591
+  }
+ ]
 }

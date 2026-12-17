@@ -576,6 +576,310 @@
     "up": 2.46,
     "down": -1.01
    }
+  },
+  "wide_rows": {
+   "URBANCO": {
+    "gap": -1.32,
+    "oc": -2.56,
+    "cc": -3.85,
+    "range_pct": 6.35,
+    "up": 1.5,
+    "down": -4.77
+   },
+   "SHILPAMED": {
+    "gap": -2.41,
+    "oc": -1.65,
+    "cc": -4.02,
+    "range_pct": 5.51,
+    "up": 0.76,
+    "down": -4.61
+   },
+   "FINCABLES": {
+    "gap": 0.58,
+    "oc": -6.98,
+    "cc": -6.44,
+    "range_pct": 7.8,
+    "up": 1.02,
+    "down": -6.82
+   },
+   "SAMMAANCAP": {
+    "gap": 0.08,
+    "oc": -2.94,
+    "cc": -2.86,
+    "range_pct": 4.05,
+    "up": 0.24,
+    "down": -3.82
+   },
+   "AEROFLEX": {
+    "gap": 0.94,
+    "oc": -4.03,
+    "cc": -3.13,
+    "range_pct": 6.77,
+    "up": 1.48,
+    "down": -5.34
+   },
+   "CUPID": {
+    "gap": 0.06,
+    "oc": 0.7,
+    "cc": 0.76,
+    "range_pct": 6.43,
+    "up": 2.19,
+    "down": -4.25
+   },
+   "SKYGOLD": {
+    "gap": 0.0,
+    "oc": 2.39,
+    "cc": 2.39,
+    "range_pct": 6.89,
+    "up": 5.43,
+    "down": -1.46
+   },
+   "UJJIVANSFB": {
+    "gap": 0.05,
+    "oc": -4.4,
+    "cc": -4.35,
+    "range_pct": 6.39,
+    "up": 1.09,
+    "down": -5.3
+   },
+   "IOLCP": {
+    "gap": 0.06,
+    "oc": -4.5,
+    "cc": -4.44,
+    "range_pct": 7.23,
+    "up": 0.93,
+    "down": -6.3
+   },
+   "CGCL": {
+    "gap": 0.0,
+    "oc": -0.69,
+    "cc": -0.69,
+    "range_pct": 4.15,
+    "up": 0.87,
+    "down": -3.28
+   },
+   "ANANTRAJ": {
+    "gap": 0.28,
+    "oc": -3.56,
+    "cc": -3.29,
+    "range_pct": 6.49,
+    "up": 2.6,
+    "down": -3.91
+   },
+   "CROMPTON": {
+    "gap": 0.94,
+    "oc": -4.43,
+    "cc": -3.54,
+    "range_pct": 4.65,
+    "up": 1.01,
+    "down": -3.69
+   },
+   "REDINGTON": {
+    "gap": 0.55,
+    "oc": -3.0,
+    "cc": -2.47,
+    "range_pct": 5.99,
+    "up": 2.33,
+    "down": -3.69
+   },
+   "VIYASH": {
+    "gap": 0.58,
+    "oc": -3.32,
+    "cc": -2.76,
+    "range_pct": 8.42,
+    "up": 0.8,
+    "down": -7.67
+   },
+   "SHANTIGOLD": {
+    "gap": 0.2,
+    "oc": -4.21,
+    "cc": -4.02,
+    "range_pct": 8.24,
+    "up": 2.22,
+    "down": -6.04
+   },
+   "TEJASNET": {
+    "gap": -0.83,
+    "oc": -4.92,
+    "cc": -5.7,
+    "range_pct": 5.84,
+    "up": -0.83,
+    "down": -6.62
+   },
+   "MANKIND": {
+    "gap": 0.13,
+    "oc": 1.3,
+    "cc": 1.43,
+    "range_pct": 1.88,
+    "up": 1.43,
+    "down": -0.45
+   },
+   "EMMVEE": {
+    "gap": 0.3,
+    "oc": -5.98,
+    "cc": -5.7,
+    "range_pct": 6.64,
+    "up": 0.7,
+    "down": -5.96
+   },
+   "GRANULES": {
+    "gap": -0.38,
+    "oc": 0.54,
+    "cc": 0.16,
+    "range_pct": 2.53,
+    "up": 1.04,
+    "down": -1.48
+   },
+   "MOTILALOFS": {
+    "gap": 0.0,
+    "oc": -3.53,
+    "cc": -3.53,
+    "range_pct": 5.53,
+    "up": 1.12,
+    "down": -4.41
+   }
   }
- }
+ },
+ "wide": [
+  {
+   "symbol": "URBANCO",
+   "sector": "Consumer Services",
+   "close": 141.6,
+   "today_ret": -10.448,
+   "score": 94.322
+  },
+  {
+   "symbol": "SHILPAMED",
+   "sector": "Healthcare",
+   "close": 869.3,
+   "today_ret": -7.285,
+   "score": 93.559
+  },
+  {
+   "symbol": "FINCABLES",
+   "sector": "Capital Goods",
+   "close": 1282.0,
+   "today_ret": -6.266,
+   "score": 91.017
+  },
+  {
+   "symbol": "SAMMAANCAP",
+   "sector": "Financial Services",
+   "close": 125.35,
+   "today_ret": -6.357,
+   "score": 87.881
+  },
+  {
+   "symbol": "AEROFLEX",
+   "sector": "Capital Goods",
+   "close": 505.0,
+   "today_ret": -3.956,
+   "score": 86.949
+  },
+  {
+   "symbol": "CUPID",
+   "sector": "Fast Moving Consumer Goods",
+   "close": 336.3,
+   "today_ret": -4.919,
+   "score": 85.847
+  },
+  {
+   "symbol": "SKYGOLD",
+   "sector": "Consumer Durables",
+   "close": 1032.2,
+   "today_ret": -2.678,
+   "score": 85.678
+  },
+  {
+   "symbol": "UJJIVANSFB",
+   "sector": "Financial Services",
+   "close": 63.2,
+   "today_ret": -0.079,
+   "score": 83.475
+  },
+  {
+   "symbol": "IOLCP",
+   "sector": null,
+   "close": 166.274,
+   "today_ret": -5.948,
+   "score": 83.39
+  },
+  {
+   "symbol": "CGCL",
+   "sector": "Financial Services",
+   "close": 244.0,
+   "today_ret": -1.438,
+   "score": 83.22
+  },
+  {
+   "symbol": "ANANTRAJ",
+   "sector": "Realty",
+   "close": 496.8,
+   "today_ret": -2.921,
+   "score": 83.22
+  },
+  {
+   "symbol": "CROMPTON",
+   "sector": "Consumer Durables",
+   "close": 208.45,
+   "today_ret": -3.271,
+   "score": 83.22
+  },
+  {
+   "symbol": "REDINGTON",
+   "sector": "Services",
+   "close": 372.2,
+   "today_ret": -2.947,
+   "score": 83.136
+  },
+  {
+   "symbol": "VIYASH",
+   "sector": "Healthcare",
+   "close": 220.4,
+   "today_ret": -2.478,
+   "score": 83.051
+  },
+  {
+   "symbol": "SHANTIGOLD",
+   "sector": null,
+   "close": 413.5,
+   "today_ret": -2.315,
+   "score": 82.627
+  },
+  {
+   "symbol": "TEJASNET",
+   "sector": "Telecommunication",
+   "close": 448.0,
+   "today_ret": -5.635,
+   "score": 80.932
+  },
+  {
+   "symbol": "MANKIND",
+   "sector": "Healthcare",
+   "close": 2253.2,
+   "today_ret": -0.98,
+   "score": 79.746
+  },
+  {
+   "symbol": "EMMVEE",
+   "sector": "Capital Goods",
+   "close": 271.6,
+   "today_ret": -2.02,
+   "score": 79.746
+  },
+  {
+   "symbol": "GRANULES",
+   "sector": "Healthcare",
+   "close": 802.85,
+   "today_ret": -2.726,
+   "score": 79.492
+  },
+  {
+   "symbol": "MOTILALOFS",
+   "sector": "Financial Services",
+   "close": 1021.0,
+   "today_ret": -3.461,
+   "score": 79.492
+  }
+ ]
 }
