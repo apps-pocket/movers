@@ -1,64 +1,64 @@
-SCREEN STUDY: NR7, 52-week high and the 52% to 65% pullback zone, all NSE stocks with genuine trading (400 trading days, 2025-05-06 to 2026-12-15).
+SCREEN STUDY: NR7, 52-week high and the 52% to 65% pullback zone, all NSE stocks with genuine trading (400 trading days, 2025-05-07 to 2026-12-16).
 
 35) How many genuinely traded stocks have no sector label? (at least 7500 trades a day, price Rs 50+). The screens below use Rs 15 crore+
 median traded a day  stocks a day  with a sector label  WITHOUT a sector label
-       Rs 10 crore+         662.4                579.0                    83.4
-       Rs 15 crore+         563.9                513.0                    50.9
+       Rs 10 crore+         662.5                579.1                    83.5
+       Rs 15 crore+         564.0                513.1                    50.9
        Rs 25 crore+         427.7                404.6                    23.1
        Rs 50 crore+         287.2                280.2                     7.0
       Rs 100 crore+         183.1                181.3                     1.8
 
 36) NR7: next day. Buy-break = buy when price goes above today's high (at the open if it gaps above), stop at today's low, sell at the close. Sell-break = the mirror. Costs 0.1% per trade
                              group  cases  per month  next-day range (%)  closed 4%+ away (%)  stop distance (%)  buy-break triggered (%)  buy-break avg net (%)  buy-break win (%)  sell-break triggered (%)  sell-break avg net (%)  sell-break win (%)
-       all stock-days (comparison) 224895   11806.99                3.25                 8.28               3.19                    46.45                  -0.39              36.77                     49.18                   -0.33               42.61
-   NR7 (narrowest range of 7 days)  35481    1862.75                3.05                 7.37               1.90                    58.28                  -0.40              33.24                     60.39                   -0.36               39.18
-                  NR7 + inside day  12962     680.50                3.05                 7.25               1.80                    59.83                  -0.39              32.26                     61.16                   -0.39               38.31
-NR7 within 10% of the 52-week high   7745     406.61                3.03                 6.77               1.82                    61.10                  -0.39              32.10                     60.32                   -0.44               36.26
-    NR7, stock has no sector label   3305     173.51                3.92                14.25               2.40                    58.03                  -0.49              33.26                     59.52                   -0.39               39.76
+       all stock-days (comparison) 224948   11809.77                3.25                 8.27               3.19                    46.46                  -0.39              36.75                     49.13                   -0.32               42.81
+   NR7 (narrowest range of 7 days)  35525    1865.06                3.05                 7.38               1.90                    58.25                  -0.41              33.19                     60.40                   -0.36               39.25
+                  NR7 + inside day  12983     681.61                3.05                 7.29               1.80                    59.81                  -0.39              32.21                     61.16                   -0.38               38.38
+NR7 within 10% of the 52-week high   7778     408.34                3.04                 6.79               1.82                    61.06                  -0.40              31.99                     60.38                   -0.43               36.33
+    NR7, stock has no sector label   3310     173.78                3.91                14.23               2.40                    57.92                  -0.48              33.28                     59.55                   -0.39               39.83
 
 37) 52-week high. Entry at the next day's open, then the close 5, 10 and 20 trading days later. 'vs all stocks' = minus the average of all genuinely traded stocks on the same days
                                       group  cases  days  per month  avg 5 days (%)  avg 10 days (%)  avg 20 days (%)  10 days vs all stocks (%)  20 days vs all stocks (%)  up after 10 days (%)  worst dip in 10 days (%)  best rise in 10 days (%)
-                all stock-days (comparison) 219463   390   11521.81            0.06             0.19             0.34                      -0.00                       0.00                 47.44                     -5.36                      5.98
-                     new 52-week high today   7288   382     382.62           -0.17             0.01             0.56                       0.33                       1.16                 48.01                     -6.41                      6.54
-             new 52-week high, volume 1.5x+   3159   380     165.85           -0.03             0.07             0.52                       0.25                       0.98                 47.17                     -6.62                      6.98
-within 3% of the 52-week high (no new high)   7790   385     408.98           -0.04            -0.05             0.01                       0.48                       0.95                 48.06                     -4.96                      5.04
-        within 3% of the high, volume 1.5x+    915   326      48.04           -0.12             0.01             0.12                       0.42                       0.72                 48.85                     -5.45                      5.59
+                all stock-days (comparison) 219531   390   11525.38            0.05             0.17             0.32                      -0.00                       0.00                 47.31                     -5.36                      5.96
+                     new 52-week high today   7315   383     384.04           -0.17             0.02             0.55                       0.34                       1.15                 48.08                     -6.41                      6.55
+             new 52-week high, volume 1.5x+   3164   381     166.11           -0.03             0.06             0.53                       0.25                       0.99                 47.16                     -6.62                      6.98
+within 3% of the 52-week high (no new high)   7823   386     410.71           -0.03            -0.05             0.00                       0.49                       0.95                 48.06                     -4.96                      5.04
+        within 3% of the high, volume 1.5x+    916   327      48.09           -0.12             0.02             0.12                       0.42                       0.72                 48.91                     -5.46                      5.59
 
 38) Pullback zone: stocks that rose 25%+ in the last 120 days, topped 3 to 60 days ago, and are now down 23% to 80% of that rise. Same forward returns
                                                     group  cases  days  per month  avg 5 days (%)  avg 10 days (%)  avg 20 days (%)  10 days vs all stocks (%)  20 days vs all stocks (%)  up after 10 days (%)  worst dip in 10 days (%)  best rise in 10 days (%)
-                                   pulled back 23% to 38%  21840   390    1146.60            0.02             0.12             0.40                       0.10                       0.31                 47.08                     -5.58                      6.19
-                                               38% to 52%  14442   390     758.20           -0.07             0.02             0.27                      -0.29                      -0.29                 46.08                     -5.42                      5.90
-                                   52% to 65% (your zone)   8046   390     422.42            0.05             0.22             0.50                      -0.30                      -0.55                 46.88                     -5.37                      5.99
-                                               65% to 80%   5005   390     262.76            0.30             0.83             1.31                       0.06                      -0.05                 51.11                     -5.20                      6.56
-52-65% zone + bullish day (closed above yesterday's high)   1185   302      62.21           -0.18             0.04             0.75                      -0.69                      -0.75                 46.08                     -5.92                      6.26
-                              52-65% zone, no bullish day   6861   390     360.20            0.09             0.25             0.45                      -0.23                      -0.52                 47.02                     -5.27                      5.95
-                 52-65% zone + bullish day + volume 1.2x+    399   207      20.95           -0.09            -0.06             0.52                      -0.59                      -0.10                 47.12                     -6.17                      6.41
+                                   pulled back 23% to 38%  21855   390    1147.39            0.02             0.11             0.39                       0.11                       0.32                 47.02                     -5.58                      6.19
+                                               38% to 52%  14458   390     759.04           -0.07             0.01             0.26                      -0.29                      -0.29                 46.03                     -5.43                      5.89
+                                   52% to 65% (your zone)   8053   390     422.78            0.04             0.20             0.48                      -0.30                      -0.55                 46.80                     -5.37                      5.98
+                                               65% to 80%   5020   390     263.55            0.30             0.81             1.29                       0.05                      -0.06                 50.96                     -5.20                      6.54
+52-65% zone + bullish day (closed above yesterday's high)   1187   303      62.32           -0.19             0.03             0.78                      -0.70                      -0.71                 46.00                     -5.93                      6.25
+                              52-65% zone, no bullish day   6866   390     360.46            0.08             0.23             0.43                      -0.23                      -0.52                 46.94                     -5.28                      5.94
+                 52-65% zone + bullish day + volume 1.2x+    400   208      21.00           -0.10            -0.08             0.51                      -0.61                      -0.11                 47.00                     -6.18                      6.40
 52-65% zone + bullish day, within 15% of the 52-week high    161   103       8.45           -0.19             0.03             2.47                      -1.02                      -0.09                 44.10                     -5.46                      5.15
 
-39) The NEXT DAY only (for intraday use): what these stocks did on the day after the signal. All genuinely traded stocks for comparison: open-to-close -0.10%, range 3.25%, closed 4%+ away 8.3%
+39) The NEXT DAY only (for intraday use): what these stocks did on the day after the signal. All genuinely traded stocks for comparison: open-to-close -0.11%, range 3.25%, closed 4%+ away 8.3%
                                    group  cases  open-to-close (%)  up (%)  close vs prev close (%)  next-day range (%)  closed 4%+ away (%)
      52-65% zone + bullish day, next day   1211              -0.26   41.12                    -0.07                3.36                 9.08
-          52-65% zone, any day, next day   8217              -0.14   44.12                     0.01                3.28                 8.15
-new 52-week high, volume 1.5x+, next day   3251              -0.30   42.73                    -0.01                4.46                15.72
+          52-65% zone, any day, next day   8224              -0.14   44.05                     0.01                3.28                 8.16
+new 52-week high, volume 1.5x+, next day   3266              -0.30   42.68                    -0.02                4.46                15.65
 
 40) Is it steady? First half of the days against the second half
                         screen      period  cases  10 days vs all stocks (%)  up after 10 days (%)
 new 52-week high, volume 1.5x+  first half   1349                       0.18                 48.41
-new 52-week high, volume 1.5x+ second half   1810                       0.29                 46.24
+new 52-week high, volume 1.5x+ second half   1815                       0.30                 46.23
      52-65% zone + bullish day  first half    493                      -0.49                 44.62
-     52-65% zone + bullish day second half    692                      -0.84                 47.11
+     52-65% zone + bullish day second half    694                      -0.86                 46.97
 
 41) Does a lower liquidity floor find more movers? Top 10 and top 20 each day by usual volatility + surge (no sector check). Lower floor = more movers but thinner trading
 median traded a day   list  stocks to choose from  closed 4%+ away (%)  8%+ (%)  avg day range (%)  all stocks: 4%+ (%)  median traded of the picks (Rs crore)  picks with no sector label (%)
-       Rs 10 crore+ top 10                 657.55                25.36     5.96               5.91                 8.40                                  23.26                           38.20
-       Rs 10 crore+ top 20                 657.55                22.84     5.03               5.54                 8.40                                  23.71                           34.45
-       Rs 15 crore+ top 10                 559.72                24.34     5.71               5.72                 8.14                                  30.23                           27.57
-       Rs 15 crore+ top 20                 559.72                21.84     4.71               5.36                 8.14                                  30.71                           24.86
-       Rs 25 crore+ top 10                 424.79                22.66     4.91               5.43                 7.56                                  47.76                           15.94
-       Rs 25 crore+ top 20                 424.79                19.91     3.86               5.01                 7.56                                  48.91                           13.95
-       Rs 50 crore+ top 10                 285.51                18.97     3.91               4.91                 6.60                                  95.60                            5.39
-       Rs 50 crore+ top 20                 285.51                16.47     2.81               4.50                 6.60                                  97.58                            4.61
-      Rs 100 crore+ top 10                 182.23                16.59     3.13               4.37                 5.83                                 180.94                            2.06
-      Rs 100 crore+ top 20                 182.23                13.23     2.21               3.96                 5.83                                 179.67                            1.45
+       Rs 10 crore+ top 10                 657.66                25.39     5.96               5.90                 8.39                                  23.27                           38.15
+       Rs 10 crore+ top 20                 657.66                22.86     5.03               5.54                 8.39                                  23.71                           34.47
+       Rs 15 crore+ top 10                 559.86                24.34     5.71               5.72                 8.13                                  30.24                           27.57
+       Rs 15 crore+ top 20                 559.86                21.87     4.71               5.36                 8.13                                  30.72                           24.86
+       Rs 25 crore+ top 10                 424.84                22.66     4.91               5.43                 7.56                                  47.77                           15.96
+       Rs 25 crore+ top 20                 424.84                19.92     3.86               5.01                 7.56                                  48.92                           13.98
+       Rs 50 crore+ top 10                 285.54                18.95     3.91               4.91                 6.60                                  95.59                            5.39
+       Rs 50 crore+ top 20                 285.54                16.47     2.81               4.49                 6.60                                  97.48                            4.61
+      Rs 100 crore+ top 10                 182.25                16.54     3.13               4.37                 5.82                                 180.94                            2.03
+      Rs 100 crore+ top 20                 182.25                13.21     2.21               3.96                 5.82                                 179.67                            1.44
 
    For learning only. Forward windows overlap and stocks move together, so the real number of independent cases is smaller than it looks. A swing result below the cost of trading (about 0.2% to 0.3% for a round trip with taxes) is not an edge.
