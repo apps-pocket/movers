@@ -606,7 +606,10 @@ def build_dashboard(latest, B):
             continue
         res = (d.get("outcomes") or {}).get("rows", {})
         rows = [{"symbol": m["symbol"], "score": m["score"], **res.get(m["symbol"], {})} for m in d["movers"]]
-        hist.append({"date": d["asof"], "mood": d["market"].get("mood", "-"), "rows": rows})
+        wr = (d.get("outcomes") or {}).get("wide_rows", {})
+        wide = [{"symbol": m["symbol"], "sector": m.get("sector"), **wr.get(m["symbol"], {})} for m in d.get("wide", [])]
+        hist.append({"date": d["asof"], "mood": d["market"].get("mood", "-"), "rows": rows, "wide": wide,
+                     "checked": (d.get("outcomes") or {}).get("next_date")})
     data = {"asof": latest["asof"], "market": latest["market"], "view": latest.get("view") or build_view(latest), "stats": stats,
             "history": hist, "breadth": [{"date": str(ix.date()), "above": int(r.above), "below": int(r.below),
                                           "pct": round(float(r.pct), 1)} for ix, r in B.tail(150).iterrows()]}
@@ -619,6 +622,10 @@ def build_dashboard(latest, B):
     blob["v"] = 2
     blob["grants"] = _access_grants(K)
     print(f"Friend devices with access: {len(blob['grants'])}.")
+    try:
+        write_phone_app_files()
+    except Exception as e:
+        print("Phone app files skipped:", str(e)[:100])
     blob["g"] = latest["generated_at"]  # not secret: shows how fresh the data is
     (OUT / "data.json").write_text(json.dumps(blob))  # the dashboard fetches this file on open when hosted online
     tpl = BASE / "dashboard_template.html"
@@ -632,14 +639,27 @@ def build_dashboard(latest, B):
 def build_view(latest):
     """The simple structure the dashboard shows: two lists, all sectors with their best stocks, and the 52-week-high list."""
     def lite(m, i):
-        return {"rank": i, "symbol": m["symbol"], "sector": m.get("sector"), "close": m.get("close"), "today_ret": m.get("today_ret"),
+        return {"rank": i, "symbol": m["symbol"], "sector": m.get("sector") or SECTORS_ALL.get(m["symbol"]), "close": m.get("close"), "today_ret": m.get("today_ret"),
                 "usual_move": m.get("avg_range_pct"), "volume_x": m.get("vol_ratio"), "why": _why(m.get("avg_range_pct"), m.get("vol_ratio"))}
     easy = [lite(m, i) for i, m in enumerate(latest.get("movers", [])[:20], 1)]
+    idx = latest.get("indices") or {}
+    secmap = idx.get("sector", {})
+    for blocks in ((latest.get("sector_all") or []), (latest.get("sector_all_easy") or [])):
+        for b in blocks:
+            if b["name"] in secmap:
+                b["index_move"], b["index_name"] = secmap[b["name"]]["chg"], secmap[b["name"]]["name"]
     wide = latest.get("sector_picks") or []
     tier = CFG["sector_min_median_turnover_cr"]
-    view = {"lists": {"wide": {"title": "More movement", "sub": f"All NSE stocks that trade Rs {tier:g} crore or more a day", "picks": wide or easy},
-                      "easy": {"title": "Easy to trade", "sub": f"Large stocks, Rs {CFG['min_median_turnover_cr']:g} crore or more a day (Nifty 500)", "picks": easy}},
-            "sectors": latest.get("sector_all", []),
+    view = {"lists": {"wide": {"title": "More movement", "sub": "Small and mid-size stocks that can move more. Riskier, because fewer people trade them.",
+                               "note": f"All NSE stocks that trade Rs {tier:g} crore or more a day", "picks": wide or easy,
+                               "title_hi": "ज़्यादा उतार-चढ़ाव", "sub_hi": "छोटे और मझोले शेयर जो ज़्यादा चल सकते हैं। जोखिम ज़्यादा, क्योंकि इनमें कारोबार कम होता है।",
+                               "note_hi": f"NSE के वे सभी शेयर जिनमें रोज़ Rs {tier:g} करोड़ या ज़्यादा का कारोबार होता है"},
+                      "easy": {"title": "Easy to trade", "sub": "Large stocks, less risky. Easy to buy and sell.",
+                               "note": f"Nifty 500 stocks that trade Rs {CFG['min_median_turnover_cr']:g} crore or more a day", "picks": easy,
+                               "title_hi": "आसान ट्रेडिंग", "sub_hi": "बड़े शेयर, कम जोखिम। आसानी से खरीद-बिक्री।",
+                               "note_hi": f"Nifty 500 के वे शेयर जिनमें रोज़ Rs {CFG['min_median_turnover_cr']:g} करोड़ या ज़्यादा का कारोबार होता है"}},
+            "sectors": {"wide": latest.get("sector_all", []), "easy": latest.get("sector_all_easy", [])},
+            "high52_note": f"Rs {CFG['screen_min_median_turnover_cr']:g} crore or more a day", "indices": idx,
             "high52": [{"rank": i, "symbol": x["symbol"], "sector": x.get("sector"), "close": x.get("close"), "today_ret": x.get("today_ret"),
                         "usual_move": x.get("avg_range_pct"), "volume_x": x.get("vol_ratio"),
                         "why": " · ".join(x.get("tags") or [])} for i, x in enumerate((latest.get("screens") or {}).get("high52", []), 1)]}
@@ -1973,6 +1993,169 @@ def _top_per_day(c, score, top):
     return c[c._r <= top]
 
 
+def _wide_for_day(pn, d0, top=20):
+    """The More movement list as it would have been on a past day (same ranking, same sector cap)."""
+    tier = CFG["sector_min_median_turnover_cr"]
+    day = pn[(pn.date == pd.Timestamp(d0)) & (pn.med_tv >= tier) & pn.ret.notna() & ~pn.atlim].dropna(subset=["avg_range_pct", "vol_ratio", "range_ratio"]).copy()
+    if day.empty:
+        return []
+    r = lambda c: day[c].rank(pct=True)
+    day["score"] = (2 * r("avg_range_pct") + r("vol_ratio") + r("range_ratio")) / 4 * 100
+    out, per = [], {}
+    for _, x in day.sort_values("score", ascending=False).iterrows():
+        key = x.sector if isinstance(x.sector, str) else "No sector label"
+        if per.get(key, 0) >= CFG["sector_cap_new"]:
+            continue
+        per[key] = per.get(key, 0) + 1
+        out.append({"symbol": x.symbol, "sector": x.sector if isinstance(x.sector, str) else None, "close": _clean(x.close), "today_ret": _clean(x.ret), "score": _clean(x.score)})
+        if len(out) >= top:
+            break
+    return out
+
+
+def wide_history(P, pn, dates, days=45):
+    """Save the More movement list in each saved scan, and its next-day results once they exist."""
+    ds = [str(d) for d in dates]
+    n_new = n_res = 0
+    for pf in sorted((OUT / "history").glob("*.json"))[-days:]:
+        h = json.loads(pf.read_text())
+        if "movers" not in h or h["asof"] not in ds:
+            continue
+        k, changed = ds.index(h["asof"]), False
+        if not h.get("wide"):
+            h["wide"] = _wide_for_day(pn, h["asof"])
+            changed, n_new = True, n_new + 1
+        oc = h.get("outcomes")
+        if h.get("wide") and oc and not oc.get("wide_rows") and k + 1 < len(ds):
+            oc["wide_rows"] = mover_outcomes(P, h["wide"], ds[k + 1])
+            changed, n_res = True, n_res + 1
+        if changed:
+            pf.write_text(json.dumps(h, indent=1))
+    print(f"More movement history: {n_new} lists saved, {n_res} results filled.")
+
+
+def _why_hi(usual, vol):
+    try:
+        t = f"आम दिन में लगभग {float(usual):.1f}% उतार-चढ़ाव करता है"
+    except (TypeError, ValueError):
+        return "आम दिन में काफ़ी चलता है।"
+    if vol is None or not np.isfinite(vol):
+        return t + "।"
+    if vol >= 1.5:
+        t += f" और आज इसका वॉल्यूम सामान्य से {vol:.1f} गुना रहा"
+    elif vol >= 0.8:
+        t += ", आज वॉल्यूम सामान्य रहा"
+    else:
+        t += ", पर आज कारोबार सामान्य से कम रहा"
+    return t + "।"
+
+
+def _stocks_in(view):
+    """Every stock dict in the view (lists, sector windows, 52-week highs)."""
+    for l in view.get("lists", {}).values():
+        yield from l.get("picks", [])
+    for blocks in view.get("sectors", {}).values():
+        for b in blocks:
+            yield from b.get("picks", [])
+    yield from view.get("high52", [])
+
+
+def attach_charts(view, P):
+    """30-day price line and 52-week low/high for every stock shown, plus Hindi text."""
+    cache = {}
+    for d in _stocks_in(view):
+        sym = d.get("symbol")
+        if sym not in cache:
+            a = P.get(sym)
+            if a is None or len(a["c"]) < 5:
+                cache[sym] = {}
+            else:
+                cache[sym] = {"sp": [round(float(v), 2) for v in a["c"][-30:]], "lo52": round(float(np.min(a["l"][-250:])), 2), "hi52": round(float(np.max(a["h"][-250:])), 2)}
+        d.update(cache[sym])
+        if not d.get("why_hi"):
+            w_ = str(d.get("why", ""))
+            if " · " in w_:  # the 52-week-high list
+                d["why_hi"] = ("नया 52-सप्ताह का उच्च स्तर" if w_.startswith("New") else "52-सप्ताह के उच्च स्तर के पास") + (f" · वॉल्यूम सामान्य से {d['volume_x']:.1f} गुना" if d.get("volume_x") else "")
+            else:
+                d["why_hi"] = _why_hi(d.get("usual_move"), d.get("volume_x"))
+
+
+INDEX_STRIP = (("^NSEI", "Nifty 50"), ("^NSEBANK", "Bank Nifty"), ("^INDIAVIX", "India VIX"))
+INDEX_SECTOR = {"Information Technology": ("^CNXIT", "Nifty IT"), "Automobile and Auto Components": ("^CNXAUTO", "Nifty Auto"),
+                "Fast Moving Consumer Goods": ("^CNXFMCG", "Nifty FMCG"), "Metals & Mining": ("^CNXMETAL", "Nifty Metal"), "Realty": ("^CNXREALTY", "Nifty Realty"),
+                "Media Entertainment & Publication": ("^CNXMEDIA", "Nifty Media"), "Healthcare": ("^CNXPHARMA", "Nifty Pharma"),
+                "Financial Services": ("^CNXFIN", "Nifty Financial Services"), "Oil Gas & Consumable Fuels": ("^CNXENERGY", "Nifty Energy")}
+
+
+def fetch_index_moves(asof):
+    """Close and daily change of the main indices and the official sector indices (only when the latest bar is the scan day)."""
+    try:
+        import yfinance as yf
+    except Exception:
+        return {}
+    ticks = [t for t, _ in INDEX_STRIP] + [t for t, _ in INDEX_SECTOR.values()]
+    try:
+        df = yf.download(ticks, period="15d", interval="1d", progress=False, auto_adjust=False, group_by="ticker", threads=False)
+    except Exception as e:
+        print("Index moves skipped:", str(e)[:100])
+        return {}
+
+    def chg(t):
+        try:
+            sr = df[t]["Close"].dropna()
+            if len(sr) >= 2 and str(sr.index[-1].date()) == str(asof):
+                return float(sr.iloc[-1]), float((sr.iloc[-1] / sr.iloc[-2] - 1) * 100)
+        except Exception:
+            pass
+        return None
+    strip, sec = [], {}
+    for t, nm in INDEX_STRIP:
+        r = chg(t)
+        if r:
+            strip.append({"name": nm, "close": round(r[0], 2), "chg": round(r[1], 2)})
+    for ind, (t, nm) in INDEX_SECTOR.items():
+        r = chg(t)
+        if r:
+            sec[ind] = {"name": nm, "chg": round(r[1], 2)}
+    print(f"Index moves: {len(strip)} main indices, {len(sec)} sector indices.")
+    return {"strip": strip, "sector": sec}
+
+
+def _png(size):
+    import struct, zlib
+    y, x = np.mgrid[0:size, 0:size].astype(float)
+    t = (x + y) / (2 * size)
+    img = np.zeros((size, size, 4), np.uint8)
+    img[..., 0], img[..., 1], img[..., 2], img[..., 3] = (29 + 9 * t), (58 + 100 * t), (138 + 90 * t), 255
+    r = size * 0.22
+    cx, cy = np.clip(x, r, size - r), np.clip(y, r, size - r)
+    img[..., 3] = np.where((x - cx) ** 2 + (y - cy) ** 2 <= r * r, 255, 0)
+    for k, (h, col) in enumerate(((0.30, (11, 154, 74)), (0.46, (255, 255, 255)), (0.62, (212, 48, 58)))):
+        x0 = int(size * (0.2 + 0.22 * k)); w = int(size * 0.13); y1 = int(size * 0.78); y0 = int(size * (0.78 - h))
+        img[y0:y1, x0:x0 + w, :3] = col
+        img[int(y0 - size * 0.07):int(y1 + size * 0.05), x0 + w // 2 - max(size // 90, 1):x0 + w // 2 + max(size // 90, 1), :3] = col
+    raw = b"".join(b"\x00" + img[i].tobytes() for i in range(size))
+    ch = lambda tag, d: struct.pack(">I", len(d)) + tag + d + struct.pack(">I", zlib.crc32(tag + d) & 0xffffffff)
+    return b"\x89PNG\r\n\x1a\n" + ch(b"IHDR", struct.pack(">IIBBBBB", size, size, 8, 6, 0, 0, 0)) + ch(b"IDAT", zlib.compress(raw, 9)) + ch(b"IEND", b"")
+
+
+def write_phone_app_files():
+    """Files that let people add the dashboard to the phone home screen like an app (written into docs/)."""
+    d = BASE / "docs"
+    d.mkdir(exist_ok=True)
+    (d / "manifest.webmanifest").write_text(json.dumps({"name": "Tomorrow's Movers", "short_name": "Movers", "start_url": "./", "scope": "./", "display": "standalone",
+        "background_color": "#f2f5fa", "theme_color": "#2563eb", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+        {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}, indent=1))
+    (d / "sw.js").write_text("""const C='mv-v1';
+self.addEventListener('install',e=>self.skipWaiting());
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
+self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET'||!r.url.startsWith(self.location.origin))return;
+e.respondWith(fetch(r,{cache:'no-store'}).then(res=>{const cp=res.clone();caches.open(C).then(c=>c.put(r,cp));return res}).catch(()=>caches.match(r)))});
+""")
+    for n in (192, 512):
+        (d / f"icon-{n}.png").write_bytes(_png(n))
+
+
 def _clean(v):
     if isinstance(v, (np.floating, float)):
         return None if not np.isfinite(v) else round(float(v), 3)
@@ -2039,19 +2222,31 @@ def sector_pick(pn, asof, top=20):
         out["sector_top"] = [{"sector": s, "n": int(q.n), "avg": _clean(q.sec_ret), "up": int(q.up), "down": int(q.down), "surge": _clean(q.surge),
                               "picks": int(cnt.get(s, 0))} for s, q in sec.iterrows()]
     out["sector_picks"] = picks
-    allsec = []
     secall = sf.groupby("sector").agg(n=("rc", "size"), move=("rc", "mean"), up=("up1", "sum"), down=("dn1", "sum")) if len(sf) else pd.DataFrame()
-    for nm, q in secall.iterrows():
-        g = day[day.sector == nm].head(6)
-        if len(g) < 1:
-            continue
-        ps = []
-        for k_, (_, x) in enumerate(g.iterrows(), 1):
-            ps.append({"rank": k_, "symbol": x.symbol, "sector": nm, "close": _clean(x.close), "today_ret": _clean(x.ret), "usual_move": _clean(x.avg_range_pct),
-                       "volume_x": _clean(x.vol_ratio), "why": _why(x.avg_range_pct, x.vol_ratio)})
-        allsec.append({"name": nm, "move": _clean(q.move), "up": int(q.up), "down": int(q.down), "n": int(q.n), "picks": ps})
-    allsec.sort(key=lambda z: -abs(z["move"] or 0))
-    out["sector_all"] = allsec
+
+    def blocks(df):
+        res = []
+        for nm, q in secall.iterrows():
+            g = df[df.sector == nm].head(6)
+            if len(g) < 1:
+                continue
+            ps = []
+            for k_, (_, x) in enumerate(g.iterrows(), 1):
+                ps.append({"rank": k_, "symbol": x.symbol, "sector": nm, "close": _clean(x.close), "today_ret": _clean(x.ret), "usual_move": _clean(x.avg_range_pct),
+                           "volume_x": _clean(x.vol_ratio), "why": _why(x.avg_range_pct, x.vol_ratio)})
+            res.append({"name": nm, "move": _clean(q.move), "up": int(q.up), "down": int(q.down), "n": int(q.n), "picks": ps})
+        res.sort(key=lambda z: -abs(z["move"] or 0))
+        return res
+    out["sector_all"] = blocks(day)
+    ez = pn[(pn.date == d0) & (pn.med_tv >= CFG["min_median_turnover_cr"]) & pn.ret.notna() & ~pn.atlim].dropna(subset=["avg_range_pct", "vol_ratio", "range_ratio"]).copy()
+    if len(SECTORS) >= 300:
+        ez = ez[ez.symbol.isin(list(SECTORS))]
+    if len(ez):
+        re_ = lambda col: ez[col].rank(pct=True)
+        ez["score"] = (2 * re_("avg_range_pct") + re_("vol_ratio") + re_("range_ratio")) / 4 * 100
+        out["sector_all_easy"] = blocks(ez.sort_values("score", ascending=False))
+    else:
+        out["sector_all_easy"] = []
     out["sector_note"] = {"tier": tier, "stocks_ranked": int(len(day))}
     print(f"Broad picks: {len(picks)} stocks from {len(cnt)} groups ({len(day)} genuinely traded stocks ranked).")
     return out
@@ -2455,7 +2650,17 @@ def nightly(P, dates):
     except Exception as e:
         print("Screens skipped:", str(e)[:120])
     try:
+        if pn is not None:
+            wide_history(P, pn, dates)
+    except Exception as e:
+        print("More movement history skipped:", str(e)[:120])
+    try:
+        latest["indices"] = fetch_index_moves(asof)
+    except Exception as e:
+        print("Index moves skipped:", str(e)[:100])
+    try:
         latest["view"] = build_view(latest)
+        attach_charts(latest["view"], P)
     except Exception as e:
         print("Dashboard view skipped:", str(e)[:120])
     (OUT / "latest.json").write_text(json.dumps(latest, indent=1))
