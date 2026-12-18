@@ -412,7 +412,334 @@
    "score": 73.09
   }
  ],
- "outcomes": null,
+ "outcomes": {
+  "next_date": "2026-12-18",
+  "ref": "pc",
+  "rows": {
+   "PATANJALI": {
+    "gap": 0.0,
+    "oc": -0.51,
+    "cc": -0.51,
+    "range_pct": 1.73,
+    "up": 0.48,
+    "down": -1.25
+   },
+   "SWIGGY": {
+    "gap": 0.51,
+    "oc": 1.38,
+    "cc": 1.89,
+    "range_pct": 3.29,
+    "up": 2.76,
+    "down": -0.55
+   },
+   "TATAELXSI": {
+    "gap": -2.59,
+    "oc": 1.62,
+    "cc": -1.01,
+    "range_pct": 4.31,
+    "up": -0.9,
+    "down": -5.09
+   },
+   "VAML": {
+    "gap": 2.14,
+    "oc": -5.58,
+    "cc": -3.56,
+    "range_pct": 9.66,
+    "up": 3.01,
+    "down": -6.85
+   },
+   "APLAPOLLO": {
+    "gap": 0.0,
+    "oc": -1.16,
+    "cc": -1.16,
+    "range_pct": 2.69,
+    "up": 0.12,
+    "down": -2.57
+   },
+   "APARINDS": {
+    "gap": 0.44,
+    "oc": 3.55,
+    "cc": 4.01,
+    "range_pct": 5.31,
+    "up": 4.01,
+    "down": -1.32
+   },
+   "HFCL": {
+    "gap": 0.76,
+    "oc": 0.96,
+    "cc": 1.72,
+    "range_pct": 3.2,
+    "up": 2.85,
+    "down": -0.37
+   },
+   "SYRMA": {
+    "gap": 0.3,
+    "oc": 1.39,
+    "cc": 1.7,
+    "range_pct": 2.67,
+    "up": 2.51,
+    "down": -0.17
+   },
+   "MOTILALOFS": {
+    "gap": 0.41,
+    "oc": 1.91,
+    "cc": 2.33,
+    "range_pct": 2.52,
+    "up": 2.43,
+    "down": -0.09
+   },
+   "POLICYBZR": {
+    "gap": 0.33,
+    "oc": 2.15,
+    "cc": 2.49,
+    "range_pct": 5.84,
+    "up": 2.9,
+    "down": -2.96
+   },
+   "FORCEMOT": {
+    "gap": 0.34,
+    "oc": 0.12,
+    "cc": 0.46,
+    "range_pct": 2.37,
+    "up": 1.59,
+    "down": -0.79
+   },
+   "ATHERENERG": {
+    "gap": -0.16,
+    "oc": 1.31,
+    "cc": 1.15,
+    "range_pct": 5.3,
+    "up": 3.62,
+    "down": -1.68
+   },
+   "PVRINOX": {
+    "gap": 0.57,
+    "oc": -1.89,
+    "cc": -1.33,
+    "range_pct": 4.86,
+    "up": 0.86,
+    "down": -4.03
+   },
+   "AMBER": {
+    "gap": 0.49,
+    "oc": -0.69,
+    "cc": -0.2,
+    "range_pct": 3.27,
+    "up": 2.6,
+    "down": -0.69
+   },
+   "TECHM": {
+    "gap": 0.91,
+    "oc": 2.21,
+    "cc": 3.15,
+    "range_pct": 2.99,
+    "up": 3.15,
+    "down": 0.12
+   },
+   "GODREJPROP": {
+    "gap": -0.15,
+    "oc": -0.68,
+    "cc": -0.82,
+    "range_pct": 2.28,
+    "up": 0.43,
+    "down": -1.84
+   },
+   "CHENNPETRO": {
+    "gap": 0.94,
+    "oc": 0.17,
+    "cc": 1.12,
+    "range_pct": 2.68,
+    "up": 2.25,
+    "down": -0.45
+   },
+   "GLENMARK": {
+    "gap": -0.33,
+    "oc": -1.02,
+    "cc": -1.35,
+    "range_pct": 1.57,
+    "up": -0.31,
+    "down": -1.87
+   },
+   "LTM": {
+    "gap": 0.69,
+    "oc": -1.49,
+    "cc": -0.81,
+    "range_pct": 2.33,
+    "up": 1.48,
+    "down": -0.87
+   },
+   "NAM-INDIA": {
+    "gap": 0.54,
+    "oc": -1.63,
+    "cc": -1.11,
+    "range_pct": 2.64,
+    "up": 1.55,
+    "down": -1.11
+   }
+  },
+  "wide_rows": {
+   "PATANJALI": {
+    "gap": 0.0,
+    "oc": -0.51,
+    "cc": -0.51,
+    "range_pct": 1.73,
+    "up": 0.48,
+    "down": -1.25
+   },
+   "MARSONS": {
+    "gap": 0.89,
+    "oc": -0.73,
+    "cc": 0.15,
+    "range_pct": 3.51,
+    "up": 2.26,
+    "down": -1.28
+   },
+   "SWIGGY": {
+    "gap": 0.51,
+    "oc": 1.38,
+    "cc": 1.89,
+    "range_pct": 3.29,
+    "up": 2.76,
+    "down": -0.55
+   },
+   "TATAELXSI": {
+    "gap": -2.59,
+    "oc": 1.62,
+    "cc": -1.01,
+    "range_pct": 4.31,
+    "up": -0.9,
+    "down": -5.09
+   },
+   "APLAPOLLO": {
+    "gap": 0.0,
+    "oc": -1.16,
+    "cc": -1.16,
+    "range_pct": 2.69,
+    "up": 0.12,
+    "down": -2.57
+   },
+   "E2E": {
+    "gap": 3.86,
+    "oc": 1.09,
+    "cc": 4.99,
+    "range_pct": 2.89,
+    "up": 4.99,
+    "down": 2.0
+   },
+   "VMM": {
+    "gap": -0.36,
+    "oc": -0.48,
+    "cc": -0.84,
+    "range_pct": 3.7,
+    "up": 1.32,
+    "down": -2.36
+   },
+   "HFCL": {
+    "gap": 0.76,
+    "oc": 0.96,
+    "cc": 1.72,
+    "range_pct": 3.2,
+    "up": 2.85,
+    "down": -0.37
+   },
+   "LLOYDSENGG": {
+    "gap": 0.52,
+    "oc": -1.32,
+    "cc": -0.81,
+    "range_pct": 3.51,
+    "up": 2.06,
+    "down": -1.47
+   },
+   "APARINDS": {
+    "gap": 0.44,
+    "oc": 3.55,
+    "cc": 4.01,
+    "range_pct": 5.31,
+    "up": 4.01,
+    "down": -1.32
+   },
+   "STYLEBAAZA": {
+    "gap": -1.94,
+    "oc": 2.63,
+    "cc": 0.64,
+    "range_pct": 4.26,
+    "up": 2.24,
+    "down": -1.94
+   },
+   "CROMPTON": {
+    "gap": 0.67,
+    "oc": 2.8,
+    "cc": 3.49,
+    "range_pct": 5.57,
+    "up": 3.76,
+    "down": -1.85
+   },
+   "SYRMA": {
+    "gap": 0.3,
+    "oc": 1.39,
+    "cc": 1.7,
+    "range_pct": 2.67,
+    "up": 2.51,
+    "down": -0.17
+   },
+   "KPITTECH": {
+    "gap": 0.7,
+    "oc": 1.74,
+    "cc": 2.45,
+    "range_pct": 3.65,
+    "up": 2.45,
+    "down": -1.22
+   },
+   "POLICYBZR": {
+    "gap": 0.33,
+    "oc": 2.15,
+    "cc": 2.49,
+    "range_pct": 5.84,
+    "up": 2.9,
+    "down": -2.96
+   },
+   "MOTILALOFS": {
+    "gap": 0.41,
+    "oc": 1.91,
+    "cc": 2.33,
+    "range_pct": 2.52,
+    "up": 2.43,
+    "down": -0.09
+   },
+   "ATHERENERG": {
+    "gap": -0.16,
+    "oc": 1.31,
+    "cc": 1.15,
+    "range_pct": 5.3,
+    "up": 3.62,
+    "down": -1.68
+   },
+   "AARTIPHARM": {
+    "gap": 0.46,
+    "oc": 3.66,
+    "cc": 4.14,
+    "range_pct": 5.27,
+    "up": 4.38,
+    "down": -0.91
+   },
+   "FORCEMOT": {
+    "gap": 0.34,
+    "oc": 0.12,
+    "cc": 0.46,
+    "range_pct": 2.37,
+    "up": 1.59,
+    "down": -0.79
+   },
+   "PVRINOX": {
+    "gap": 0.57,
+    "oc": -1.89,
+    "cc": -1.33,
+    "range_pct": 4.86,
+    "up": 0.86,
+    "down": -4.03
+   }
+  }
+ },
  "wide": [
   {
    "symbol": "PATANJALI",

@@ -1,44 +1,33 @@
-SCORECARD of Tomorrow's Movers: 400 past days (2025-05-07 to 2026-12-16), about 178 liquid stocks ranked each day.
+SCORECARD of Tomorrow's Movers: 400 past days (2025-05-08 to 2026-12-17), about 178 liquid stocks ranked each day.
 Universe: Nifty 500 members (500 in the list) with median daily traded value of at least Rs 100 crore, at least 10,000 trades a day, not closed at a price limit, funds and ETFs removed.
 Each list is made after the close and checked on the next trading day. 'Away' = closing price vs the previous close, up or down.
 
 1) Top 10 of each score variant vs all liquid stocks
                                      top 10, current  top 10, volatility  top 10, volatility+surge  top 10, activity  selected: volatility+surge, max 3 per sector  all liquid stocks
-stock-days                                   4000.00             4000.00                   4000.00           4000.00                                       4000.00           71419.00
-closed 2%+ away from prev close (%)            36.90               44.62                     41.85             33.70                                         42.05              24.28
-closed 4%+ away (%)                            12.82               17.35                     15.80             11.02                                         15.78               5.66
+stock-days                                   4000.00             4000.00                   4000.00           4000.00                                       4000.00           71428.00
+closed 2%+ away from prev close (%)            36.85               44.58                     41.80             33.65                                         41.98              24.19
+closed 4%+ away (%)                            12.80               17.38                     15.80             11.02                                         15.75               5.65
 closed 6%+ away (%)                             4.72                6.28                      5.92              3.72                                          5.92               1.60
-day range 3%+ (%)                              56.03               72.28                     67.80             49.25                                         67.45              30.72
-day range 5%+ (%)                              19.92               29.95                     26.72             16.45                                         26.90               6.96
-average day range (%)                           3.81                4.42                      4.28              3.51                                          4.28               2.70
-of the 4%+ movers, went UP (%)                 56.73               58.36                     55.70             55.78                                         55.15              60.19
+day range 3%+ (%)                              55.90               72.20                     67.70             49.12                                         67.35              30.61
+day range 5%+ (%)                              19.82               29.88                     26.65             16.35                                         26.80               6.90
+average day range (%)                           3.80                4.41                      4.27              3.50                                          4.27               2.70
+of the 4%+ movers, went UP (%)                 57.03               58.56                     55.85             56.01                                         55.40              60.58
 average gap at the open (%)                     0.16                0.24                      0.21              0.14                                          0.20               0.09
-average open-to-close (%)                      -0.12               -0.16                     -0.23             -0.13                                         -0.23              -0.05
-average close vs prev close (%)                 0.04                0.08                     -0.02              0.01                                         -0.03               0.04
-   Lift in 'closed 4%+ away': current 2.3x, volatility 3.1x, volatility+surge 2.8x, activity 1.9x, selected: volatility+surge, max 3 per sector 2.8x
+average open-to-close (%)                      -0.11               -0.16                     -0.22             -0.12                                         -0.22              -0.04
+average close vs prev close (%)                 0.05                0.09                     -0.02              0.02                                         -0.02               0.05
+   Lift in 'closed 4%+ away': current 2.3x, volatility 3.1x, volatility+surge 2.8x, activity 2.0x, selected: volatility+surge, max 3 per sector 2.8x
 
 2) Does the rank matter? (selected list)
                        ranks 1-3  ranks 4-10  ranks 11-20  all liquid
-closed 4%+ away (%)        21.00       13.54         9.30        5.66
-day range 5%+ (%)          39.33       21.57        13.08        6.96
-average day range (%)       5.02        3.96         3.39        2.70
+closed 4%+ away (%)        21.00       13.50         9.28        5.65
+day range 5%+ (%)          39.17       21.50        12.92        6.90
+average day range (%)       5.02        3.95         3.39        2.70
 
 3) Liquidity and sectors of the top 10 picks
    Median daily traded value of the picks: Rs 183 crore (10th percentile Rs 110 crore)
    Most common sectors: Capital Goods (23%), Financial Services (18%), Consumer Durables (7%), Automobile and Auto Components (7%), Consumer Services (6%), Information Technology (6%)
 
 4) The three most recent lists and what happened next (today's move -> next day: gap / close / day range)
-  List of 2026-12-14:
-    SWIGGY        -6.0% -> gap  +0.0% | close  +5.8% | range  8.1%
-    PATANJALI     +6.1% -> gap  +0.3% | close  -6.9% | range 10.7%
-    CUPID         -5.6% -> gap  +0.3% | close  +1.4% | range  8.2%
-    ANGELONE      +4.7% -> gap  +0.3% | close  -1.0% | range  3.4%
-    KARURVYSYA    -2.8% -> gap  +0.4% | close  +1.6% | range  3.6%
-    LODHA         +4.4% -> gap  -0.3% | close  -0.9% | range  2.7%
-    AEGISLOG      -1.9% -> gap  +0.3% | close  +0.5% | range  3.1%
-    GMRAIRPORT    -3.5% -> gap  +0.2% | close  +1.0% | range  2.3%
-    NAM-INDIA     +4.6% -> gap  -0.2% | close  -1.2% | range  3.2%
-    FORCEMOT      +4.2% -> gap  +0.3% | close  +0.4% | range  2.8%
   List of 2026-12-15:
     PATANJALI     -6.9% -> gap  +0.2% | close  +0.1% | range  4.6%
     SWIGGY        +5.8% -> gap  -0.7% | close  +1.5% | range  4.9%
@@ -61,99 +50,110 @@ average day range (%)       5.02        3.96         3.39        2.70
     WOCKPHARMA    -3.6% -> gap  -0.1% | close  -0.3% | range  3.2%
     POLICYBZR     +2.2% -> gap  +0.9% | close  -2.1% | range  3.9%
     TATAELXSI     -3.2% -> gap  -0.8% | close  +3.8% | range  6.6%
+  List of 2026-12-17:
+    PATANJALI     -5.2% -> gap  +0.0% | close  -0.5% | range  1.7%
+    SWIGGY        -4.7% -> gap  +0.5% | close  +1.9% | range  3.3%
+    TATAELXSI     +3.8% -> gap  -2.6% | close  -1.0% | range  4.3%
+    VAML          -5.1% -> gap  +2.1% | close  -3.6% | range  9.7%
+    APLAPOLLO     +5.1% -> gap  +0.0% | close  -1.2% | range  2.7%
+    APARINDS      +5.6% -> gap  +0.4% | close  +4.0% | range  5.3%
+    HFCL          -3.3% -> gap  +0.8% | close  +1.7% | range  3.2%
+    SYRMA         +5.3% -> gap  +0.3% | close  +1.7% | range  2.7%
+    MOTILALOFS    +2.4% -> gap  +0.4% | close  +2.3% | range  2.5%
+    POLICYBZR     -2.2% -> gap  +0.3% | close  +2.5% | range  5.8%
 
 5) DIRECTION CHECK, top 10 picks: next day, by how the stock moved on the list day
            stock-days  closed UP (%)  avg gap (%)  avg open-to-close (%)  avg close vs prev (%)  avg day range (%)  closed 4%+ away (%)
 today_ret                                                                                                                              
-fell 4%+        624.0          52.40         0.20                  -0.00                   0.20               4.84                20.83
-fell 0-4%      1105.0          46.97         0.01                  -0.29                  -0.29               3.99                15.38
-rose 0-4%      1297.0          47.49         0.26                  -0.22                   0.04               3.95                13.11
-rose 4%+        974.0          48.36         0.35                  -0.31                   0.02               4.68                16.53
+fell 4%+        625.0          52.16         0.20                  -0.01                   0.19               4.85                20.80
+fell 0-4%      1104.0          47.19         0.01                  -0.28                  -0.28               3.98                15.31
+rose 0-4%      1297.0          47.49         0.26                  -0.21                   0.05               3.95                13.11
+rose 4%+        974.0          48.56         0.35                  -0.30                   0.04               4.66                16.53
 
 6) ... by how the whole market did on the list day (share of liquid stocks that rose)
                             stock-days  closed UP (%)  avg gap (%)  avg open-to-close (%)  avg close vs prev (%)  avg day range (%)  closed 4%+ away (%)
 adv                                                                                                                                                     
 weak day (under 35% rose)       1070.0          47.29         0.03                  -0.21                  -0.19               4.58                18.22
-mixed day                       1900.0          48.58         0.26                  -0.29                  -0.04               4.12                14.32
-strong day (over 65% rose)      1030.0          48.93         0.28                  -0.13                   0.15               4.26                15.92
+mixed day                       1910.0          48.64         0.26                  -0.29                  -0.03               4.12                14.29
+strong day (over 65% rose)      1020.0          49.12         0.28                  -0.11                   0.17               4.24                15.88
 
 7) ... by sector (sectors with 25 or more picks)
                                    stock-days  closed UP (%)  avg gap (%)  avg open-to-close (%)  avg close vs prev (%)  avg day range (%)  closed 4%+ away (%)
 sector                                                                                                                                                         
 Automobile and Auto Components          269.0          46.10         0.39                  -0.34                   0.05               4.31                14.13
-Capital Goods                           914.0          48.58         0.34                  -0.20                   0.14               4.56                16.96
+Capital Goods                           914.0          48.58         0.34                  -0.19                   0.15               4.56                17.07
 Chemicals                               132.0          47.73         0.32                  -0.42                  -0.10               4.14                17.42
 Construction                             43.0          34.88         0.20                  -0.39                  -0.20               3.73                 9.30
-Consumer Durables                       282.0          48.94         0.18                  -0.06                   0.12               4.12                15.60
-Consumer Services                       252.0          47.62         0.17                  -0.14                   0.03               3.94                10.32
-Fast Moving Consumer Goods              113.0          54.87        -0.17                  -0.09                  -0.35               5.44                29.20
-Financial Services                      708.0          47.32         0.10                  -0.35                  -0.25               3.86                13.70
+Consumer Durables                       280.0          48.93         0.17                  -0.04                   0.13               4.11                15.71
+Consumer Services                       252.0          48.02         0.17                  -0.11                   0.05               3.93                 9.92
+Fast Moving Consumer Goods              114.0          54.39        -0.16                  -0.09                  -0.35               5.41                28.95
+Financial Services                      707.0          47.67         0.10                  -0.33                  -0.23               3.85                13.58
 Healthcare                              114.0          43.86         0.14                  -0.29                  -0.15               3.55                 8.77
-Information Technology                  238.0          48.74         0.17                  -0.41                  -0.24               4.26                16.39
+Information Technology                  239.0          48.54         0.16                  -0.40                  -0.25               4.26                16.32
 Media Entertainment & Publication        83.0          44.58         0.09                  -0.47                  -0.38               4.98                21.69
-Metals & Mining                         207.0          47.83         0.24                   0.06                   0.30               4.17                18.84
+Metals & Mining                         208.0          47.60         0.25                   0.04                   0.28               4.20                18.75
 Oil Gas & Consumable Fuels              151.0          42.38         0.22                  -0.90                  -0.68               5.20                20.53
 Power                                   179.0          58.10        -0.12                   0.21                   0.02               4.02                10.61
-Realty                                  156.0          53.21         0.25                   0.13                   0.37               3.85                14.74
+Realty                                  155.0          53.55         0.25                   0.14                   0.39               3.86                14.84
 Services                                 64.0          48.44         0.10                  -0.50                  -0.41               4.22                 9.38
-Telecommunication                        95.0          50.53         0.30                   0.14                   0.44               5.27                27.37
+Telecommunication                        96.0          51.04         0.31                   0.15                   0.45               5.25                27.08
 
 8) Is it consistent over time? By quarter: top 10 picks vs all liquid stocks
         picks  closed 4%+ away (%)  closed 4%+ away (%) | all  lift 4%+  day range 5%+ (%)  day range 5%+ (%) | all  avg close vs prev (%)  avg close vs prev (%) | all  avg open-to-close (%)  avg open-to-close (%) | all
 day                                                                                                                                                                                                                        
-2025Q2  390.0                12.05                       5.00       2.4              27.18                     7.30                  -0.01                         0.21                  -0.16                         0.08
+2025Q2  380.0                11.84                       4.83       2.5              26.05                     6.64                   0.05                         0.27                  -0.10                         0.14
 2025Q3  640.0                10.62                       3.10       3.4              17.66                     3.75                  -0.21                        -0.07                  -0.32                        -0.16
 2025Q4  620.0                10.16                       2.93       3.5              17.26                     3.83                   0.04                         0.04                  -0.21                        -0.07
 2026Q1  590.0                21.86                       9.70       2.3              32.71                    10.17                  -0.18                        -0.17                  -0.28                        -0.19
 2026Q2  600.0                21.33                       7.32       2.9              35.00                     9.21                   0.57                         0.25                   0.21                         0.09
 2026Q3  650.0                16.92                       4.89       3.5              31.38                     6.23                  -0.24                        -0.04                  -0.46                        -0.09
-2026Q4  510.0                16.86                       6.99       2.4              28.04                     8.80                  -0.17                         0.11                  -0.33                         0.04
+2026Q4  520.0                16.73                       6.98       2.4              28.08                     8.78                  -0.16                         0.12                  -0.32                         0.04
    Look for big, repeated differences across quarters, not small ones. The Nifty 500 list is today's, so older periods use today's members.
 
 9) Liquidity tiers: top 10 picks among stocks that trade at least Rs 40 / 100 / 300 crore a day (median). The list uses Rs 100+. More liquid = easier to trade, but moves less
                                  Rs 40+ cr: picks  Rs 40+ cr: all  Rs 100+ cr: picks  Rs 100+ cr: all  Rs 300+ cr: picks  Rs 300+ cr: all
-closed 4%+ away (%)                         17.15            6.19              15.78             5.66              10.25             5.57
-day range 5%+ (%)                           33.25            8.42              26.90             6.96              14.12             6.04
-average day range (%)                        4.69            2.86               4.28             2.70               3.36             2.56
-average close vs prev close (%)             -0.04            0.04              -0.03             0.04               0.08             0.03
+closed 4%+ away (%)                         17.12            6.18              15.75             5.65              10.20             5.56
+day range 5%+ (%)                           33.15            8.37              26.80             6.90              14.08             6.02
+average day range (%)                        4.68            2.86               4.27             2.70               3.36             2.56
+average close vs prev close (%)             -0.03            0.05              -0.02             0.05               0.10             0.04
 
 10) GAP CHECK: what happened from the open to the close, by the size of the opening gap (you see the gap at 9:15)
 Top 10 picks:
                  stock-days  avg open-to-close (%)  went up (%)  long, net of 0.1% cost (%)  short, net of 0.1% cost (%)  avg day range (%)
 gap                                                                                                                                        
-gap down 2%+          124.0                   0.12        63.71                        0.02                        -0.22               6.31
+gap down 2%+          124.0                   0.14        64.52                        0.04                        -0.24               6.26
 gap down 0.5-2%       449.0                  -0.09        46.77                       -0.19                        -0.01               4.30
-flat                 2127.0                  -0.27        42.36                       -0.37                         0.17               3.90
-gap up 0.5-2%        1110.0                  -0.28        41.53                       -0.38                         0.18               4.44
-gap up 2%+            190.0                   0.04        50.00                       -0.06                        -0.14               6.15
+flat                 2131.0                  -0.27        42.47                       -0.37                         0.17               3.90
+gap up 0.5-2%        1105.0                  -0.26        41.90                       -0.36                         0.16               4.43
+gap up 2%+            191.0                   0.01        49.74                       -0.09                        -0.11               6.17
 All liquid stocks:
                  stock-days  avg open-to-close (%)  went up (%)  long, net of 0.1% cost (%)  short, net of 0.1% cost (%)  avg day range (%)
 gap                                                                                                                                        
-gap down 2%+         1381.0                   0.60        62.93                        0.50                        -0.70               4.21
-gap down 0.5-2%      8603.0                   0.03        50.81                       -0.07                        -0.13               2.92
-flat                46559.0                  -0.08        45.32                       -0.18                        -0.02               2.48
-gap up 0.5-2%       13293.0                  -0.05        45.20                       -0.15                        -0.05               2.97
-gap up 2%+           1583.0                   0.07        50.03                       -0.03                        -0.17               4.27
+gap down 2%+         1381.0                   0.60        63.07                        0.50                        -0.70               4.21
+gap down 0.5-2%      8596.0                   0.03        50.87                       -0.07                        -0.13               2.92
+flat                46570.0                  -0.08        45.46                       -0.18                        -0.02               2.48
+gap up 0.5-2%       13297.0                  -0.04        45.35                       -0.14                        -0.06               2.96
+gap up 2%+           1584.0                   0.07        50.06                       -0.03                        -0.17               4.27
    Uses the official opening price. Real fills at the open are usually worse, so treat small edges with care.
 
 10b) Gap-downs of 2%+ among ALL liquid stocks, in more detail (official open to close)
                stock-days  different days  avg open-to-close (%)  went up (%)  long, net of 0.1% cost (%)  avg day range (%)
 gap                                                                                                                         
 gap down 5%+        140.0            88.0                   0.57        60.00                        0.47               6.41
-gap down 3-5%       384.0           124.0                   0.87        65.62                        0.77               4.38
-gap down 2-3%       857.0           169.0                   0.48        62.19                        0.38               3.78
+gap down 3-5%       383.0           123.0                   0.87        65.80                        0.77               4.37
+gap down 2-3%       858.0           169.0                   0.48        62.35                        0.38               3.78
 ... by how the whole market opened that day (median gap of liquid stocks)
                     stock-days  different days  avg open-to-close (%)  went up (%)  long, net of 0.1% cost (%)  avg day range (%)
 mgap                                                                                                                             
 market opened down       892.0            30.0                   0.93        70.52                        0.83               4.00
-normal                   464.0           194.0                   0.04        49.14                       -0.06               4.52
+normal                   464.0           194.0                   0.05        49.57                       -0.05               4.50
 market opened up          25.0            16.0                  -0.94        48.00                       -1.04               5.97
 ... by how the stock moved the day before
                          stock-days  different days  avg open-to-close (%)  went up (%)  long, net of 0.1% cost (%)  avg day range (%)
 today_ret                                                                                                                             
 fell 4%+ the day before        82.0            34.0                   0.69        64.63                        0.59               5.68
-fell 0-4%                     749.0           158.0                   0.84        67.56                        0.74               4.10
-rose                          550.0           155.0                   0.25        56.36                        0.15               4.15
+fell 0-4%                     750.0           159.0                   0.84        67.60                        0.74               4.10
+rose                          549.0           155.0                   0.25        56.65                        0.15               4.14
 
 10c) Days when the whole market opened DOWN (median gap under -0.5%): do stocks that gapped down 2%+ bounce more than the rest? (official open to close)
                        all liquid stocks  stocks that gapped down 2%+  all other stocks
@@ -164,10 +164,10 @@ went up (%)                        55.30                        71.66           
 
 10c) Days when a NORMAL market open (median gap between -0.5% and +0.5%): do stocks that gapped down 2%+ bounce more than the rest? (official open to close)
                        all liquid stocks  stocks that gapped down 2%+  all other stocks
-stock-days                      59572.00                       488.00          59084.00
+stock-days                      59581.00                       488.00          59093.00
 different days                    336.00                       198.00            336.00
-avg open-to-close (%)              -0.10                        -0.05             -0.10
-went up (%)                        44.89                        48.16             44.86
+avg open-to-close (%)              -0.09                        -0.04             -0.09
+went up (%)                        45.05                        48.57             45.02
 
 10d) Where could you exit? Stocks that gapped down 2%+ on days the whole market opened down (868 stock-days on 26 days), bought at the official open (idealised), using each day's high, low and close
    average best point after the open +2.55%, average worst point -1.43%, reached +1%: 82%, +2%: 60%, +3%: 34%; fell 1%: 49%, 2%: 27%
@@ -200,8 +200,8 @@ stop %             target %  avg % net  win %  hit target %  stopped %
                  Nifty opened 1%+ down         738              12                   1.15        74.12             1.05
               Nifty opened 0.75%+ down         813              19                   1.01        71.71             0.91
                Nifty opened 0.5%+ down         905              36                   0.95        70.72             0.85
-              Nifty opened 0.25%+ down        1026              75                   0.90        68.52             0.80
-Nifty opened between -0.25% and +0.25%         288             125                  -0.14        47.57            -0.24
+              Nifty opened 0.25%+ down        1028              76                   0.90        68.48             0.80
+Nifty opened between -0.25% and +0.25%         286             124                  -0.13        47.90            -0.23
                 Nifty opened 0.25%+ up          65              39                  -0.91        43.08            -1.01
    Compare with the rule used above (the median stock gap), which you cannot see as easily.
 
@@ -211,8 +211,8 @@ Nifty opened between -0.25% and +0.25%         288             125              
                 Nifty opened 0.75%+ up        1018              21                   0.11          49.12                   -0.21
                  Nifty opened 0.5%+ up        1113              38                   0.14          48.61                   -0.24
                 Nifty opened 0.25%+ up        1201              83                   0.13          48.88                   -0.23
-Nifty opened between -0.25% and +0.25%         337             149                  -0.20          51.93                    0.10
-              Nifty opened 0.25%+ down          73              45                   0.05          54.79                   -0.15
+Nifty opened between -0.25% and +0.25%         336             148                  -0.18          51.79                    0.08
+              Nifty opened 0.25%+ down          74              46                  -0.06          55.41                   -0.04
 
 10f) Is the 9:15 rule steady? Nifty opened 0.5%+ down, stock gapped down 2%+, by quarter (official open to close)
         stock-days  different days  avg open-to-close (%)  went up (%)  net of cost (%)
