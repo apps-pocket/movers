@@ -651,13 +651,9 @@ def build_view(latest):
     wide = latest.get("sector_picks") or []
     tier = CFG["sector_min_median_turnover_cr"]
     view = {"lists": {"wide": {"title": "More movement", "sub": "Small and mid-size stocks that can move more. Riskier, because fewer people trade them.",
-                               "note": f"All NSE stocks that trade Rs {tier:g} crore or more a day", "picks": wide or easy,
-                               "title_hi": "ज़्यादा उतार-चढ़ाव", "sub_hi": "छोटे और मझोले शेयर जो ज़्यादा चल सकते हैं। जोखिम ज़्यादा, क्योंकि इनमें कारोबार कम होता है।",
-                               "note_hi": f"NSE के वे सभी शेयर जिनमें रोज़ Rs {tier:g} करोड़ या ज़्यादा का कारोबार होता है"},
+                               "note": f"All NSE stocks that trade Rs {tier:g} crore or more a day", "picks": wide or easy},
                       "easy": {"title": "Easy to trade", "sub": "Large stocks, less risky. Easy to buy and sell.",
-                               "note": f"Nifty 500 stocks that trade Rs {CFG['min_median_turnover_cr']:g} crore or more a day", "picks": easy,
-                               "title_hi": "आसान ट्रेडिंग", "sub_hi": "बड़े शेयर, कम जोखिम। आसानी से खरीद-बिक्री।",
-                               "note_hi": f"Nifty 500 के वे शेयर जिनमें रोज़ Rs {CFG['min_median_turnover_cr']:g} करोड़ या ज़्यादा का कारोबार होता है"}},
+                               "note": f"Nifty 500 stocks that trade Rs {CFG['min_median_turnover_cr']:g} crore or more a day", "picks": easy}},
             "sectors": {"wide": latest.get("sector_all", []), "easy": latest.get("sector_all_easy", [])},
             "high52_note": f"Rs {CFG['screen_min_median_turnover_cr']:g} crore or more a day", "indices": idx,
             "high52": [{"rank": i, "symbol": x["symbol"], "sector": x.get("sector"), "close": x.get("close"), "today_ret": x.get("today_ret"),
@@ -2034,22 +2030,6 @@ def wide_history(P, pn, dates, days=45):
     print(f"More movement history: {n_new} lists saved, {n_res} results filled.")
 
 
-def _why_hi(usual, vol):
-    try:
-        t = f"आम दिन में लगभग {float(usual):.1f}% उतार-चढ़ाव करता है"
-    except (TypeError, ValueError):
-        return "आम दिन में काफ़ी चलता है।"
-    if vol is None or not np.isfinite(vol):
-        return t + "।"
-    if vol >= 1.5:
-        t += f" और आज इसका वॉल्यूम सामान्य से {vol:.1f} गुना रहा"
-    elif vol >= 0.8:
-        t += ", आज वॉल्यूम सामान्य रहा"
-    else:
-        t += ", पर आज कारोबार सामान्य से कम रहा"
-    return t + "।"
-
-
 def _stocks_in(view):
     """Every stock dict in the view (lists, sector windows, 52-week highs)."""
     for l in view.get("lists", {}).values():
@@ -2061,7 +2041,7 @@ def _stocks_in(view):
 
 
 def attach_charts(view, P):
-    """30-day price line and 52-week low/high for every stock shown, plus Hindi text."""
+    """30-day price line and 52-week low/high for every stock shown."""
     cache = {}
     for d in _stocks_in(view):
         sym = d.get("symbol")
@@ -2072,12 +2052,6 @@ def attach_charts(view, P):
             else:
                 cache[sym] = {"sp": [round(float(v), 2) for v in a["c"][-30:]], "lo52": round(float(np.min(a["l"][-250:])), 2), "hi52": round(float(np.max(a["h"][-250:])), 2)}
         d.update(cache[sym])
-        if not d.get("why_hi"):
-            w_ = str(d.get("why", ""))
-            if " · " in w_:  # the 52-week-high list
-                d["why_hi"] = ("नया 52-सप्ताह का उच्च स्तर" if w_.startswith("New") else "52-सप्ताह के उच्च स्तर के पास") + (f" · वॉल्यूम सामान्य से {d['volume_x']:.1f} गुना" if d.get("volume_x") else "")
-            else:
-                d["why_hi"] = _why_hi(d.get("usual_move"), d.get("volume_x"))
 
 
 INDEX_STRIP = (("^NSEI", "Nifty 50"), ("^NSEBANK", "Bank Nifty"), ("^INDIAVIX", "India VIX"))
