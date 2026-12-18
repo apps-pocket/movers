@@ -708,7 +708,7 @@ NR7 within 10% of the 52-week high   7801     409.55                3.04        
 
 37) 52-week high. Entry at the next day's open, then the close 5, 10 and 20 trading days later. 'vs all stocks' = minus the average of all genuinely traded stocks on the same days
                                       group  cases  days  per month  avg 5 days (%)  avg 10 days (%)  avg 20 days (%)  10 days vs all stocks (%)  20 days vs all stocks (%)  up after 10 days (%)  worst dip in 10 days (%)  best rise in 10 days (%)
-                all stock-days (comparison) 219599   390   11528.95            0.04             0.15             0.30                      -0.00                       0.00                 47.21                     -5.36                      5.94
+                all stock-days (comparison) 219599   390   11528.95            0.04             0.15             0.30                       0.00                       0.00                 47.21                     -5.36                      5.94
                      new 52-week high today   7345   384     385.61           -0.16             0.03             0.55                       0.35                       1.15                 48.18                     -6.40                      6.55
              new 52-week high, volume 1.5x+   3171   382     166.48           -0.04             0.07             0.54                       0.25                       0.99                 47.15                     -6.61                      6.98
 within 3% of the 52-week high (no new high)   7860   387     412.65           -0.02            -0.03             0.01                       0.50                       0.95                 48.16                     -4.95                      5.05
@@ -756,13 +756,13 @@ median traded a day   list  stocks to choose from  closed 4%+ away (%)  8%+ (%) 
 INDEX GAP TEST with many years of daily data (Yahoo): index opens below the previous close, then what happens from the open to the close?
 An index is the most liquid thing you can trade (futures / index ETFs), so a pattern here would be far easier to use than one in single stocks.
 
-Nifty 50: 3671 trading days from 2012-01-04 to 2026-12-16
+Nifty 50: 3672 trading days from 2012-01-04 to 2026-12-17
                    days  avg open-to-close (%)  went up (%)  avg day range (%)
 gap                                                                           
 gap down 1.5%+     50.0                   0.18        52.00               2.63
 gap down 1-1.5%    51.0                   0.14        62.75               1.66
 gap down 0.5-1%   221.0                   0.04        50.23               1.28
-flat             2783.0                  -0.08        45.49               1.03
+flat             2784.0                  -0.08        45.51               1.03
 gap up 0.5-1%     435.0                   0.03        53.79               1.20
 gap up 1%+        131.0                  -0.18        48.09               1.75
 Nifty 50: gap-downs of 0.5%+ year by year (is it steady?)
@@ -784,13 +784,13 @@ year
 2025           15.0                   0.34        73.33
 2026           35.0                   0.18        62.86
 
-Nifty Bank: 3681 trading days from 2012-01-03 to 2026-12-16
+Nifty Bank: 3682 trading days from 2012-01-03 to 2026-12-17
                    days  avg open-to-close (%)  went up (%)  avg day range (%)
 gap                                                                           
 gap down 1.5%+     74.0                   0.19        52.70               3.38
 gap down 1-1.5%   108.0                   0.18        53.70               2.10
 gap down 0.5-1%   260.0                  -0.02        48.85               1.78
-flat             2531.0                  -0.05        47.49               1.40
+flat             2532.0                  -0.05        47.51               1.40
 gap up 0.5-1%     495.0                   0.02        49.09               1.73
 gap up 1%+        213.0                  -0.15        50.23               2.53
 Nifty Bank: gap-downs of 0.5%+ year by year (is it steady?)

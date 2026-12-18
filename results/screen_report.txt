@@ -18,7 +18,7 @@ NR7 within 10% of the 52-week high   7801     409.55                3.04        
 
 37) 52-week high. Entry at the next day's open, then the close 5, 10 and 20 trading days later. 'vs all stocks' = minus the average of all genuinely traded stocks on the same days
                                       group  cases  days  per month  avg 5 days (%)  avg 10 days (%)  avg 20 days (%)  10 days vs all stocks (%)  20 days vs all stocks (%)  up after 10 days (%)  worst dip in 10 days (%)  best rise in 10 days (%)
-                all stock-days (comparison) 219599   390   11528.95            0.04             0.15             0.30                      -0.00                       0.00                 47.21                     -5.36                      5.94
+                all stock-days (comparison) 219599   390   11528.95            0.04             0.15             0.30                       0.00                       0.00                 47.21                     -5.36                      5.94
                      new 52-week high today   7345   384     385.61           -0.16             0.03             0.55                       0.35                       1.15                 48.18                     -6.40                      6.55
              new 52-week high, volume 1.5x+   3171   382     166.48           -0.04             0.07             0.54                       0.25                       0.99                 47.15                     -6.61                      6.98
 within 3% of the 52-week high (no new high)   7860   387     412.65           -0.02            -0.03             0.01                       0.50                       0.95                 48.16                     -4.95                      5.05
