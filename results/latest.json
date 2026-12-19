@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-18",
- "generated_at": "19 Dec 2026, 03:40 AM IST",
+ "generated_at": "19 Dec 2026, 08:13 AM IST",
  "market": {
   "stocks_scanned": 2319,
   "pct_above_50dma": 43.9,
@@ -1923,7 +1923,9 @@
      "lo52": 2013.0,
      "hi52": 2975.0
     }
-   ]
+   ],
+   "index_move": 1.35,
+   "index_name": "Nifty IT"
   },
   {
    "name": "Realty",
@@ -2196,7 +2198,9 @@
      "lo52": 489.4,
      "hi52": 816.0
     }
-   ]
+   ],
+   "index_move": -1.83,
+   "index_name": "Nifty Realty"
   },
   {
    "name": "Healthcare",
@@ -2469,7 +2473,9 @@
      "lo52": 783.85,
      "hi52": 2184.0
     }
-   ]
+   ],
+   "index_move": 1.48,
+   "index_name": "Nifty Pharma"
   },
   {
    "name": "Oil Gas & Consumable Fuels",
@@ -2742,7 +2748,9 @@
      "lo52": 396.3,
      "hi52": 531.0
     }
-   ]
+   ],
+   "index_move": 0.31,
+   "index_name": "Nifty Energy"
   },
   {
    "name": "Financial Services",
@@ -3561,7 +3569,9 @@
      "lo52": 979.1,
      "hi52": 1306.2
     }
-   ]
+   ],
+   "index_move": 0.41,
+   "index_name": "Nifty Metal"
   },
   {
    "name": "Construction",
@@ -4530,7 +4540,9 @@
      "lo52": 1210.8,
      "hi52": 1563.4
     }
-   ]
+   ],
+   "index_move": 0.45,
+   "index_name": "Nifty FMCG"
   },
   {
    "name": "Services",
@@ -5763,7 +5775,9 @@
      "lo52": 102.82,
      "hi52": 174.98
     }
-   ]
+   ],
+   "index_move": -0.14,
+   "index_name": "Nifty Auto"
   },
   {
    "name": "Power",
@@ -6311,7 +6325,9 @@
      "lo52": 1976.8,
      "hi52": 3350.0
     }
-   ]
+   ],
+   "index_move": 1.35,
+   "index_name": "Nifty IT"
   },
   {
    "name": "Realty",
@@ -6496,7 +6512,9 @@
      "lo52": 489.4,
      "hi52": 816.0
     }
-   ]
+   ],
+   "index_move": -1.83,
+   "index_name": "Nifty Realty"
   },
   {
    "name": "Healthcare",
@@ -6769,7 +6787,9 @@
      "lo52": 1165.7,
      "hi52": 1594.9
     }
-   ]
+   ],
+   "index_move": 1.48,
+   "index_name": "Nifty Pharma"
   },
   {
    "name": "Oil Gas & Consumable Fuels",
@@ -7042,7 +7062,9 @@
      "lo52": 1152.2,
      "hi52": 1611.8
     }
-   ]
+   ],
+   "index_move": 0.31,
+   "index_name": "Nifty Energy"
   },
   {
    "name": "Financial Services",
@@ -7861,7 +7883,9 @@
      "lo52": 316.27,
      "hi52": 664.03
     }
-   ]
+   ],
+   "index_move": 0.41,
+   "index_name": "Nifty Metal"
   },
   {
    "name": "Construction",
@@ -8654,7 +8678,9 @@
      "lo52": 708.3,
      "hi52": 972.0
     }
-   ]
+   ],
+   "index_move": 0.45,
+   "index_name": "Nifty FMCG"
   },
   {
    "name": "Services",
@@ -9667,7 +9693,9 @@
      "lo52": 1366.7,
      "hi52": 2295.0
     }
-   ]
+   ],
+   "index_move": -0.14,
+   "index_name": "Nifty Auto"
   },
   {
    "name": "Power",
@@ -10735,8 +10763,53 @@
   "stocks": 568
  },
  "indices": {
-  "strip": [],
-  "sector": {}
+  "strip": [
+   {
+    "name": "Nifty 50",
+    "close": 25728.55,
+    "chg": 0.27
+   },
+   {
+    "name": "Bank Nifty",
+    "close": 63909.6,
+    "chg": 0.52
+   },
+   {
+    "name": "India VIX",
+    "close": 13.39,
+    "chg": -5.44
+   }
+  ],
+  "sector": {
+   "Information Technology": {
+    "name": "Nifty IT",
+    "chg": 1.35
+   },
+   "Automobile and Auto Components": {
+    "name": "Nifty Auto",
+    "chg": -0.14
+   },
+   "Fast Moving Consumer Goods": {
+    "name": "Nifty FMCG",
+    "chg": 0.45
+   },
+   "Metals & Mining": {
+    "name": "Nifty Metal",
+    "chg": 0.41
+   },
+   "Realty": {
+    "name": "Nifty Realty",
+    "chg": -1.83
+   },
+   "Healthcare": {
+    "name": "Nifty Pharma",
+    "chg": 1.48
+   },
+   "Oil Gas & Consumable Fuels": {
+    "name": "Nifty Energy",
+    "chg": 0.31
+   }
+  }
  },
  "view": {
   "lists": {
@@ -13088,7 +13161,9 @@
        "lo52": 2013.0,
        "hi52": 2975.0
       }
-     ]
+     ],
+     "index_move": 1.35,
+     "index_name": "Nifty IT"
     },
     {
      "name": "Realty",
@@ -13361,7 +13436,9 @@
        "lo52": 489.4,
        "hi52": 816.0
       }
-     ]
+     ],
+     "index_move": -1.83,
+     "index_name": "Nifty Realty"
     },
     {
      "name": "Healthcare",
@@ -13634,7 +13711,9 @@
        "lo52": 783.85,
        "hi52": 2184.0
       }
-     ]
+     ],
+     "index_move": 1.48,
+     "index_name": "Nifty Pharma"
     },
     {
      "name": "Oil Gas & Consumable Fuels",
@@ -13907,7 +13986,9 @@
        "lo52": 396.3,
        "hi52": 531.0
       }
-     ]
+     ],
+     "index_move": 0.31,
+     "index_name": "Nifty Energy"
     },
     {
      "name": "Financial Services",
@@ -14726,7 +14807,9 @@
        "lo52": 979.1,
        "hi52": 1306.2
       }
-     ]
+     ],
+     "index_move": 0.41,
+     "index_name": "Nifty Metal"
     },
     {
      "name": "Construction",
@@ -15695,7 +15778,9 @@
        "lo52": 1210.8,
        "hi52": 1563.4
       }
-     ]
+     ],
+     "index_move": 0.45,
+     "index_name": "Nifty FMCG"
     },
     {
      "name": "Services",
@@ -16928,7 +17013,9 @@
        "lo52": 102.82,
        "hi52": 174.98
       }
-     ]
+     ],
+     "index_move": -0.14,
+     "index_name": "Nifty Auto"
     },
     {
      "name": "Power",
@@ -17476,7 +17563,9 @@
        "lo52": 1976.8,
        "hi52": 3350.0
       }
-     ]
+     ],
+     "index_move": 1.35,
+     "index_name": "Nifty IT"
     },
     {
      "name": "Realty",
@@ -17661,7 +17750,9 @@
        "lo52": 489.4,
        "hi52": 816.0
       }
-     ]
+     ],
+     "index_move": -1.83,
+     "index_name": "Nifty Realty"
     },
     {
      "name": "Healthcare",
@@ -17934,7 +18025,9 @@
        "lo52": 1165.7,
        "hi52": 1594.9
       }
-     ]
+     ],
+     "index_move": 1.48,
+     "index_name": "Nifty Pharma"
     },
     {
      "name": "Oil Gas & Consumable Fuels",
@@ -18207,7 +18300,9 @@
        "lo52": 1152.2,
        "hi52": 1611.8
       }
-     ]
+     ],
+     "index_move": 0.31,
+     "index_name": "Nifty Energy"
     },
     {
      "name": "Financial Services",
@@ -19026,7 +19121,9 @@
        "lo52": 316.27,
        "hi52": 664.03
       }
-     ]
+     ],
+     "index_move": 0.41,
+     "index_name": "Nifty Metal"
     },
     {
      "name": "Construction",
@@ -19819,7 +19916,9 @@
        "lo52": 708.3,
        "hi52": 972.0
       }
-     ]
+     ],
+     "index_move": 0.45,
+     "index_name": "Nifty FMCG"
     },
     {
      "name": "Services",
@@ -20832,7 +20931,9 @@
        "lo52": 1366.7,
        "hi52": 2295.0
       }
-     ]
+     ],
+     "index_move": -0.14,
+     "index_name": "Nifty Auto"
     },
     {
      "name": "Power",
@@ -21111,8 +21212,53 @@
   },
   "high52_note": "Rs 15 crore or more a day",
   "indices": {
-   "strip": [],
-   "sector": {}
+   "strip": [
+    {
+     "name": "Nifty 50",
+     "close": 25728.55,
+     "chg": 0.27
+    },
+    {
+     "name": "Bank Nifty",
+     "close": 63909.6,
+     "chg": 0.52
+    },
+    {
+     "name": "India VIX",
+     "close": 13.39,
+     "chg": -5.44
+    }
+   ],
+   "sector": {
+    "Information Technology": {
+     "name": "Nifty IT",
+     "chg": 1.35
+    },
+    "Automobile and Auto Components": {
+     "name": "Nifty Auto",
+     "chg": -0.14
+    },
+    "Fast Moving Consumer Goods": {
+     "name": "Nifty FMCG",
+     "chg": 0.45
+    },
+    "Metals & Mining": {
+     "name": "Nifty Metal",
+     "chg": 0.41
+    },
+    "Realty": {
+     "name": "Nifty Realty",
+     "chg": -1.83
+    },
+    "Healthcare": {
+     "name": "Nifty Pharma",
+     "chg": 1.48
+    },
+    "Oil Gas & Consumable Fuels": {
+     "name": "Nifty Energy",
+     "chg": 0.31
+    }
+   }
   },
   "high52": [
    {
