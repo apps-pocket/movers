@@ -881,5 +881,42 @@
    "today_ret": 1.6,
    "score": 79.515
   }
+ ],
+ "swing": [
+  {
+   "symbol": "STYLEBAAZA",
+   "sector": null,
+   "close": 508.1
+  },
+  {
+   "symbol": "JAMNAAUTO",
+   "sector": "Automobile and Auto Components",
+   "close": 143.8
+  },
+  {
+   "symbol": "LICHSGFIN",
+   "sector": "Financial Services",
+   "close": 605.5
+  },
+  {
+   "symbol": "APLAPOLLO",
+   "sector": "Capital Goods",
+   "close": 2250.2
+  },
+  {
+   "symbol": "ABDL",
+   "sector": "Fast Moving Consumer Goods",
+   "close": 789.4
+  },
+  {
+   "symbol": "KALYANKJIL",
+   "sector": "Consumer Durables",
+   "close": 708.15
+  },
+  {
+   "symbol": "SGMART",
+   "sector": "Metals & Mining",
+   "close": 975.6
+  }
  ]
 }

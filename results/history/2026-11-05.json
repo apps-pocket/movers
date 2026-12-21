@@ -881,5 +881,57 @@
    "today_ret": 5.937,
    "score": 74.579
   }
+ ],
+ "swing": [
+  {
+   "symbol": "UNOMINDA",
+   "sector": "Automobile and Auto Components",
+   "close": 1335.0
+  },
+  {
+   "symbol": "LGEINDIA",
+   "sector": "Consumer Durables",
+   "close": 1764.0
+  },
+  {
+   "symbol": "SAREGAMA",
+   "sector": "Media Entertainment & Publication",
+   "close": 628.0
+  },
+  {
+   "symbol": "ROLEXRINGS",
+   "sector": null,
+   "close": 206.5
+  },
+  {
+   "symbol": "NYKAA",
+   "sector": "Consumer Services",
+   "close": 350.3
+  },
+  {
+   "symbol": "LENSKART",
+   "sector": "Consumer Services",
+   "close": 721.1
+  },
+  {
+   "symbol": "AUROPHARMA",
+   "sector": "Healthcare",
+   "close": 1785.0
+  },
+  {
+   "symbol": "ICICIBANK",
+   "sector": "Financial Services",
+   "close": 1500.0
+  },
+  {
+   "symbol": "MOTILALOFS",
+   "sector": "Financial Services",
+   "close": 1095.0
+  },
+  {
+   "symbol": "EMCURE",
+   "sector": "Healthcare",
+   "close": 2233.0
+  }
  ]
 }

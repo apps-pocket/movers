@@ -881,5 +881,37 @@
    "today_ret": 1.499,
    "score": 74.405
   }
+ ],
+ "swing": [
+  {
+   "symbol": "SAILIFE",
+   "sector": "Healthcare",
+   "close": 1768.0
+  },
+  {
+   "symbol": "GLENMARK",
+   "sector": "Healthcare",
+   "close": 2590.0
+  },
+  {
+   "symbol": "ENTERO",
+   "sector": "Consumer Services",
+   "close": 1909.0
+  },
+  {
+   "symbol": "SHYAMMETL",
+   "sector": "Capital Goods",
+   "close": 1300.0
+  },
+  {
+   "symbol": "LUMAXTECH",
+   "sector": "Automobile and Auto Components",
+   "close": 2339.0
+  },
+  {
+   "symbol": "MOTILALOFS",
+   "sector": "Financial Services",
+   "close": 1102.0
+  }
  ]
 }

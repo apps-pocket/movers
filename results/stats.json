@@ -10,58 +10,58 @@
   {
    "lo": -5,
    "hi": -3,
-   "n": 384,
-   "avg_oc": 0.75,
-   "pos_pct": 65.1
+   "n": 359,
+   "avg_oc": 0.59,
+   "pos_pct": 62.7
   },
   {
    "lo": -3,
    "hi": -2,
-   "n": 843,
-   "avg_oc": 0.48,
-   "pos_pct": 61.9
+   "n": 783,
+   "avg_oc": 0.34,
+   "pos_pct": 59.3
   },
   {
    "lo": -2,
    "hi": -1,
-   "n": 2891,
-   "avg_oc": 0.01,
-   "pos_pct": 50.7
+   "n": 2836,
+   "avg_oc": -0.03,
+   "pos_pct": 49.9
   },
   {
    "lo": -1,
    "hi": -0.5,
-   "n": 5417,
+   "n": 5433,
    "avg_oc": 0.04,
-   "pos_pct": 51.1
+   "pos_pct": 51.0
   },
   {
    "lo": -0.5,
    "hi": 0.5,
-   "n": 46098,
+   "n": 46207,
    "avg_oc": -0.08,
-   "pos_pct": 45.6
+   "pos_pct": 45.5
   },
   {
    "lo": 0.5,
    "hi": 1,
-   "n": 10125,
-   "avg_oc": -0.05,
-   "pos_pct": 44.3
+   "n": 10146,
+   "avg_oc": -0.06,
+   "pos_pct": 44.2
   },
   {
    "lo": 1,
    "hi": 2,
-   "n": 3927,
-   "avg_oc": -0.0,
-   "pos_pct": 47.4
+   "n": 3931,
+   "avg_oc": -0.01,
+   "pos_pct": 47.3
   },
   {
    "lo": 2,
    "hi": 3,
-   "n": 892,
+   "n": 894,
    "avg_oc": 0.1,
-   "pos_pct": 50.8
+   "pos_pct": 50.9
   },
   {
    "lo": 3,
@@ -82,23 +82,23 @@
   {
    "lo": -5,
    "hi": -3,
-   "n": 46,
-   "avg_oc": 0.82,
-   "pos_pct": 73.9
+   "n": 44,
+   "avg_oc": 0.72,
+   "pos_pct": 72.7
   },
   {
    "lo": -3,
    "hi": -2,
-   "n": 60,
-   "avg_oc": 0.48,
-   "pos_pct": 65.0
+   "n": 55,
+   "avg_oc": 0.34,
+   "pos_pct": 63.6
   },
   {
    "lo": -2,
    "hi": -1,
-   "n": 172,
-   "avg_oc": 0.07,
-   "pos_pct": 48.3
+   "n": 170,
+   "avg_oc": 0.04,
+   "pos_pct": 47.6
   },
   {
    "lo": -1,
@@ -110,23 +110,23 @@
   {
    "lo": -0.5,
    "hi": 0.5,
-   "n": 2092,
+   "n": 2098,
    "avg_oc": -0.28,
-   "pos_pct": 42.4
+   "pos_pct": 42.5
   },
   {
    "lo": 0.5,
    "hi": 1,
-   "n": 752,
+   "n": 754,
    "avg_oc": -0.22,
    "pos_pct": 43.2
   },
   {
    "lo": 1,
    "hi": 2,
-   "n": 400,
-   "avg_oc": -0.21,
-   "pos_pct": 41.0
+   "n": 401,
+   "avg_oc": -0.22,
+   "pos_pct": 40.9
   },
   {
    "lo": 2,
@@ -145,84 +145,84 @@
  ],
  "list_rates_10": {
   "cc>=2": 41.98,
-  "cc>=4": 15.75,
-  "cc>=6": 5.92,
-  "cc>=8": 2.83,
+  "cc>=4": 15.8,
+  "cc>=6": 5.95,
+  "cc>=8": 2.85,
   "cc>=10": 1.43,
   "cc>=15": 0.45,
-  "range>=5": 26.8,
-  "range>=8": 6.78,
+  "range>=5": 26.77,
+  "range>=8": 6.8,
   "range>=12": 1.5
  },
  "list_rates": {
-  "cc>=2": 37.38,
-  "cc>=4": 12.51,
-  "cc>=6": 4.41,
-  "cc>=8": 1.94,
+  "cc>=2": 37.4,
+  "cc>=4": 12.54,
+  "cc>=6": 4.42,
+  "cc>=8": 1.95,
   "cc>=10": 1.0,
   "cc>=15": 0.27,
-  "range>=5": 19.86,
-  "range>=8": 4.42,
+  "range>=5": 19.84,
+  "range>=8": 4.44,
   "range>=12": 0.89
  },
  "universe_rates": {
-  "cc>=2": 24.19,
-  "cc>=4": 5.65,
-  "cc>=6": 1.6,
+  "cc>=2": 24.21,
+  "cc>=4": 5.67,
+  "cc>=6": 1.61,
   "cc>=8": 0.58,
   "cc>=10": 0.25,
   "cc>=15": 0.06,
-  "range>=5": 6.9,
+  "range>=5": 6.89,
   "range>=8": 1.03,
   "range>=12": 0.19
  },
  "source": "scorecard of 400 past lists, liquid universe",
- "asof": "2026-12-18",
+ "asof": "2026-12-21",
  "sc_version": "13",
  "bounce": {
   "rows": [
    {
-    "n": 1028,
-    "days": 76,
-    "avg": 0.9,
-    "up": 68.5,
-    "net": 0.8,
-    "day_avg": 0.28,
-    "days_pos": 61.0,
-    "net_ex3": 0.77,
+    "n": 935,
+    "days": 75,
+    "avg": 0.75,
+    "up": 65.9,
+    "net": 0.65,
+    "day_avg": 0.25,
+    "days_pos": 60.0,
+    "net_ex3": 0.62,
     "thr": -0.25
    },
    {
-    "n": 905,
-    "days": 36,
-    "avg": 0.95,
-    "up": 70.7,
-    "net": 0.85,
-    "day_avg": 0.29,
-    "days_pos": 64.0,
-    "net_ex3": 0.65,
+    "n": 812,
+    "days": 35,
+    "avg": 0.79,
+    "up": 68.0,
+    "net": 0.69,
+    "day_avg": 0.23,
+    "days_pos": 63.0,
+    "net_ex3": 0.45,
     "thr": -0.5
    },
    {
-    "n": 813,
-    "days": 19,
-    "avg": 1.01,
-    "up": 71.7,
-    "net": 0.91,
-    "day_avg": 0.41,
-    "days_pos": 63.0,
-    "net_ex3": 0.5,
+    "n": 720,
+    "days": 18,
+    "avg": 0.83,
+    "up": 68.8,
+    "net": 0.73,
+    "day_avg": 0.3,
+    "days_pos": 61.0,
+    "net_ex3": 0.12,
     "thr": -0.75
    },
    {
-    "n": 738,
-    "days": 12,
-    "avg": 1.15,
-    "up": 74.1,
-    "net": 1.05,
-    "day_avg": 0.78,
-    "days_pos": 58.0,
-    "net_ex3": 0.63,
+    "n": 645,
+    "days": 11,
+    "avg": 0.97,
+    "up": 71.2,
+    "net": 0.87,
+    "day_avg": 0.63,
+    "days_pos": 55.0,
+    "net_ex3": 0.22,
     "thr": -1.0
    },
    {
@@ -238,14 +238,14 @@
    }
   ],
   "flat": {
-   "n": 286,
-   "days": 124,
-   "avg": -0.13,
-   "up": 47.9,
-   "net": -0.23,
-   "day_avg": -0.24,
+   "n": 288,
+   "days": 125,
+   "avg": -0.12,
+   "up": 48.3,
+   "net": -0.22,
+   "day_avg": -0.23,
    "days_pos": 47.0,
-   "net_ex3": -0.38
+   "net_ex3": -0.37
   },
   "up": {
    "n": 65,
@@ -258,38 +258,38 @@
    "net_ex3": -1.39
   },
   "mild": {
-   "n": 286,
-   "days": 124,
-   "avg": -0.13,
-   "up": 47.9,
-   "net": -0.23,
-   "day_avg": -0.24,
+   "n": 288,
+   "days": 125,
+   "avg": -0.12,
+   "up": 48.3,
+   "net": -0.22,
+   "day_avg": -0.23,
    "days_pos": 47.0,
-   "net_ex3": -0.38
+   "net_ex3": -0.37
   },
   "by_gap": [
    {
-    "n": 606,
-    "days": 34,
-    "avg": 0.71,
-    "up": 67.0,
-    "net": 0.61,
-    "day_avg": 0.68,
-    "days_pos": 62.0,
-    "net_ex3": 0.58,
+    "n": 543,
+    "days": 33,
+    "avg": 0.53,
+    "up": 63.7,
+    "net": 0.43,
+    "day_avg": 0.63,
+    "days_pos": 61.0,
+    "net_ex3": 0.4,
     "lab": "2% to 3%",
     "lo": -3,
     "hi": -2
    },
    {
-    "n": 251,
-    "days": 28,
-    "avg": 1.39,
-    "up": 77.7,
-    "net": 1.29,
-    "day_avg": -0.47,
-    "days_pos": 54.0,
-    "net_ex3": 1.06,
+    "n": 221,
+    "days": 27,
+    "avg": 1.21,
+    "up": 75.6,
+    "net": 1.11,
+    "day_avg": -0.59,
+    "days_pos": 52.0,
+    "net_ex3": 0.93,
     "lab": "3% to 5%",
     "lo": -5,
     "hi": -3
@@ -310,12 +310,12 @@
   ],
   "quarters": [
    {
-    "n": 189,
-    "days": 2,
-    "avg": 2.32,
-    "up": 96.3,
-    "net": 2.22,
-    "day_avg": 2.32,
+    "n": 96,
+    "days": 1,
+    "avg": 2.26,
+    "up": 97.9,
+    "net": 2.16,
+    "day_avg": 2.26,
     "days_pos": 100.0,
     "net_ex3": null,
     "q": "2025Q2"
@@ -376,39 +376,39 @@
     "q": "2026Q4"
    }
   ],
-  "days_per_month": 2.1,
+  "days_per_month": 2.0,
   "days_per_month_025": 4.6,
-  "period": "2025-05-09 to 2026-12-18",
+  "period": "2025-05-12 to 2026-12-21",
   "exits": [
    {
     "stop": "No stop, sell at the close",
-    "avg": 0.9,
-    "win": 70.0,
+    "avg": 0.74,
+    "win": 67.0,
     "stopped": null
    },
    {
     "stop": "Stop 1% below the open, then sell at the close",
-    "avg": 0.61,
-    "win": 48.0,
-    "stopped": 49.0
+    "avg": 0.46,
+    "win": 44.0,
+    "stopped": 53.0
    },
    {
     "stop": "Stop 1.5% below the open, then sell at the close",
-    "avg": 0.7,
-    "win": 58.0,
-    "stopped": 37.0
+    "avg": 0.54,
+    "win": 54.0,
+    "stopped": 39.0
    },
    {
     "stop": "Stop 2% below the open, then sell at the close",
-    "avg": 0.79,
-    "win": 64.0,
-    "stopped": 27.0
+    "avg": 0.63,
+    "win": 61.0,
+    "stopped": 29.0
    },
    {
     "stop": "Stop 3% below the open, then sell at the close",
-    "avg": 0.89,
-    "win": 70.0,
-    "stopped": 14.0
+    "avg": 0.73,
+    "win": 67.0,
+    "stopped": 15.0
    }
   ]
  }

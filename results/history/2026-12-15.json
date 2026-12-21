@@ -881,5 +881,57 @@
    "today_ret": -3.974,
    "score": 80.976
   }
+ ],
+ "swing": [
+  {
+   "symbol": "RKFORGE",
+   "sector": "Automobile and Auto Components",
+   "close": 910.55
+  },
+  {
+   "symbol": "MINDACORP",
+   "sector": "Automobile and Auto Components",
+   "close": 788.2
+  },
+  {
+   "symbol": "GOKEX",
+   "sector": "Textiles",
+   "close": 924.95
+  },
+  {
+   "symbol": "WELSPUNLIV",
+   "sector": "Textiles",
+   "close": 290.75
+  },
+  {
+   "symbol": "SETL",
+   "sector": null,
+   "close": 465.4
+  },
+  {
+   "symbol": "MOTHERSON",
+   "sector": "Automobile and Auto Components",
+   "close": 169.0
+  },
+  {
+   "symbol": "SONACOMS",
+   "sector": "Automobile and Auto Components",
+   "close": 999.0
+  },
+  {
+   "symbol": "SANSERA",
+   "sector": "Automobile and Auto Components",
+   "close": 5420.0
+  },
+  {
+   "symbol": "ENDURANCE",
+   "sector": "Automobile and Auto Components",
+   "close": 3025.7
+  },
+  {
+   "symbol": "SUNPHARMA",
+   "sector": "Healthcare",
+   "close": 2042.6
+  }
  ]
 }

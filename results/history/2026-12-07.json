@@ -881,5 +881,57 @@
    "today_ret": 3.059,
    "score": 80.405
   }
+ ],
+ "swing": [
+  {
+   "symbol": "DELTACORP",
+   "sector": null,
+   "close": 85.05
+  },
+  {
+   "symbol": "WOCKPHARMA",
+   "sector": "Healthcare",
+   "close": 2491.0
+  },
+  {
+   "symbol": "PARAGMILK",
+   "sector": null,
+   "close": 376.0
+  },
+  {
+   "symbol": "FLUOROCHEM",
+   "sector": "Chemicals",
+   "close": 5370.0
+  },
+  {
+   "symbol": "PRIVISCL",
+   "sector": "Chemicals",
+   "close": 3887.0
+  },
+  {
+   "symbol": "SBCL",
+   "sector": null,
+   "close": 1249.6
+  },
+  {
+   "symbol": "JYOTICNC",
+   "sector": "Capital Goods",
+   "close": 1191.0
+  },
+  {
+   "symbol": "DRREDDY",
+   "sector": "Healthcare",
+   "close": 1437.0
+  },
+  {
+   "symbol": "AKUMS",
+   "sector": "Healthcare",
+   "close": 868.0
+  },
+  {
+   "symbol": "ANTHEM",
+   "sector": "Healthcare",
+   "close": 1103.7
+  }
  ]
 }

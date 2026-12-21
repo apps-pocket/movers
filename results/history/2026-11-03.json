@@ -881,5 +881,27 @@
    "today_ret": -1.98,
    "score": 75.338
   }
+ ],
+ "swing": [
+  {
+   "symbol": "WELSPUNLIV",
+   "sector": "Textiles",
+   "close": 251.3
+  },
+  {
+   "symbol": "BOSCHLTD",
+   "sector": "Automobile and Auto Components",
+   "close": 49645.0
+  },
+  {
+   "symbol": "TFCILTD",
+   "sector": null,
+   "close": 161.98
+  },
+  {
+   "symbol": "TANLA",
+   "sector": "Information Technology",
+   "close": 663.0
+  }
  ]
 }

@@ -881,5 +881,17 @@
    "today_ret": -3.461,
    "score": 79.492
   }
+ ],
+ "swing": [
+  {
+   "symbol": "KARURVYSYA",
+   "sector": "Financial Services",
+   "close": 370.05
+  },
+  {
+   "symbol": "SOUTHBANK",
+   "sector": "Financial Services",
+   "close": 54.05
+  }
  ]
 }

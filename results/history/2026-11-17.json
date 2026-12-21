@@ -881,5 +881,57 @@
    "today_ret": -4.802,
    "score": 76.174
   }
+ ],
+ "swing": [
+  {
+   "symbol": "FILATEX",
+   "sector": null,
+   "close": 106.8
+  },
+  {
+   "symbol": "ABDL",
+   "sector": "Fast Moving Consumer Goods",
+   "close": 789.95
+  },
+  {
+   "symbol": "LICHSGFIN",
+   "sector": "Financial Services",
+   "close": 622.5
+  },
+  {
+   "symbol": "RPEL",
+   "sector": null,
+   "close": 1970.0
+  },
+  {
+   "symbol": "HONASA",
+   "sector": "Fast Moving Consumer Goods",
+   "close": 518.55
+  },
+  {
+   "symbol": "MAHABANK",
+   "sector": "Financial Services",
+   "close": 95.99
+  },
+  {
+   "symbol": "MOTILALOFS",
+   "sector": "Financial Services",
+   "close": 1240.25
+  },
+  {
+   "symbol": "PNB",
+   "sector": "Financial Services",
+   "close": 150.0
+  },
+  {
+   "symbol": "STYLEBAAZA",
+   "sector": null,
+   "close": 523.0
+  },
+  {
+   "symbol": "GROWW",
+   "sector": "Financial Services",
+   "close": 227.4
+  }
  ]
 }

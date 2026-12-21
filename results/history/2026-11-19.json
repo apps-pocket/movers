@@ -881,5 +881,37 @@
    "today_ret": 3.319,
    "score": 74.578
   }
+ ],
+ "swing": [
+  {
+   "symbol": "FLUOROCHEM",
+   "sector": "Chemicals",
+   "close": 4969.9
+  },
+  {
+   "symbol": "SUNTV",
+   "sector": "Media Entertainment & Publication",
+   "close": 688.95
+  },
+  {
+   "symbol": "PNB",
+   "sector": "Financial Services",
+   "close": 154.85
+  },
+  {
+   "symbol": "STYLEBAAZA",
+   "sector": null,
+   "close": 523.6
+  },
+  {
+   "symbol": "CRAFTSMAN",
+   "sector": "Automobile and Auto Components",
+   "close": 11990.0
+  },
+  {
+   "symbol": "MEESHO",
+   "sector": "Consumer Services",
+   "close": 256.11
+  }
  ]
 }

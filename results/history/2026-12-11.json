@@ -881,5 +881,37 @@
    "today_ret": -2.955,
    "score": 80.782
   }
+ ],
+ "swing": [
+  {
+   "symbol": "CRAFTSMAN",
+   "sector": "Automobile and Auto Components",
+   "close": 13599.0
+  },
+  {
+   "symbol": "NH",
+   "sector": "Healthcare",
+   "close": 2090.0
+  },
+  {
+   "symbol": "ONEPOINT",
+   "sector": null,
+   "close": 91.5
+  },
+  {
+   "symbol": "INDIGO",
+   "sector": "Services",
+   "close": 5820.0
+  },
+  {
+   "symbol": "SAILIFE",
+   "sector": "Healthcare",
+   "close": 2022.2
+  },
+  {
+   "symbol": "SHADOWFAX",
+   "sector": "Services",
+   "close": 324.5
+  }
  ]
 }

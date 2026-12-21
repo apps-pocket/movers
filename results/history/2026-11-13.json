@@ -881,5 +881,52 @@
    "today_ret": 0.846,
    "score": 78.5
   }
+ ],
+ "swing": [
+  {
+   "symbol": "STYLEBAAZA",
+   "sector": null,
+   "close": 461.0
+  },
+  {
+   "symbol": "RPEL",
+   "sector": null,
+   "close": 1955.0
+  },
+  {
+   "symbol": "HONASA",
+   "sector": "Fast Moving Consumer Goods",
+   "close": 499.15
+  },
+  {
+   "symbol": "APOLLO",
+   "sector": "Capital Goods",
+   "close": 475.0
+  },
+  {
+   "symbol": "INDGN",
+   "sector": "Healthcare",
+   "close": 663.0
+  },
+  {
+   "symbol": "PNB",
+   "sector": "Financial Services",
+   "close": 142.81
+  },
+  {
+   "symbol": "KALYANKJIL",
+   "sector": "Consumer Durables",
+   "close": 697.0
+  },
+  {
+   "symbol": "UNOMINDA",
+   "sector": "Automobile and Auto Components",
+   "close": 1388.0
+  },
+  {
+   "symbol": "NAZARA",
+   "sector": "Media Entertainment & Publication",
+   "close": 425.0
+  }
  ]
 }

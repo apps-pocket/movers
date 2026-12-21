@@ -881,5 +881,22 @@
    "today_ret": -1.743,
    "score": 77.663
   }
+ ],
+ "swing": [
+  {
+   "symbol": "CYIENT",
+   "sector": "Information Technology",
+   "close": 1225.8
+  },
+  {
+   "symbol": "IGIL",
+   "sector": "Services",
+   "close": 375.4
+  },
+  {
+   "symbol": "INDHOTEL",
+   "sector": "Consumer Services",
+   "close": 781.75
+  }
  ]
 }

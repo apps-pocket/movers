@@ -881,5 +881,57 @@
    "today_ret": 5.769,
    "score": 77.196
   }
+ ],
+ "swing": [
+  {
+   "symbol": "SAREGAMA",
+   "sector": "Media Entertainment & Publication",
+   "close": 643.5
+  },
+  {
+   "symbol": "ICIL",
+   "sector": "Textiles",
+   "close": 523.0
+  },
+  {
+   "symbol": "EBGNG",
+   "sector": "Information Technology",
+   "close": 729.0
+  },
+  {
+   "symbol": "WELSPUNLIV",
+   "sector": "Textiles",
+   "close": 264.15
+  },
+  {
+   "symbol": "ZYDUSLIFE",
+   "sector": "Healthcare",
+   "close": 1188.1
+  },
+  {
+   "symbol": "SMSPHARMA",
+   "sector": null,
+   "close": 524.9
+  },
+  {
+   "symbol": "MARICO",
+   "sector": "Fast Moving Consumer Goods",
+   "close": 890.0
+  },
+  {
+   "symbol": "TFCILTD",
+   "sector": null,
+   "close": 160.84
+  },
+  {
+   "symbol": "GAIL",
+   "sector": "Oil Gas & Consumable Fuels",
+   "close": 186.22
+  },
+  {
+   "symbol": "BOSCHLTD",
+   "sector": "Automobile and Auto Components",
+   "close": 50925.0
+  }
  ]
 }

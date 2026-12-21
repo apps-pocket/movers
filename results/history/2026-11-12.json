@@ -881,5 +881,57 @@
    "today_ret": 1.856,
    "score": 78.859
   }
+ ],
+ "swing": [
+  {
+   "symbol": "GABRIEL",
+   "sector": "Automobile and Auto Components",
+   "close": 1619.0
+  },
+  {
+   "symbol": "INDGN",
+   "sector": "Healthcare",
+   "close": 663.05
+  },
+  {
+   "symbol": "KALYANKJIL",
+   "sector": "Consumer Durables",
+   "close": 710.9
+  },
+  {
+   "symbol": "EMCURE",
+   "sector": "Healthcare",
+   "close": 2334.4
+  },
+  {
+   "symbol": "MOTILALOFS",
+   "sector": "Financial Services",
+   "close": 1216.8
+  },
+  {
+   "symbol": "PAYTM",
+   "sector": "Financial Services",
+   "close": 1925.0
+  },
+  {
+   "symbol": "AARTIPHARM",
+   "sector": "Healthcare",
+   "close": 1013.0
+  },
+  {
+   "symbol": "UNIMECH",
+   "sector": "Capital Goods",
+   "close": 1985.9
+  },
+  {
+   "symbol": "STYLEBAAZA",
+   "sector": null,
+   "close": 442.3
+  },
+  {
+   "symbol": "MANORAMA",
+   "sector": "Fast Moving Consumer Goods",
+   "close": 2090.0
+  }
  ]
 }

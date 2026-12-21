@@ -881,5 +881,57 @@
    "today_ret": 1.883,
    "score": 72.551
   }
+ ],
+ "swing": [
+  {
+   "symbol": "SGMART",
+   "sector": "Metals & Mining",
+   "close": 1033.5
+  },
+  {
+   "symbol": "SAMBHV",
+   "sector": null,
+   "close": 156.318
+  },
+  {
+   "symbol": "63MOONS",
+   "sector": null,
+   "close": 910.95
+  },
+  {
+   "symbol": "SGFIN",
+   "sector": null,
+   "close": 788.0
+  },
+  {
+   "symbol": "RATNAVEER",
+   "sector": null,
+   "close": 369.516
+  },
+  {
+   "symbol": "FEDERALBNK",
+   "sector": "Financial Services",
+   "close": 359.8
+  },
+  {
+   "symbol": "VIJAYA",
+   "sector": "Healthcare",
+   "close": 1562.0
+  },
+  {
+   "symbol": "HONASA",
+   "sector": "Fast Moving Consumer Goods",
+   "close": 538.45
+  },
+  {
+   "symbol": "PHOENIXLTD",
+   "sector": "Realty",
+   "close": 2276.2
+  },
+  {
+   "symbol": "MAHABANK",
+   "sector": "Financial Services",
+   "close": 97.56
+  }
  ]
 }

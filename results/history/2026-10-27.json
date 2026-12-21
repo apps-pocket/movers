@@ -881,5 +881,42 @@
    "today_ret": 3.733,
    "score": 75.345
   }
+ ],
+ "swing": [
+  {
+   "symbol": "ACUTAAS",
+   "sector": "Healthcare",
+   "close": 3796.0
+  },
+  {
+   "symbol": "SONACOMS",
+   "sector": "Automobile and Auto Components",
+   "close": 851.85
+  },
+  {
+   "symbol": "IGIL",
+   "sector": "Services",
+   "close": 390.5
+  },
+  {
+   "symbol": "GANDHAR",
+   "sector": null,
+   "close": 317.7
+  },
+  {
+   "symbol": "LAURUSLABS",
+   "sector": "Healthcare",
+   "close": 2142.0
+  },
+  {
+   "symbol": "COFORGE",
+   "sector": "Information Technology",
+   "close": 1997.0
+  },
+  {
+   "symbol": "INDHOTEL",
+   "sector": "Consumer Services",
+   "close": 812.85
+  }
  ]
 }

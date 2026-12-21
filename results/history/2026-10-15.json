@@ -881,5 +881,22 @@
    "today_ret": -7.765,
    "score": 73.805
   }
+ ],
+ "swing": [
+  {
+   "symbol": "THELEELA",
+   "sector": "Consumer Services",
+   "close": 589.0
+  },
+  {
+   "symbol": "SOUTHBANK",
+   "sector": "Financial Services",
+   "close": 51.5
+  },
+  {
+   "symbol": "SKYGOLD",
+   "sector": "Consumer Durables",
+   "close": 1007.0
+  }
  ]
 }

@@ -881,5 +881,57 @@
    "today_ret": -0.059,
    "score": 74.415
   }
+ ],
+ "swing": [
+  {
+   "symbol": "COFORGE",
+   "sector": "Information Technology",
+   "close": 2086.7
+  },
+  {
+   "symbol": "AXISBANK",
+   "sector": "Financial Services",
+   "close": 1446.0
+  },
+  {
+   "symbol": "GREAVESCOT",
+   "sector": "Capital Goods",
+   "close": 266.3
+  },
+  {
+   "symbol": "APOLLOHOSP",
+   "sector": "Healthcare",
+   "close": 9200.0
+  },
+  {
+   "symbol": "MEESHO",
+   "sector": "Consumer Services",
+   "close": 260.39
+  },
+  {
+   "symbol": "LICHSGFIN",
+   "sector": "Financial Services",
+   "close": 614.9
+  },
+  {
+   "symbol": "POONAWALLA",
+   "sector": "Financial Services",
+   "close": 519.0
+  },
+  {
+   "symbol": "ULTRACEMCO",
+   "sector": "Construction Materials",
+   "close": 12939.0
+  },
+  {
+   "symbol": "SGMART",
+   "sector": "Metals & Mining",
+   "close": 1083.15
+  },
+  {
+   "symbol": "WELSPUNLIV",
+   "sector": "Textiles",
+   "close": 263.8
+  }
  ]
 }

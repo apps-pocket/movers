@@ -881,5 +881,57 @@
    "today_ret": -4.133,
    "score": 80.508
   }
+ ],
+ "swing": [
+  {
+   "symbol": "RATNAVEER",
+   "sector": null,
+   "close": 442.1
+  },
+  {
+   "symbol": "WOCKPHARMA",
+   "sector": "Healthcare",
+   "close": 2443.0
+  },
+  {
+   "symbol": "PHOENIXLTD",
+   "sector": "Realty",
+   "close": 2247.3
+  },
+  {
+   "symbol": "BAJAJHLDNG",
+   "sector": "Financial Services",
+   "close": 12700.0
+  },
+  {
+   "symbol": "IGIL",
+   "sector": "Services",
+   "close": 470.8
+  },
+  {
+   "symbol": "HAL",
+   "sector": "Capital Goods",
+   "close": 5410.0
+  },
+  {
+   "symbol": "SHYAMMETL",
+   "sector": "Capital Goods",
+   "close": 1389.9
+  },
+  {
+   "symbol": "FEDERALBNK",
+   "sector": "Financial Services",
+   "close": 363.0
+  },
+  {
+   "symbol": "SBC",
+   "sector": null,
+   "close": 72.49
+  },
+  {
+   "symbol": "BOSCHLTD",
+   "sector": "Automobile and Auto Components",
+   "close": 53800.0
+  }
  ]
 }

@@ -881,5 +881,22 @@
    "today_ret": 6.925,
    "score": 80.394
   }
+ ],
+ "swing": [
+  {
+   "symbol": "SSWL",
+   "sector": null,
+   "close": 538.0
+  },
+  {
+   "symbol": "IGIL",
+   "sector": "Services",
+   "close": 385.0
+  },
+  {
+   "symbol": "COFORGE",
+   "sector": "Information Technology",
+   "close": 1993.0
+  }
  ]
 }

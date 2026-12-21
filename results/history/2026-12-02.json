@@ -881,5 +881,37 @@
    "today_ret": 1.997,
    "score": 76.962
   }
+ ],
+ "swing": [
+  {
+   "symbol": "GMMPFAUDLR",
+   "sector": null,
+   "close": 1515.0
+  },
+  {
+   "symbol": "AETHER",
+   "sector": "Chemicals",
+   "close": 1912.4
+  },
+  {
+   "symbol": "IGIL",
+   "sector": "Services",
+   "close": 495.0
+  },
+  {
+   "symbol": "THELEELA",
+   "sector": "Consumer Services",
+   "close": 718.8
+  },
+  {
+   "symbol": "CRAFTSMAN",
+   "sector": "Automobile and Auto Components",
+   "close": 12019.0
+  },
+  {
+   "symbol": "TIMETECHNO",
+   "sector": "Capital Goods",
+   "close": 214.8
+  }
  ]
 }

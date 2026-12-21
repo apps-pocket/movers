@@ -881,5 +881,32 @@
    "today_ret": -1.695,
    "score": 73.639
   }
+ ],
+ "swing": [
+  {
+   "symbol": "KARURVYSYA",
+   "sector": "Financial Services",
+   "close": 354.05
+  },
+  {
+   "symbol": "INDHOTEL",
+   "sector": "Consumer Services",
+   "close": 772.1
+  },
+  {
+   "symbol": "SOUTHBANK",
+   "sector": "Financial Services",
+   "close": 51.24
+  },
+  {
+   "symbol": "SKYGOLD",
+   "sector": "Consumer Durables",
+   "close": 1065.0
+  },
+  {
+   "symbol": "SHYAMMETL",
+   "sector": "Capital Goods",
+   "close": 1200.1
+  }
  ]
 }

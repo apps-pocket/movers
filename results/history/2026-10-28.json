@@ -881,5 +881,32 @@
    "today_ret": -1.082,
    "score": 79.677
   }
+ ],
+ "swing": [
+  {
+   "symbol": "PPLPHARMA",
+   "sector": "Healthcare",
+   "close": 230.6
+  },
+  {
+   "symbol": "ACUTAAS",
+   "sector": "Healthcare",
+   "close": 3690.0
+  },
+  {
+   "symbol": "PVRINOX",
+   "sector": "Media Entertainment & Publication",
+   "close": 1429.6
+  },
+  {
+   "symbol": "SONACOMS",
+   "sector": "Automobile and Auto Components",
+   "close": 879.45
+  },
+  {
+   "symbol": "SHREEJISPG",
+   "sector": "Services",
+   "close": 835.35
+  }
  ]
 }

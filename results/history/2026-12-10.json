@@ -873,5 +873,47 @@
    "today_ret": 1.75,
    "score": 77.542
   }
+ ],
+ "swing": [
+  {
+   "symbol": "MOTHERSON",
+   "sector": "Automobile and Auto Components",
+   "close": 165.0
+  },
+  {
+   "symbol": "AARTIPHARM",
+   "sector": "Healthcare",
+   "close": 1165.0
+  },
+  {
+   "symbol": "GOKEX",
+   "sector": "Textiles",
+   "close": 881.0
+  },
+  {
+   "symbol": "CPPLUS",
+   "sector": "Capital Goods",
+   "close": 4406.0
+  },
+  {
+   "symbol": "HAL",
+   "sector": "Capital Goods",
+   "close": 5475.0
+  },
+  {
+   "symbol": "THELEELA",
+   "sector": "Consumer Services",
+   "close": 730.0
+  },
+  {
+   "symbol": "GAIL",
+   "sector": "Oil Gas & Consumable Fuels",
+   "close": 201.38
+  },
+  {
+   "symbol": "ROSSTECH",
+   "sector": null,
+   "close": 1670.0
+  }
  ]
 }

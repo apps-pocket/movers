@@ -881,5 +881,47 @@
    "today_ret": 3.029,
    "score": 79.307
   }
+ ],
+ "swing": [
+  {
+   "symbol": "SMSPHARMA",
+   "sector": null,
+   "close": 510.0
+  },
+  {
+   "symbol": "INDSWFTLAB",
+   "sector": null,
+   "close": 370.0
+  },
+  {
+   "symbol": "LAURUSLABS",
+   "sector": "Healthcare",
+   "close": 2405.5
+  },
+  {
+   "symbol": "PPLPHARMA",
+   "sector": "Healthcare",
+   "close": 237.77
+  },
+  {
+   "symbol": "ZYDUSLIFE",
+   "sector": "Healthcare",
+   "close": 1245.5
+  },
+  {
+   "symbol": "COFORGE",
+   "sector": "Information Technology",
+   "close": 2045.0
+  },
+  {
+   "symbol": "ATHERENERG",
+   "sector": "Automobile and Auto Components",
+   "close": 1756.0
+  },
+  {
+   "symbol": "DIVISLAB",
+   "sector": "Healthcare",
+   "close": 9780.0
+  }
  ]
 }

@@ -881,5 +881,57 @@
    "today_ret": 5.803,
    "score": 81.633
   }
+ ],
+ "swing": [
+  {
+   "symbol": "63MOONS",
+   "sector": null,
+   "close": 1007.8
+  },
+  {
+   "symbol": "ZENTEC",
+   "sector": "Capital Goods",
+   "close": 2030.0
+  },
+  {
+   "symbol": "ETERNAL",
+   "sector": "Consumer Services",
+   "close": 402.35
+  },
+  {
+   "symbol": "SUDEEPPHRM",
+   "sector": "Chemicals",
+   "close": 1618.0
+  },
+  {
+   "symbol": "MAHABANK",
+   "sector": "Financial Services",
+   "close": 105.7
+  },
+  {
+   "symbol": "IDEAFORGE",
+   "sector": null,
+   "close": 900.05
+  },
+  {
+   "symbol": "MOTILALOFS",
+   "sector": "Financial Services",
+   "close": 1279.5
+  },
+  {
+   "symbol": "ENGINERSIN",
+   "sector": "Construction",
+   "close": 318.05
+  },
+  {
+   "symbol": "NYKAA",
+   "sector": "Consumer Services",
+   "close": 381.4
+  },
+  {
+   "symbol": "FLUOROCHEM",
+   "sector": "Chemicals",
+   "close": 5576.0
+  }
  ]
 }

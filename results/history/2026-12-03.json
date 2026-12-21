@@ -881,5 +881,57 @@
    "today_ret": -0.272,
    "score": 78.741
   }
+ ],
+ "swing": [
+  {
+   "symbol": "CYIENT",
+   "sector": "Information Technology",
+   "close": 1312.0
+  },
+  {
+   "symbol": "URBANCO",
+   "sector": "Consumer Services",
+   "close": 194.8
+  },
+  {
+   "symbol": "SUDEEPPHRM",
+   "sector": "Chemicals",
+   "close": 1444.9
+  },
+  {
+   "symbol": "UNOMINDA",
+   "sector": "Automobile and Auto Components",
+   "close": 1430.0
+  },
+  {
+   "symbol": "PTCIL",
+   "sector": "Capital Goods",
+   "close": 27400.0
+  },
+  {
+   "symbol": "IDEAFORGE",
+   "sector": null,
+   "close": 876.2
+  },
+  {
+   "symbol": "INDGN",
+   "sector": "Healthcare",
+   "close": 684.0
+  },
+  {
+   "symbol": "NH",
+   "sector": "Healthcare",
+   "close": 2052.0
+  },
+  {
+   "symbol": "QPOWER",
+   "sector": "Capital Goods",
+   "close": 1739.0
+  },
+  {
+   "symbol": "DRREDDY",
+   "sector": "Healthcare",
+   "close": 1405.0
+  }
  ]
 }

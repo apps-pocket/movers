@@ -881,5 +881,37 @@
    "today_ret": -3.633,
    "score": 72.138
   }
+ ],
+ "swing": [
+  {
+   "symbol": "GREAVESCOT",
+   "sector": "Capital Goods",
+   "close": 305.75
+  },
+  {
+   "symbol": "VIJAYA",
+   "sector": "Healthcare",
+   "close": 1629.1
+  },
+  {
+   "symbol": "LGEINDIA",
+   "sector": "Consumer Durables",
+   "close": 1799.4
+  },
+  {
+   "symbol": "MEESHO",
+   "sector": "Consumer Services",
+   "close": 251.75
+  },
+  {
+   "symbol": "DCBBANK",
+   "sector": "Financial Services",
+   "close": 242.0
+  },
+  {
+   "symbol": "EICHERMOT",
+   "sector": "Automobile and Auto Components",
+   "close": 8336.0
+  }
  ]
 }

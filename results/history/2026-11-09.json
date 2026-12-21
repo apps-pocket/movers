@@ -881,5 +881,57 @@
    "today_ret": 3.841,
    "score": 73.238
   }
+ ],
+ "swing": [
+  {
+   "symbol": "SAILIFE",
+   "sector": "Healthcare",
+   "close": 1836.0
+  },
+  {
+   "symbol": "GLAND",
+   "sector": "Healthcare",
+   "close": 3285.0
+  },
+  {
+   "symbol": "ANTHEM",
+   "sector": "Healthcare",
+   "close": 959.0
+  },
+  {
+   "symbol": "LUMAXTECH",
+   "sector": "Automobile and Auto Components",
+   "close": 2234.1
+  },
+  {
+   "symbol": "RPEL",
+   "sector": null,
+   "close": 1918.0
+  },
+  {
+   "symbol": "DIVISLAB",
+   "sector": "Healthcare",
+   "close": 11565.5
+  },
+  {
+   "symbol": "ENTERO",
+   "sector": "Consumer Services",
+   "close": 2089.0
+  },
+  {
+   "symbol": "SANSERA",
+   "sector": "Automobile and Auto Components",
+   "close": 4650.0
+  },
+  {
+   "symbol": "AUROPHARMA",
+   "sector": "Healthcare",
+   "close": 1855.3
+  },
+  {
+   "symbol": "GLENMARK",
+   "sector": "Healthcare",
+   "close": 2671.1
+  }
  ]
 }

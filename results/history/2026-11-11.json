@@ -881,5 +881,57 @@
    "today_ret": 4.7,
    "score": 76.017
   }
+ ],
+ "swing": [
+  {
+   "symbol": "BEML",
+   "sector": "Capital Goods",
+   "close": 2109.0
+  },
+  {
+   "symbol": "KALYANKJIL",
+   "sector": "Consumer Durables",
+   "close": 663.75
+  },
+  {
+   "symbol": "KTKBANK",
+   "sector": "Financial Services",
+   "close": 347.5
+  },
+  {
+   "symbol": "PNB",
+   "sector": "Financial Services",
+   "close": 138.48
+  },
+  {
+   "symbol": "TANLA",
+   "sector": "Information Technology",
+   "close": 695.0
+  },
+  {
+   "symbol": "NAVINFLUOR",
+   "sector": "Chemicals",
+   "close": 9659.0
+  },
+  {
+   "symbol": "ENGINERSIN",
+   "sector": "Construction",
+   "close": 313.0
+  },
+  {
+   "symbol": "PETRONET",
+   "sector": "Oil Gas & Consumable Fuels",
+   "close": 329.8
+  },
+  {
+   "symbol": "SAILIFE",
+   "sector": "Healthcare",
+   "close": 1925.0
+  },
+  {
+   "symbol": "AUROPHARMA",
+   "sector": "Healthcare",
+   "close": 1827.5
+  }
  ]
 }

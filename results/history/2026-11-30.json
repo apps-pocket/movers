@@ -881,5 +881,57 @@
    "today_ret": -0.549,
    "score": 76.06
   }
+ ],
+ "swing": [
+  {
+   "symbol": "MEESHO",
+   "sector": "Consumer Services",
+   "close": 267.4
+  },
+  {
+   "symbol": "ICIL",
+   "sector": "Textiles",
+   "close": 641.0
+  },
+  {
+   "symbol": "BOSCHLTD",
+   "sector": "Automobile and Auto Components",
+   "close": 53100.0
+  },
+  {
+   "symbol": "BAJAJHLDNG",
+   "sector": "Financial Services",
+   "close": 12657.0
+  },
+  {
+   "symbol": "SHADOWFAX",
+   "sector": "Services",
+   "close": 311.0
+  },
+  {
+   "symbol": "URBANCO",
+   "sector": "Consumer Services",
+   "close": 187.8
+  },
+  {
+   "symbol": "FILATEX",
+   "sector": null,
+   "close": 112.5
+  },
+  {
+   "symbol": "NYKAA",
+   "sector": "Consumer Services",
+   "close": 361.95
+  },
+  {
+   "symbol": "HAL",
+   "sector": "Capital Goods",
+   "close": 5274.2
+  },
+  {
+   "symbol": "BEML",
+   "sector": "Capital Goods",
+   "close": 2370.0
+  }
  ]
 }

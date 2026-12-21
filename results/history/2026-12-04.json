@@ -881,5 +881,52 @@
    "today_ret": -1.606,
    "score": 79.831
   }
+ ],
+ "swing": [
+  {
+   "symbol": "PARAS",
+   "sector": "Capital Goods",
+   "close": 1535.0
+  },
+  {
+   "symbol": "FLUOROCHEM",
+   "sector": "Chemicals",
+   "close": 5190.1
+  },
+  {
+   "symbol": "INOXINDIA",
+   "sector": "Capital Goods",
+   "close": 2284.0
+  },
+  {
+   "symbol": "IDEAFORGE",
+   "sector": null,
+   "close": 895.0
+  },
+  {
+   "symbol": "AKUMS",
+   "sector": "Healthcare",
+   "close": 852.0
+  },
+  {
+   "symbol": "PARAGMILK",
+   "sector": null,
+   "close": 358.0
+  },
+  {
+   "symbol": "SUDEEPPHRM",
+   "sector": "Chemicals",
+   "close": 1469.6
+  },
+  {
+   "symbol": "AXISBANK",
+   "sector": "Financial Services",
+   "close": 1443.0
+  },
+  {
+   "symbol": "RPEL",
+   "sector": null,
+   "close": 2049.7
+  }
  ]
 }

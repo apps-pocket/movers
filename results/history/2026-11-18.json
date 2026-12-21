@@ -881,5 +881,37 @@
    "today_ret": -0.995,
    "score": 77.097
   }
+ ],
+ "swing": [
+  {
+   "symbol": "SUNTV",
+   "sector": "Media Entertainment & Publication",
+   "close": 696.0
+  },
+  {
+   "symbol": "HONASA",
+   "sector": "Fast Moving Consumer Goods",
+   "close": 522.1
+  },
+  {
+   "symbol": "STYLEBAAZA",
+   "sector": null,
+   "close": 540.0
+  },
+  {
+   "symbol": "MAHABANK",
+   "sector": "Financial Services",
+   "close": 96.0
+  },
+  {
+   "symbol": "GAIL",
+   "sector": "Oil Gas & Consumable Fuels",
+   "close": 190.0
+  },
+  {
+   "symbol": "NAVINFLUOR",
+   "sector": "Chemicals",
+   "close": 10278.0
+  }
  ]
 }

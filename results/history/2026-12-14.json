@@ -881,5 +881,57 @@
    "today_ret": -3.904,
    "score": 79.096
   }
+ ],
+ "swing": [
+  {
+   "symbol": "MINDACORP",
+   "sector": "Automobile and Auto Components",
+   "close": 777.1
+  },
+  {
+   "symbol": "APLLTD",
+   "sector": null,
+   "close": 1095.2
+  },
+  {
+   "symbol": "TIPSMUSIC",
+   "sector": "Media Entertainment & Publication",
+   "close": 789.0
+  },
+  {
+   "symbol": "GOKEX",
+   "sector": "Textiles",
+   "close": 917.0
+  },
+  {
+   "symbol": "ONEPOINT",
+   "sector": null,
+   "close": 94.02
+  },
+  {
+   "symbol": "GMMPFAUDLR",
+   "sector": null,
+   "close": 1571.3
+  },
+  {
+   "symbol": "SBC",
+   "sector": null,
+   "close": 81.0
+  },
+  {
+   "symbol": "GLENMARK",
+   "sector": "Healthcare",
+   "close": 2953.9
+  },
+  {
+   "symbol": "ARIS",
+   "sector": null,
+   "close": 216.0
+  },
+  {
+   "symbol": "BOSCHLTD",
+   "sector": "Automobile and Auto Components",
+   "close": 57700.0
+  }
  ]
 }

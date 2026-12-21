@@ -881,5 +881,32 @@
    "today_ret": 4.231,
    "score": 77.835
   }
+ ],
+ "swing": [
+  {
+   "symbol": "WELSPUNLIV",
+   "sector": "Textiles",
+   "close": 240.7
+  },
+  {
+   "symbol": "INDGN",
+   "sector": "Healthcare",
+   "close": 620.0
+  },
+  {
+   "symbol": "THELEELA",
+   "sector": "Consumer Services",
+   "close": 668.7
+  },
+  {
+   "symbol": "RATNAVEER",
+   "sector": null,
+   "close": 347.023
+  },
+  {
+   "symbol": "LAURUSLABS",
+   "sector": "Healthcare",
+   "close": 2348.0
+  }
  ]
 }

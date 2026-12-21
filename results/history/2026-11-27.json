@@ -881,5 +881,32 @@
    "today_ret": 6.575,
    "score": 76.351
   }
+ ],
+ "swing": [
+  {
+   "symbol": "BEML",
+   "sector": "Capital Goods",
+   "close": 2319.0
+  },
+  {
+   "symbol": "HAL",
+   "sector": "Capital Goods",
+   "close": 5074.0
+  },
+  {
+   "symbol": "RATNAVEER",
+   "sector": null,
+   "close": 397.0
+  },
+  {
+   "symbol": "ACE",
+   "sector": "Capital Goods",
+   "close": 1326.25
+  },
+  {
+   "symbol": "PRESTIGE",
+   "sector": "Realty",
+   "close": 1796.7
+  }
  ]
 }

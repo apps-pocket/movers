@@ -881,5 +881,42 @@
    "today_ret": -1.154,
    "score": 76.276
   }
+ ],
+ "swing": [
+  {
+   "symbol": "SGMART",
+   "sector": "Metals & Mining",
+   "close": 865.05
+  },
+  {
+   "symbol": "INDSWFTLAB",
+   "sector": null,
+   "close": 416.0
+  },
+  {
+   "symbol": "ACUTAAS",
+   "sector": "Healthcare",
+   "close": 3940.0
+  },
+  {
+   "symbol": "PPLPHARMA",
+   "sector": "Healthcare",
+   "close": 230.05
+  },
+  {
+   "symbol": "SGFIN",
+   "sector": null,
+   "close": 740.0
+  },
+  {
+   "symbol": "ADANIPORTS",
+   "sector": "Services",
+   "close": 1872.0
+  },
+  {
+   "symbol": "LAURUSLABS",
+   "sector": "Healthcare",
+   "close": 2244.0
+  }
  ]
 }

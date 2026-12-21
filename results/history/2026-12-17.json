@@ -881,5 +881,57 @@
    "today_ret": 1.051,
    "score": 78.814
   }
+ ],
+ "swing": [
+  {
+   "symbol": "HONASA",
+   "sector": "Fast Moving Consumer Goods",
+   "close": 558.95
+  },
+  {
+   "symbol": "INOXINDIA",
+   "sector": "Capital Goods",
+   "close": 2645.0
+  },
+  {
+   "symbol": "ZYDUSLIFE",
+   "sector": "Healthcare",
+   "close": 1333.5
+  },
+  {
+   "symbol": "GLENMARK",
+   "sector": "Healthcare",
+   "close": 3291.0
+  },
+  {
+   "symbol": "ATHERENERG",
+   "sector": "Automobile and Auto Components",
+   "close": 2175.0
+  },
+  {
+   "symbol": "THELEELA",
+   "sector": "Consumer Services",
+   "close": 779.5
+  },
+  {
+   "symbol": "DATAPATTNS",
+   "sector": "Capital Goods",
+   "close": 5068.0
+  },
+  {
+   "symbol": "AKUMS",
+   "sector": "Healthcare",
+   "close": 921.0
+  },
+  {
+   "symbol": "APLLTD",
+   "sector": null,
+   "close": 1121.5
+  },
+  {
+   "symbol": "MANKIND",
+   "sector": "Healthcare",
+   "close": 2810.7
+  }
  ]
 }

@@ -881,5 +881,57 @@
    "today_ret": -2.028,
    "score": 77.196
   }
+ ],
+ "swing": [
+  {
+   "symbol": "ROSSTECH",
+   "sector": null,
+   "close": 1720.0
+  },
+  {
+   "symbol": "BBOX",
+   "sector": "Information Technology",
+   "close": 1073.8
+  },
+  {
+   "symbol": "STARHEALTH",
+   "sector": "Financial Services",
+   "close": 629.15
+  },
+  {
+   "symbol": "BEML",
+   "sector": "Capital Goods",
+   "close": 2461.1
+  },
+  {
+   "symbol": "FLUOROCHEM",
+   "sector": "Chemicals",
+   "close": 5400.0
+  },
+  {
+   "symbol": "CYIENT",
+   "sector": "Information Technology",
+   "close": 1415.0
+  },
+  {
+   "symbol": "AETHER",
+   "sector": "Chemicals",
+   "close": 1973.0
+  },
+  {
+   "symbol": "CPPLUS",
+   "sector": "Capital Goods",
+   "close": 4535.0
+  },
+  {
+   "symbol": "BANKINDIA",
+   "sector": "Financial Services",
+   "close": 176.07
+  },
+  {
+   "symbol": "AKUMS",
+   "sector": "Healthcare",
+   "close": 896.0
+  }
  ]
 }

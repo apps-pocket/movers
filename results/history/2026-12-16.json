@@ -881,5 +881,52 @@
    "today_ret": -3.903,
    "score": 79.693
   }
+ ],
+ "swing": [
+  {
+   "symbol": "MARINE",
+   "sector": null,
+   "close": 440.0
+  },
+  {
+   "symbol": "DATAPATTNS",
+   "sector": "Capital Goods",
+   "close": 5049.0
+  },
+  {
+   "symbol": "RUBICON",
+   "sector": "Healthcare",
+   "close": 2148.0
+  },
+  {
+   "symbol": "MINDACORP",
+   "sector": "Automobile and Auto Components",
+   "close": 804.0
+  },
+  {
+   "symbol": "GLENMARK",
+   "sector": "Healthcare",
+   "close": 3125.2
+  },
+  {
+   "symbol": "SUNPHARMA",
+   "sector": "Healthcare",
+   "close": 2084.3
+  },
+  {
+   "symbol": "THELEELA",
+   "sector": "Consumer Services",
+   "close": 770.9
+  },
+  {
+   "symbol": "PVRINOX",
+   "sector": "Media Entertainment & Publication",
+   "close": 1720.0
+  },
+  {
+   "symbol": "SHAILY",
+   "sector": "Consumer Durables",
+   "close": 3467.0
+  }
  ]
 }
