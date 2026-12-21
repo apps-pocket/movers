@@ -637,29 +637,24 @@ def build_dashboard(latest, B):
 
 
 def build_view(latest):
-    """The simple structure the dashboard shows: two lists, all sectors with their best stocks, and the 52-week-high list."""
+    """The simple structure the dashboard shows: two lists of 10, the 52-week-high list, the swing tracker and the index figures."""
     def lite(m, i):
         return {"rank": i, "symbol": m["symbol"], "sector": m.get("sector") or SECTORS_ALL.get(m["symbol"]), "close": m.get("close"), "today_ret": m.get("today_ret"),
                 "usual_move": m.get("avg_range_pct"), "volume_x": m.get("vol_ratio"), "why": _why(m.get("avg_range_pct"), m.get("vol_ratio"))}
-    easy = [lite(m, i) for i, m in enumerate(latest.get("movers", [])[:20], 1)]
-    idx = latest.get("indices") or {}
-    secmap = idx.get("sector", {})
-    for blocks in ((latest.get("sector_all") or []), (latest.get("sector_all_easy") or [])):
-        for b in blocks:
-            if b["name"] in secmap:
-                b["index_move"], b["index_name"] = secmap[b["name"]]["chg"], secmap[b["name"]]["name"]
-    wide = latest.get("sector_picks") or []
+    easy = [lite(m, i) for i, m in enumerate(latest.get("movers", [])[:10], 1)]
+    wide = (latest.get("sector_picks") or [])[:10]
     tier = CFG["sector_min_median_turnover_cr"]
-    view = {"lists": {"wide": {"title": "More movement", "sub": "Small and mid-size stocks that can move more. Riskier, because fewer people trade them.",
+    idx = latest.get("indices") or {}
+    return {"lists": {"wide": {"title": "More movement", "sub": "Small and mid-size stocks that can move more. Riskier, because fewer people trade them.",
                                "note": f"All NSE stocks that trade Rs {tier:g} crore or more a day", "picks": wide or easy},
                       "easy": {"title": "Easy to trade", "sub": "Large stocks, less risky. Easy to buy and sell.",
                                "note": f"Nifty 500 stocks that trade Rs {CFG['min_median_turnover_cr']:g} crore or more a day", "picks": easy}},
-            "sectors": {"wide": latest.get("sector_all", []), "easy": latest.get("sector_all_easy", [])},
-            "high52_note": f"Rs {CFG['screen_min_median_turnover_cr']:g} crore or more a day", "indices": idx,
+            "high52_note": f"Rs {CFG['screen_min_median_turnover_cr']:g} crore or more a day",
             "high52": [{"rank": i, "symbol": x["symbol"], "sector": x.get("sector"), "close": x.get("close"), "today_ret": x.get("today_ret"),
-                        "usual_move": x.get("avg_range_pct"), "volume_x": x.get("vol_ratio"),
-                        "why": " · ".join(x.get("tags") or [])} for i, x in enumerate((latest.get("screens") or {}).get("high52", []), 1)]}
-    return view
+                        "usual_move": x.get("avg_range_pct"), "volume_x": x.get("vol_ratio"), "why": " · ".join(x.get("tags") or [])}
+                       for i, x in enumerate((latest.get("screens") or {}).get("high52", [])[:10], 1)],
+            "swing": latest.get("swing") or {"summary": {}, "lists": []},
+            "indices": {"asof": latest.get("asof"), "main": idx.get("main", []), "sectors": idx.get("sectors", []), "baskets": latest.get("baskets", [])}}
 
 
 def _access_grants(K):
@@ -1989,7 +1984,7 @@ def _top_per_day(c, score, top):
     return c[c._r <= top]
 
 
-def _wide_for_day(pn, d0, top=20):
+def _wide_for_day(pn, d0, top=10):
     """The More movement list as it would have been on a past day (same ranking, same sector cap)."""
     tier = CFG["sector_min_median_turnover_cr"]
     day = pn[(pn.date == pd.Timestamp(d0)) & (pn.med_tv >= tier) & pn.ret.notna() & ~pn.atlim].dropna(subset=["avg_range_pct", "vol_ratio", "range_ratio"]).copy()
@@ -2034,9 +2029,6 @@ def _stocks_in(view):
     """Every stock dict in the view (lists, sector windows, 52-week highs)."""
     for l in view.get("lists", {}).values():
         yield from l.get("picks", [])
-    for blocks in view.get("sectors", {}).values():
-        for b in blocks:
-            yield from b.get("picks", [])
     yield from view.get("high52", [])
 
 
@@ -2054,45 +2046,135 @@ def attach_charts(view, P):
         d.update(cache[sym])
 
 
-INDEX_STRIP = (("^NSEI", "Nifty 50"), ("^NSEBANK", "Bank Nifty"), ("^INDIAVIX", "India VIX"))
-INDEX_SECTOR = {"Information Technology": ("^CNXIT", "Nifty IT"), "Automobile and Auto Components": ("^CNXAUTO", "Nifty Auto"),
-                "Fast Moving Consumer Goods": ("^CNXFMCG", "Nifty FMCG"), "Metals & Mining": ("^CNXMETAL", "Nifty Metal"), "Realty": ("^CNXREALTY", "Nifty Realty"),
-                "Media Entertainment & Publication": ("^CNXMEDIA", "Nifty Media"), "Healthcare": ("^CNXPHARMA", "Nifty Pharma"),
-                "Financial Services": ("^CNXFIN", "Nifty Financial Services"), "Oil Gas & Consumable Fuels": ("^CNXENERGY", "Nifty Energy")}
+INDEX_LIST = [("Nifty 50", ["^NSEI"], "main"), ("Bank Nifty", ["^NSEBANK"], "main"), ("India VIX", ["^INDIAVIX"], "main"), ("Sensex", ["^BSESN"], "main"),
+              ("Nifty Next 50", ["^NSMIDCP"], "main"),
+              ("Nifty IT", ["^CNXIT"], "sectors"), ("Nifty Auto", ["^CNXAUTO"], "sectors"), ("Nifty Pharma", ["^CNXPHARMA"], "sectors"), ("Nifty FMCG", ["^CNXFMCG"], "sectors"),
+              ("Nifty Metal", ["^CNXMETAL"], "sectors"), ("Nifty Realty", ["^CNXREALTY"], "sectors"), ("Nifty Media", ["^CNXMEDIA"], "sectors"),
+              ("Nifty Energy", ["^CNXENERGY"], "sectors"), ("Nifty Infra", ["^CNXINFRA"], "sectors"), ("Nifty PSU Bank", ["^CNXPSUBANK"], "sectors"),
+              ("Nifty Financial Services", ["^CNXFIN", "NIFTY_FIN_SERVICE.NS"], "sectors"), ("Nifty Private Bank", ["NIFTY_PVT_BANK.NS"], "sectors"),
+              ("Nifty Oil & Gas", ["NIFTY_OIL_AND_GAS.NS"], "sectors"), ("Nifty Consumer Durables", ["NIFTY_CONSR_DURBL.NS"], "sectors"),
+              ("Nifty Healthcare", ["NIFTY_HEALTHCARE.NS"], "sectors"), ("Nifty Commodities", ["^CNXCMDT"], "sectors"), ("Nifty Services", ["^CNXSERVICE"], "sectors")]
 
 
-def fetch_index_moves(asof):
-    """Close and daily change of the main indices and the official sector indices (only when the latest bar is the scan day)."""
+def _stats_from_levels(c):
+    """Today, 1 week, 1 month, 6 months and 1 year change plus the 52-week range, from a series of index levels."""
+    c = c.dropna()
+    if len(c) < 3:
+        return None
+    last = float(c.iloc[-1])
+
+    def back(n):
+        return round((last / float(c.iloc[-1 - n]) - 1) * 100, 2) if len(c) > n else None
+    w = c.iloc[-252:]
+    hi, lo = float(w.max()), float(w.min())
+    return {"close": round(last, 2), "d1": back(1), "w1": back(5), "m1": back(21), "m6": back(126), "y1": back(252),
+            "hi52": round(hi, 2), "lo52": round(lo, 2), "pos52": int(round((last - lo) / (hi - lo) * 100)) if hi > lo else None, "date": str(c.index[-1].date())}
+
+
+def fetch_indices(asof):
+    """Official NSE indices from Yahoo (main and sector). Any index Yahoo does not return is skipped quietly."""
     try:
         import yfinance as yf
     except Exception:
         return {}
-    ticks = [t for t, _ in INDEX_STRIP] + [t for t, _ in INDEX_SECTOR.values()]
+    ticks = sorted({tk for _, tks, _ in INDEX_LIST for tk in tks})
     try:
-        df = yf.download(ticks, period="15d", interval="1d", progress=False, auto_adjust=False, group_by="ticker", threads=False)
+        df = yf.download(ticks, period="2y", interval="1d", progress=False, auto_adjust=False, group_by="ticker", threads=False)
     except Exception as e:
-        print("Index moves skipped:", str(e)[:100])
+        print("Indices skipped:", str(e)[:100])
         return {}
+    out = {"main": [], "sectors": []}
+    for nm, tks, kind in INDEX_LIST:
+        for tk in tks:
+            try:
+                sr = df[tk]["Close"].dropna()
+                if len(sr) < 30 or (pd.Timestamp(asof) - pd.Timestamp(sr.index[-1])).days > 4:
+                    continue
+                st = _stats_from_levels(sr)
+                if st:
+                    st["name"] = nm
+                    out[kind].append(st)
+                    break
+            except Exception:
+                continue
+    print(f"Official indices: {len(out['main'])} main, {len(out['sectors'])} sector.")
+    return out
 
-    def chg(t):
-        try:
-            sr = df[t]["Close"].dropna()
-            if len(sr) >= 2 and str(sr.index[-1].date()) == str(asof):
-                return float(sr.iloc[-1]), float((sr.iloc[-1] / sr.iloc[-2] - 1) * 100)
-        except Exception:
-            pass
-        return None
-    strip, sec = [], {}
-    for t, nm in INDEX_STRIP:
-        r = chg(t)
-        if r:
-            strip.append({"name": nm, "close": round(r[0], 2), "chg": round(r[1], 2)})
-    for ind, (t, nm) in INDEX_SECTOR.items():
-        r = chg(t)
-        if r:
-            sec[ind] = {"name": nm, "chg": round(r[1], 2)}
-    print(f"Index moves: {len(strip)} main indices, {len(sec)} sector indices.")
-    return {"strip": strip, "sector": sec}
+
+def sector_baskets(pn, asof):
+    """Our own sector figures: the average move of each NSE sector's genuinely traded stocks, chained into a level."""
+    x = pn[(pn.med_tv >= CFG["sector_min_median_turnover_cr"]) & pn.ret.notna() & pn.sector.notna()]
+    if x.empty:
+        return []
+    r = x.assign(rc=x.ret.clip(-15, 15)).groupby(["date", "sector"]).rc.mean().unstack("sector")
+    out = []
+    for nm in r.columns:
+        s = r[nm].dropna()
+        if len(s) < 40 or (pd.Timestamp(asof) - s.index[-1]).days > 4:
+            continue
+        st = _stats_from_levels((1 + s / 100).cumprod() * 100)
+        if st:
+            st["name"], st["close"], st["hi52"], st["lo52"] = nm, None, None, None
+            out.append(st)
+    print(f"Sector baskets: {len(out)} sectors.")
+    return out
+
+
+def _swing_for_day(sp, d0, top=10):
+    floor = CFG["screen_min_median_turnover_cr"]
+    x = sp[(sp.date == pd.Timestamp(d0)) & (sp.med_tv >= floor) & ~sp.atlim & sp.ret.notna()]
+    b = x[(x.new_high | (x.dist52 <= 2)) & (x.vol_ratio >= 1.5)].sort_values("vol_ratio", ascending=False).head(top)
+    return [{"symbol": r.symbol, "sector": r.sector if isinstance(r.sector, str) else None, "close": _clean(r.close)} for r in b.itertuples()]
+
+
+def swing_history(sp, dates, days=45):
+    """Keep each day's swing list in its saved scan (rebuilt from past data for older days)."""
+    ds = [str(d) for d in dates]
+    n = 0
+    for pf in sorted((OUT / "history").glob("*.json"))[-days:]:
+        h = json.loads(pf.read_text())
+        if "movers" not in h or h["asof"] not in ds or h.get("swing") is not None:
+            continue
+        h["swing"] = _swing_for_day(sp, h["asof"])
+        pf.write_text(json.dumps(h, indent=1))
+        n += 1
+    print(f"Swing history: {n} lists saved.")
+
+
+def swing_track(P, days=45):
+    """How each past swing list did after 1 day, 1 week (5), 15 and 30 trading days, and whether it still looks good."""
+    lists, agg = [], {1: [], 5: [], 15: [], 30: []}
+    for pf in sorted((OUT / "history").glob("*.json"))[-days:]:
+        h = json.loads(pf.read_text())
+        if not h.get("swing"):
+            continue
+        d0, picks = pd.Timestamp(h["asof"]), []
+        for p in h["swing"]:
+            a = P.get(p["symbol"])
+            if a is None:
+                continue
+            sd, c = pd.to_datetime(a["date"]), np.asarray(a["c"], float)
+            i0 = int(sd.searchsorted(d0))
+            if i0 >= len(sd) or sd[i0] != d0 or i0 >= len(c):
+                continue
+            ref = float(c[i0])
+            row = {"symbol": p["symbol"], "sector": p.get("sector"), "ref": round(ref, 2)}
+            for hz in agg:
+                j = i0 + hz
+                row[f"h{hz}"] = round((c[j] / ref - 1) * 100, 2) if j < len(c) else None
+                if row[f"h{hz}"] is not None:
+                    agg[hz].append(row[f"h{hz}"])
+            now, since = (c[-1] / ref - 1) * 100, len(c) - 1 - i0
+            sma = float(np.mean(c[-20:]))
+            row["now"], row["days"] = round(float(now), 2), int(since)
+            row["status"] = "done" if since >= 30 else "weak" if (now <= -5 or (now < 0 and c[-1] < sma)) else "good" if (now > 0 and c[-1] >= sma) else "watch"
+            picks.append(row)
+        if picks:
+            lists.append({"date": h["asof"], "picks": picks})
+    lists.sort(key=lambda z: z["date"], reverse=True)
+    summ = {f"h{k}": {"avg": round(float(np.mean(v)), 2), "up": int(sum(1 for x in v if x > 0)), "n": len(v)} for k, v in agg.items() if v}
+    print(f"Swing tracker: {len(lists)} lists followed.")
+    return {"summary": summ, "lists": lists}
 
 
 def _png(size):
@@ -2155,7 +2237,7 @@ def _why(usual, vol):
     return s + "."
 
 
-def sector_pick(pn, asof, top=20):
+def sector_pick(pn, asof, top=10):
     """Tonight's broad list: ALL genuinely traded NSE stocks ranked by usual volatility + volume surge. The sector is shown as context only
     (the study showed that requiring the sector to agree did not find tomorrow's movers better)."""
     tier = CFG["sector_min_median_turnover_cr"]
@@ -2629,9 +2711,20 @@ def nightly(P, dates):
     except Exception as e:
         print("More movement history skipped:", str(e)[:120])
     try:
-        latest["indices"] = fetch_index_moves(asof)
+        latest["indices"] = fetch_indices(asof)
     except Exception as e:
-        print("Index moves skipped:", str(e)[:100])
+        print("Indices skipped:", str(e)[:100])
+    try:
+        if pn is not None:
+            latest["baskets"] = sector_baskets(pn, asof)
+    except Exception as e:
+        print("Sector baskets skipped:", str(e)[:100])
+    try:
+        if sp is not None:
+            swing_history(sp, dates)
+        latest["swing"] = swing_track(P)
+    except Exception as e:
+        print("Swing tracker skipped:", str(e)[:100])
     try:
         latest["view"] = build_view(latest)
         attach_charts(latest["view"], P)
