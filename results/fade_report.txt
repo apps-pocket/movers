@@ -1,37 +1,37 @@
-FADE TEST with real 1-minute prices: top 10 picks of each list, 36 trading days, 358 stock-days. Costs 0.1% per round trip. Everything is closed at 15:15.
+FADE TEST with real 1-minute prices: top 10 picks of each list, 37 trading days, 368 stock-days. Costs 0.1% per round trip. Everything is closed at 15:15.
 Short = sell at the entry time and buy back at 15:15. Long = buy and sell at 15:15. Yahoo keeps only about 4 weeks of 1-minute data, so this grows week by week.
 
 11) Does the fade survive a realistic entry time? (all picks)
            entry time  trades  long avg % (net)  short avg % (net)  short win %
-09:15 (official open)     358             -0.24               0.04        51.12
-                09:20     358             -0.13              -0.07        50.28
-                09:30     358             -0.14              -0.06        51.96
-                09:45     358             -0.08              -0.12        49.72
-                10:15     358             -0.07              -0.13        49.16
+09:15 (official open)     368             -0.31               0.11        51.90
+                09:20     368             -0.19              -0.01        50.82
+                09:30     368             -0.19              -0.01        51.90
+                09:45     368             -0.12              -0.08        49.73
+                10:15     368             -0.11              -0.09        49.46
 
 12) With a stop-loss (the stop counts as hit if price reaches it at any time)
  side entry  stop %  trades  avg % (net)  win %  stopped out %
-short 09:20     1.0     358         0.05  36.87          57.82
-short 09:20     1.5     358        -0.01  42.18          45.25
-short 09:20     2.0     358         0.03  47.49          32.96
-short 09:30     1.0     358         0.07  40.22          54.47
-short 09:30     1.5     358         0.05  46.93          40.50
-short 09:30     2.0     358         0.04  50.00          28.49
- long 09:20     1.0     358        -0.07  32.40          62.57
- long 09:20     1.5     358        -0.10  39.11          47.21
- long 09:20     2.0     358        -0.08  42.46          33.24
- long 09:30     1.0     358        -0.08  32.12          59.78
- long 09:30     1.5     358        -0.15  37.43          45.53
- long 09:30     2.0     358        -0.15  40.50          31.28
+short 09:20     1.0     368         0.05  36.96          57.61
+short 09:20     1.5     368         0.03  42.66          44.57
+short 09:20     2.0     368         0.09  48.10          32.07
+short 09:30     1.0     368         0.11  40.49          53.80
+short 09:30     1.5     368         0.10  47.01          39.67
+short 09:30     2.0     368         0.09  50.00          27.72
+ long 09:20     1.0     368        -0.09  31.79          63.04
+ long 09:20     1.5     368        -0.12  38.32          47.83
+ long 09:20     2.0     368        -0.10  41.85          33.70
+ long 09:30     1.0     368        -0.10  31.79          60.05
+ long 09:30     1.5     368        -0.17  36.96          46.20
+ long 09:30     2.0     368        -0.17  40.49          31.79
 
 13) Short at 09:20 by opening gap
                  trades  short_net  short_win
 gap                                          
-gap down 2%+         11      -1.39      36.36
+gap down 2%+         12      -0.14      41.67
 gap down 0.5-2%      81      -0.31      45.68
-flat                134      -0.03      47.76
-gap up 0.5-2%       121       0.09      55.37
+flat                140       0.02      49.29
+gap up 0.5-2%       124       0.10      54.84
 gap up 2%+           11       0.78      72.73
 
-Stability, short at 09:20 (net): first half of the days -0.13% (180 trades), second half +0.00% (178 trades)
+Stability, short at 09:20 (net): first half of the days -0.13% (180 trades), second half +0.11% (188 trades)
    A few weeks of data is a small sample. Stock-days on the same day move together, so treat this as a hint, not proof.
