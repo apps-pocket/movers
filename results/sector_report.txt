@@ -1,60 +1,60 @@
-SECTOR STUDY: all NSE stocks with genuine trading and a sector label, 400 trading days (2025-05-13 to 2026-12-22).
+SECTOR STUDY: all NSE stocks with genuine trading and a sector label, 400 trading days (2025-05-14 to 2026-12-23).
 Sector = NSE industry. For every stock, 'peers' are the OTHER genuinely traded stocks of the same sector that day. 'Aligned peer move' = average peer move in the direction of the stock's own move (positive = the sector moved the same way).
 
 30) How many stocks pass the genuine-trading test (at least 10,000 trades a day, price Rs 50+, not at a price limit)?
 median traded a day  stocks a day  with a sector label  in a sector with 5+ stocks  sectors  liquid stocks per sector
-       Rs 25 crore+         424.0                402.2                       394.0       20                      40.7
-       Rs 50 crore+         286.4                279.5                       270.1       20                      31.5
-      Rs 100 crore+         183.2                181.4                       166.5       20                      21.5
+       Rs 25 crore+         424.1                402.2                       394.0       20                      40.8
+       Rs 50 crore+         286.4                279.6                       270.1       20                      31.5
+      Rs 100 crore+         183.2                181.4                       166.6       20                      21.5
 
-31) Does it matter what the sector did? Liquid stocks (Rs 50 crore+) that moved 4%+ today (6639 cases). Next day, by what their sector peers did today
+31) Does it matter what the sector did? Liquid stocks (Rs 50 crore+) that moved 4%+ today (6634 cases). Next day, by what their sector peers did today
                              group  stock-days  per day  next day closed 4%+ away (%)  6%+ (%)  8%+ (%)  avg day range (%)  kept the same direction (%)  avg close vs prev close, in that direction (%)  avg open-to-close, in that direction (%)
-      peers moved the OPPOSITE way         595     1.49                         16.30     6.55     3.36               4.67                        50.08                                            0.00                                     -0.12
-                        peers flat        1360     3.40                         14.56     5.74     2.06               4.29                        50.15                                            0.14                                      0.02
-  peers moved the same way, mildly        1685     4.21                         13.35     5.34     2.55               4.18                        47.24                                            0.02                                     -0.20
-peers moved the same way, strongly        2999     7.50                         14.77     5.04     2.20               4.09                        45.52                                           -0.10                                     -0.07
+      peers moved the OPPOSITE way         595     1.49                         16.30     6.55     3.36               4.67                        50.08                                            0.01                                     -0.11
+                        peers flat        1356     3.39                         14.60     5.75     2.06               4.30                        50.15                                            0.14                                      0.02
+  peers moved the same way, mildly        1687     4.22                         13.40     5.39     2.61               4.19                        47.01                                            0.00                                     -0.21
+peers moved the same way, strongly        2996     7.49                         14.75     5.01     2.17               4.09                        45.46                                           -0.10                                     -0.07
    ... by the share of sector peers that moved 1%+ the same way
                                 group  stock-days  per day  next day closed 4%+ away (%)  6%+ (%)  8%+ (%)  avg day range (%)  kept the same direction (%)  avg close vs prev close, in that direction (%)  avg open-to-close, in that direction (%)
-under 25% of peers moved the same way        1414     3.54                         15.49     6.29     2.40               4.50                        50.57                                            0.12                                     -0.04
-                            25 to 50%        1755     4.39                         14.25     5.70     2.74               4.23                        47.24                                            0.00                                     -0.18
-                            50 to 75%        1579     3.95                         13.11     5.13     2.03               4.11                        48.70                                            0.19                                     -0.06
+under 25% of peers moved the same way        1414     3.54                         15.49     6.29     2.40               4.50                        50.64                                            0.12                                     -0.03
+                            25 to 50%        1752     4.38                         14.27     5.71     2.74               4.23                        47.09                                           -0.01                                     -0.18
+                            50 to 75%        1577     3.94                         13.13     5.14     2.03               4.11                        48.45                                            0.17                                     -0.07
                                  75%+        1891     4.73                         15.18     4.65     2.27               4.05                        43.79                                           -0.29                                     -0.06
-   Comparison, all stocks that moved 1%+ today (57406 cases): next day closed 4%+ away (%) 7.96, avg day range (%) 3.15, kept the same direction (%) 48.71
+   Comparison, all stocks that moved 1%+ today (57388 cases): next day closed 4%+ away (%) 7.95, avg day range (%) 3.15, kept the same direction (%) 48.66
 
 32) Do hot sectors stay hot? Sectors with 6+ genuinely traded stocks, next day
                           sector-days  cases  avg stock move next day (%)  stocks closing 4%+ away (%)  avg day range (%)  sector kept going (%)  avg sector move in that direction (%)
-top 3 sectors by size of today's move   1197                         1.57                         6.88               2.96                  53.30                                   0.10
-                    all other sectors   4630                         1.46                         5.76               2.80                  51.60                                   0.04
-      sector moved 1.5%+ (either way)   1185                         1.70                         8.35               3.21                  50.89                                   0.07
-          sector moved less than 0.5%   2207                         1.39                         4.98               2.66                  51.47                                  -0.01
+top 3 sectors by size of today's move   1197                         1.56                         6.87               2.96                  53.13                                   0.10
+                    all other sectors   4628                         1.46                         5.75               2.80                  51.58                                   0.04
+      sector moved 1.5%+ (either way)   1185                         1.70                         8.34               3.21                  50.72                                   0.07
+          sector moved less than 0.5%   2208                         1.39                         4.97               2.65                  51.54                                  -0.01
 
 33) Which list finds tomorrow's movers? Top 10 and top 20 each day (Rs 50 crore+ stocks; the first row is the comparison)
                                                       list  stock-days  per day  next day closed 4%+ away (%)  6%+ (%)  8%+ (%)  avg day range (%)  kept the same direction (%)  avg close vs prev close, in that direction (%)  avg open-to-close, in that direction (%)  lift 4%+
-                               all genuinely traded stocks      107732   269.33                          6.38     1.82     0.67               2.88                        48.97                                            0.01                                     -0.02      1.00
-        top 10: usual volatility + surge (no sector check)        3987     9.97                         18.41     7.57     3.56               4.83                        47.73                                            0.03                                     -0.11      2.88
-top 10: movers of 3%+ today, same ranking, no sector check        3962     9.90                         16.30     6.69     3.13               4.63                        49.17                                            0.07                                     -0.09      2.55
-                      top 10: new: sector-confirmed movers        2998     7.50                         14.01     5.30     2.57               4.03                        49.97                                            0.13                                     -0.07      2.19
-                      top 10: new, strong sector move only        1936     4.84                         13.69     5.17     2.43               4.01                        50.67                                            0.15                                     -0.08      2.14
-        top 20: usual volatility + surge (no sector check)        7976    19.94                         15.95     6.04     2.55               4.42                        48.43                                            0.03                                     -0.09      2.50
-top 20: movers of 3%+ today, same ranking, no sector check        7399    18.50                         14.22     5.43     2.39               4.22                        48.67                                            0.04                                     -0.10      2.23
-                      top 20: new: sector-confirmed movers        4711    11.78                         13.29     4.84     2.14               3.92                        49.42                                            0.07                                     -0.10      2.08
-                      top 20: new, strong sector move only        2971     7.43                         13.26     4.75     2.12               3.92                        49.71                                            0.11                                     -0.08      2.08
+                               all genuinely traded stocks      107733   269.33                          6.37     1.82     0.66               2.88                        48.93                                            0.01                                     -0.03      1.00
+        top 10: usual volatility + surge (no sector check)        3987     9.97                         18.43     7.57     3.56               4.83                        47.58                                            0.02                                     -0.12      2.89
+top 10: movers of 3%+ today, same ranking, no sector check        3962     9.90                         16.36     6.71     3.13               4.63                        49.02                                            0.06                                     -0.10      2.57
+                      top 10: new: sector-confirmed movers        2998     7.50                         14.04     5.30     2.57               4.03                        49.73                                            0.10                                     -0.08      2.20
+                      top 10: new, strong sector move only        1928     4.82                         13.59     5.03     2.39               4.00                        50.47                                            0.13                                     -0.08      2.13
+        top 20: usual volatility + surge (no sector check)        7976    19.94                         15.97     6.06     2.55               4.42                        48.29                                            0.03                                     -0.09      2.51
+top 20: movers of 3%+ today, same ranking, no sector check        7398    18.50                         14.23     5.43     2.39               4.21                        48.50                                            0.03                                     -0.11      2.23
+                      top 20: new: sector-confirmed movers        4711    11.78                         13.31     4.84     2.14               3.91                        49.20                                            0.05                                     -0.11      2.09
+                      top 20: new, strong sector move only        2962     7.40                         13.20     4.66     2.09               3.92                        49.56                                            0.10                                     -0.09      2.07
 
 33b) The new top 20 at different liquidity levels
 median traded a day  picks a day  picks: 4%+ away (%)  all: 4%+ away (%)  lift  picks: 8%+ (%)  all: 8%+ (%)  kept direction (%)
-       Rs 25 crore+        13.68                14.54               7.10  2.05            2.23          0.77               49.75
-       Rs 50 crore+        11.78                13.29               6.38  2.08            2.14          0.67               49.42
-      Rs 100 crore+         9.12                12.30               5.58  2.20            2.11          0.57               48.73
+       Rs 25 crore+        13.68                14.54               7.09  2.05            2.23          0.76               49.55
+       Rs 50 crore+        11.78                13.31               6.37  2.09            2.14          0.66               49.20
+      Rs 100 crore+         9.11                12.33               5.57  2.21            2.11          0.57               48.48
 
 34) Is the new top 20 steady by quarter?
         picks: 4%+ away (%)  all: 4%+ away (%)  kept direction (%)  avg in direction (%)  stock-days  lift
 date                                                                                                      
-2025Q2                13.87               4.62               56.00                  0.50         375   3.0
+2025Q2                13.65               4.49               54.87                  0.40         359   3.0
 2025Q3                 9.19               3.87               48.35                  0.09         544   2.4
 2025Q4                 9.35               3.41               51.74                  0.15         460   2.7
 2026Q1                20.30              10.35               48.23                 -0.18         877   2.0
 2026Q2                13.46               8.25               50.27                  0.23         921   1.6
 2026Q3                11.14               5.98               46.52                 -0.22         718   1.9
-2026Q4                11.88               7.79               47.66                  0.14         833   1.5
+2026Q4                12.23               7.73               47.51                  0.09         842   1.6
 
    For learning only. 'Kept the same direction' = the stock closed next day further in the direction it moved today (about 50% would be a coin flip). Stocks of one sector move together, so the real number of independent cases is smaller than it looks.

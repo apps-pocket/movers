@@ -412,7 +412,254 @@
    "score": 72.7
   }
  ],
- "outcomes": null,
+ "outcomes": {
+  "next_date": "2026-12-23",
+  "ref": "pc",
+  "rows": {
+   "CGCL": {
+    "gap": 5.0,
+    "oc": 8.95,
+    "cc": 14.4,
+    "range_pct": 9.81,
+    "up": 15.3,
+    "down": 5.0
+   },
+   "IIFL": {
+    "gap": 1.58,
+    "oc": 3.75,
+    "cc": 5.38,
+    "range_pct": 6.44,
+    "up": 6.08,
+    "down": -0.46
+   },
+   "CUPID": {
+    "gap": 0.3,
+    "oc": 1.16,
+    "cc": 1.46,
+    "range_pct": 5.0,
+    "up": 2.48,
+    "down": -2.53
+   },
+   "APARINDS": {
+    "gap": -0.09,
+    "oc": 0.11,
+    "cc": 0.01,
+    "range_pct": 3.02,
+    "up": 1.09,
+    "down": -1.93
+   },
+   "WAAREEENER": {
+    "gap": 0.44,
+    "oc": -0.14,
+    "cc": 0.3,
+    "range_pct": 2.3,
+    "up": 2.5,
+    "down": 0.19
+   },
+   "REDINGTON": {
+    "gap": -1.0,
+    "oc": 0.99,
+    "cc": -0.02,
+    "range_pct": 4.42,
+    "up": 1.68,
+    "down": -2.69
+   },
+   "ADANIENSOL": {
+    "gap": -0.43,
+    "oc": -2.35,
+    "cc": -2.77,
+    "range_pct": 6.64,
+    "up": 2.69,
+    "down": -3.92
+   },
+   "FORCEMOT": {
+    "gap": -0.65,
+    "oc": 2.18,
+    "cc": 1.52,
+    "range_pct": 3.77,
+    "up": 2.96,
+    "down": -0.78
+   },
+   "ATHERENERG": {
+    "gap": 0.06,
+    "oc": -0.06,
+    "cc": -0.0,
+    "range_pct": 2.02,
+    "up": 0.56,
+    "down": -1.47
+   },
+   "ANGELONE": {
+    "gap": 0.0,
+    "oc": 0.19,
+    "cc": 0.19,
+    "range_pct": 3.13,
+    "up": 2.79,
+    "down": -0.34
+   },
+   "PFOCUS": {
+    "gap": 0.38,
+    "oc": -1.63,
+    "cc": -1.26,
+    "range_pct": 3.41,
+    "up": 1.19,
+    "down": -2.23
+   },
+   "LAURUSLABS": {
+    "gap": 0.0,
+    "oc": 0.74,
+    "cc": 0.74,
+    "range_pct": 2.42,
+    "up": 1.33,
+    "down": -1.09
+   },
+   "TATAELXSI": {
+    "gap": 0.3,
+    "oc": -0.43,
+    "cc": -0.13,
+    "range_pct": 2.3,
+    "up": 1.37,
+    "down": -0.93
+   },
+   "ACUTAAS": {
+    "gap": 0.03,
+    "oc": 1.8,
+    "cc": 1.83,
+    "range_pct": 2.77,
+    "up": 2.8,
+    "down": 0.03
+   },
+   "ADANIGREEN": {
+    "gap": -0.09,
+    "oc": 0.15,
+    "cc": 0.06,
+    "range_pct": 3.24,
+    "up": 2.03,
+    "down": -1.21
+   },
+   "MPHASIS": {
+    "gap": 0.29,
+    "oc": -1.36,
+    "cc": -1.07,
+    "range_pct": 2.72,
+    "up": 1.35,
+    "down": -1.38
+   },
+   "DATAPATTNS": {
+    "gap": 0.28,
+    "oc": -1.28,
+    "cc": -0.99,
+    "range_pct": 2.46,
+    "up": 0.51,
+    "down": -1.95
+   },
+   "CHENNPETRO": {
+    "gap": -0.1,
+    "oc": -1.08,
+    "cc": -1.18,
+    "range_pct": 1.59,
+    "up": 0.26,
+    "down": -1.32
+   },
+   "PVRINOX": {
+    "gap": 0.56,
+    "oc": 1.21,
+    "cc": 1.78,
+    "range_pct": 2.21,
+    "up": 2.44,
+    "down": 0.22
+   },
+   "BOSCHLTD": {
+    "gap": -94.86,
+    "oc": 16.16,
+    "cc": -94.03,
+    "range_pct": 18.12,
+    "up": -94.02,
+    "down": -94.95
+   }
+  },
+  "wide_rows": {
+   "CGCL": {
+    "gap": 5.0,
+    "oc": 8.95,
+    "cc": 14.4,
+    "range_pct": 9.81,
+    "up": 15.3,
+    "down": 5.0
+   },
+   "IIFL": {
+    "gap": 1.58,
+    "oc": 3.75,
+    "cc": 5.38,
+    "range_pct": 6.44,
+    "up": 6.08,
+    "down": -0.46
+   },
+   "STYLEBAAZA": {
+    "gap": -0.01,
+    "oc": 1.07,
+    "cc": 1.06,
+    "range_pct": 8.45,
+    "up": 4.79,
+    "down": -3.65
+   },
+   "CUPID": {
+    "gap": 0.3,
+    "oc": 1.16,
+    "cc": 1.46,
+    "range_pct": 5.0,
+    "up": 2.48,
+    "down": -2.53
+   },
+   "DIACABS": {
+    "gap": 0.34,
+    "oc": 1.17,
+    "cc": 1.52,
+    "range_pct": 4.1,
+    "up": 2.41,
+    "down": -1.71
+   },
+   "APARINDS": {
+    "gap": -0.09,
+    "oc": 0.11,
+    "cc": 0.01,
+    "range_pct": 3.02,
+    "up": 1.09,
+    "down": -1.93
+   },
+   "AVALON": {
+    "gap": 0.56,
+    "oc": 1.95,
+    "cc": 2.52,
+    "range_pct": 5.38,
+    "up": 4.57,
+    "down": -0.84
+   },
+   "WAAREEENER": {
+    "gap": 0.44,
+    "oc": -0.14,
+    "cc": 0.3,
+    "range_pct": 2.3,
+    "up": 2.5,
+    "down": 0.19
+   },
+   "CUB": {
+    "gap": 1.04,
+    "oc": 1.12,
+    "cc": 2.17,
+    "range_pct": 3.55,
+    "up": 4.15,
+    "down": 0.56
+   },
+   "REDINGTON": {
+    "gap": -1.0,
+    "oc": 0.99,
+    "cc": -0.02,
+    "range_pct": 4.42,
+    "up": 1.68,
+    "down": -2.69
+   }
+  }
+ },
  "wide": [
   {
    "symbol": "CGCL",
