@@ -1,129 +1,129 @@
-BIG MOVES STUDY: Nifty 500 stocks that were liquid the day before (median Rs 100 crore or more traded a day), 400 trading days (2025-05-14 to 2026-12-23), about 179 stocks a day.
+BIG MOVES STUDY: Nifty 500 stocks that were liquid the day before (median Rs 100 crore or more traded a day), 400 trading days (2025-05-15 to 2026-12-24), about 179 stocks a day.
 'Move' = closing price vs the previous close. Up and down are counted separately.
 
 23) How often does a liquid stock move this much in one day?
                             move  up, per month  down, per month  up, per day  different stocks (up)  different stocks (down)
-                             6%+          37.28            20.42         1.78                    208                      162
-                             8%+          14.28             6.35         0.68                    125                       78
-                            10%+           5.78             2.78         0.28                     68                       41
-                            12%+           2.84             1.63         0.14                     39                       25
-                            15%+           0.52             0.79         0.02                      8                       15
-closed at a 5/10/20% price limit           4.83             1.73         0.23                     55                       24
+                             6%+          37.06            20.48         1.76                    208                      163
+                             8%+          14.18             6.40         0.68                    125                       79
+                            10%+           5.72             2.84         0.27                     68                       42
+                            12%+           2.78             1.63         0.13                     39                       25
+                            15%+           0.47             0.79         0.02                      8                       15
+closed at a 5/10/20% price limit           4.78             1.73         0.23                     55                       24
 
 23b) The same by how liquid the stock is (more liquid = fewer big moves)
 traded a day (median)  stocks a day  8%+ up, per month  8%+ down, per month  10%+ up, per month  price limit, up, per month
-         Rs 40 crore+        293.71              26.36                11.08               10.76                        9.71
-        Rs 100 crore+        179.49              14.28                 6.35                5.78                        4.83
+         Rs 40 crore+        293.71              26.09                11.13               10.66                        9.56
+        Rs 100 crore+        179.51              14.18                 6.40                5.72                        4.78
         Rs 300 crore+         48.75               3.36                 1.89                1.26                        2.36
 
-24) Can you catch an 8%+ UP day? 272 events, by how the stock OPENED (numbers are in the direction of the move)
+24) Can you catch an 8%+ UP day? 270 events, by how the stock OPENED (numbers are in the direction of the move)
                          share of events (%)  cases  avg_gap  open_to_close  best_after_open  closed near the day's extreme (%)
 gap_d                                                                                                                          
-opened against the move                11.76     32    -0.61          10.83            12.31                              90.62
-gap 0 to 3%                            49.26    134     1.05           9.03            10.38                              86.57
-gap 3 to 6%                            22.79     62     4.31           5.53             6.81                              67.74
-gap 6%+                                16.18     44     7.57           3.23             5.05                              40.91
+opened against the move                11.85     32    -0.61          10.83            12.31                              90.62
+gap 0 to 3%                            49.26    133     1.06           9.04            10.40                              86.47
+gap 3 to 6%                            22.96     62     4.31           5.53             6.81                              67.74
+gap 6%+                                15.93     43     7.43           3.26             5.08                              41.86
 
-24) Can you catch an 8%+ DOWN day? 121 events, by how the stock OPENED (numbers are in the direction of the move)
+24) Can you catch an 8%+ DOWN day? 122 events, by how the stock OPENED (numbers are in the direction of the move)
                          share of events (%)  cases  avg_gap  open_to_close  best_after_open  closed near the day's extreme (%)
 gap_d                                                                                                                          
-opened against the move                31.40     38    -0.62          10.95            12.48                              89.47
-gap 0 to 3%                            29.75     36     1.25           8.45             9.59                              91.67
-gap 3 to 6%                            19.01     23     4.37           6.28             7.90                              65.22
-gap 6%+                                19.83     24    11.03           6.21             8.43                              54.17
+opened against the move                31.15     38    -0.62          10.95            12.48                              89.47
+gap 0 to 3%                            29.51     36     1.25           8.45             9.59                              91.67
+gap 3 to 6%                            19.67     24     4.44           6.25             7.82                              66.67
+gap 6%+                                19.67     24    11.03           6.21             8.43                              54.17
    'open_to_close' is what a buyer (seller) at the official open captured. 'best_after_open' is the best point reached after the open.
 
 25) What happens after a gap UP? (all liquid stocks that opened 2%+ above the previous close; numbers in the direction of the gap)
              cases  ended 8%+ away (%)  ended 10%+ away (%)  open_to_close  open-to-close +3% or more (%)  open-to-close -3% or worse (%)  best_after_open
 gap_d                                                                                                                                                     
 gap 2 to 3%    851                2.59                 0.71           0.11                          11.99                            9.75             2.04
-gap 3 to 5%    497                9.46                 3.02          -0.15                          13.48                           14.89             2.12
+gap 3 to 5%    495                9.49                 3.03          -0.15                          13.33                           14.95             2.10
 gap 5 to 8%    146               32.19                13.70           0.03                          17.81                           16.44             2.77
-gap 8%+         19               63.16                47.37          -0.31                          26.32                           26.32             3.59
+gap 8%+         18               61.11                44.44          -0.42                          27.78                           27.78             3.56
 
 25) What happens after a gap DOWN? (all liquid stocks that opened 2%+ below the previous close; numbers in the direction of the gap)
              cases  ended 8%+ away (%)  ended 10%+ away (%)  open_to_close  open-to-close +3% or more (%)  open-to-close -3% or worse (%)  best_after_open
 gap_d                                                                                                                                                     
 gap 2 to 3%    805                1.12                 0.12          -0.35                           8.20                            9.94             1.77
-gap 3 to 5%    365                4.66                 1.92          -0.66                           9.04                           17.53             1.80
-gap 5 to 8%     92               14.13                 8.70          -1.51                          13.04                           36.96             2.13
+gap 3 to 5%    367                4.63                 1.91          -0.66                           8.99                           17.44             1.80
+gap 5 to 8%     93               15.05                 9.68          -1.43                          13.98                           36.56             2.17
 gap 8%+         26               65.38                53.85           2.16                          42.31                           30.77             6.15
 
 26) What came before? Next-day 8%+ move by group of each feature, measured at the close. All liquid stocks: 0.55% of stock-days move 8%+ (up 0.38%, down 0.17%)
                             feature  group (0 low, 4 high)  feature avg  next-day 8%+ (%)  up 8%+ (%)  down 8%+ (%)  lift
-days with a 5%+ move in the last 60                      0         0.43              0.24        0.15          0.09  0.44
+days with a 5%+ move in the last 60                      0         0.43              0.24        0.15          0.10  0.45
 days with a 5%+ move in the last 60                      1         2.00              0.31        0.20          0.12  0.57
-days with a 5%+ move in the last 60                      2         3.00              0.69        0.45          0.24  1.26
-days with a 5%+ move in the last 60                      3         6.43              1.58        1.18          0.40  2.90
+days with a 5%+ move in the last 60                      2         3.00              0.69        0.46          0.24  1.27
+days with a 5%+ move in the last 60                      3         6.43              1.58        1.17          0.41  2.89
               usual daily range (%)                      0         1.72              0.05        0.02          0.03  0.09
               usual daily range (%)                      1         2.19              0.24        0.16          0.08  0.45
               usual daily range (%)                      2         2.57              0.31        0.15          0.17  0.58
               usual daily range (%)                      3         3.04              0.41        0.25          0.16  0.75
-              usual daily range (%)                      4         4.28              1.71        1.31          0.40  3.13
+              usual daily range (%)                      4         4.28              1.71        1.30          0.41  3.13
            volume vs 20-day average                      0         0.41              0.31        0.20          0.12  0.58
            volume vs 20-day average                      1         0.62              0.42        0.34          0.08  0.77
            volume vs 20-day average                      2         0.81              0.52        0.36          0.16  0.95
            volume vs 20-day average                      3         1.08              0.49        0.37          0.12  0.90
-           volume vs 20-day average                      4         2.28              0.99        0.63          0.36  1.82
-             today's range vs usual                      0         0.55              0.40        0.34          0.07  0.74
+           volume vs 20-day average                      4         2.28              0.99        0.62          0.37  1.82
+             today's range vs usual                      0         0.55              0.41        0.34          0.08  0.75
              today's range vs usual                      1         0.74              0.42        0.29          0.13  0.77
              today's range vs usual                      2         0.91              0.45        0.32          0.13  0.82
              today's range vs usual                      3         1.12              0.54        0.38          0.16  1.00
-             today's range vs usual                      4         1.65              0.91        0.55          0.36  1.68
+             today's range vs usual                      4         1.65              0.91        0.54          0.36  1.66
                    today's move (%)                      0        -2.57              0.80        0.50          0.29  1.46
                    today's move (%)                      1        -0.81              0.32        0.21          0.11  0.59
                    today's move (%)                      2        -0.02              0.27        0.21          0.06  0.50
                    today's move (%)                      3         0.81              0.36        0.27          0.09  0.67
-                   today's move (%)                      4         2.88              0.97        0.68          0.29  1.78
-                    20-day move (%)                      0       -12.18              0.82        0.61          0.21  1.50
-                    20-day move (%)                      1        -3.45              0.31        0.23          0.08  0.56
-                    20-day move (%)                      2         0.55              0.28        0.17          0.11  0.51
-                    20-day move (%)                      3         5.06              0.44        0.31          0.13  0.81
-                    20-day move (%)                      4        15.50              0.89        0.57          0.31  1.62
+                   today's move (%)                      4         2.88              0.96        0.68          0.29  1.77
+                    20-day move (%)                      0       -12.19              0.82        0.61          0.22  1.51
+                    20-day move (%)                      1        -3.47              0.31        0.23          0.08  0.56
+                    20-day move (%)                      2         0.53              0.28        0.17          0.11  0.51
+                    20-day move (%)                      3         5.03              0.44        0.31          0.13  0.81
+                    20-day move (%)                      4        15.46              0.88        0.57          0.31  1.61
 distance below the 52-week high (%)                      0         2.92              0.60        0.37          0.23  1.10
-distance below the 52-week high (%)                      1         9.05              0.41        0.25          0.16  0.75
-distance below the 52-week high (%)                      2        16.18              0.32        0.21          0.11  0.58
-distance below the 52-week high (%)                      3        24.33              0.59        0.41          0.18  1.08
-distance below the 52-week high (%)                      4        48.24              0.79        0.60          0.19  1.45
+distance below the 52-week high (%)                      1         9.04              0.41        0.25          0.16  0.75
+distance below the 52-week high (%)                      2        16.17              0.32        0.21          0.11  0.58
+distance below the 52-week high (%)                      3        24.31              0.59        0.41          0.18  1.08
+distance below the 52-week high (%)                      4        48.23              0.79        0.59          0.20  1.45
                     6-day range (%)                      0         3.47              0.08        0.03          0.04  0.14
-                    6-day range (%)                      1         5.00              0.15        0.08          0.08  0.28
-                    6-day range (%)                      2         6.44              0.38        0.24          0.13  0.69
-                    6-day range (%)                      3         8.35              0.67        0.49          0.18  1.23
-                    6-day range (%)                      4        15.93              1.45        1.04          0.41  2.66
+                    6-day range (%)                      1         4.99              0.15        0.08          0.08  0.28
+                    6-day range (%)                      2         6.43              0.38        0.24          0.13  0.69
+                    6-day range (%)                      3         8.34              0.67        0.49          0.18  1.23
+                    6-day range (%)                      4        16.04              1.45        1.03          0.42  2.66
 
 27) Which list finds tomorrow's 8%+ movers best? Top 10 and top 20 of each day (all liquid stocks as the comparison)
                                                      list  stock-days  8%+ away (%)  up 8%+ (%)  down 8%+ (%)  10%+ away (%)  average move (%)  lift 8%+
-                                        all liquid stocks       70655          0.54        0.37          0.17           0.22              1.44      1.00
-              top 10: volatility+surge (the current list)        3990          2.66        1.68          0.98           1.38              2.25      4.87
-              top 20: volatility+surge (the current list)        7980          1.85        1.20          0.65           0.98              2.05      3.40
-                     top 10: surge (volume + range today)        3990          1.65        1.05          0.60           0.98              1.84      3.03
-                     top 20: surge (volume + range today)        7980          1.25        0.74          0.51           0.68              1.71      2.30
-                         top 10: big mover today + volume        3990          1.78        1.13          0.65           0.95              1.91      3.26
-                         top 20: big mover today + volume        7980          1.34        0.84          0.50           0.66              1.77      2.46
-                     top 10: jumpy (many 5%+ days lately)        3990          2.36        1.73          0.63           1.08              2.30      4.32
-                     top 20: jumpy (many 5%+ days lately)        7980          1.98        1.47          0.51           0.98              2.13      3.63
-                                    top 10: jumpy + surge        3990          2.26        1.40          0.85           1.23              2.17      4.13
-                                    top 20: jumpy + surge        7980          1.78        1.14          0.64           0.88              1.99      3.26
-                       top 10: jumpy + big mover + volume        3990          2.68        1.70          0.98           1.35              2.23      4.91
-                       top 20: jumpy + big mover + volume        7980          1.90        1.25          0.65           0.98              2.04      3.49
-top 10: breakout (20-day gain, near 52-week high, volume)        3990          1.08        0.55          0.53           0.55              1.65      1.97
+                                        all liquid stocks       70663          0.54        0.37          0.17           0.22              1.44      1.00
+              top 10: volatility+surge (the current list)        3990          2.63        1.65          0.98           1.35              2.25      4.82
+              top 20: volatility+surge (the current list)        7980          1.84        1.19          0.65           0.96              2.04      3.37
+                     top 10: surge (volume + range today)        3990          1.63        1.03          0.60           0.95              1.83      2.98
+                     top 20: surge (volume + range today)        7980          1.24        0.73          0.51           0.66              1.71      2.27
+                         top 10: big mover today + volume        3990          1.75        1.10          0.65           0.93              1.90      3.21
+                         top 20: big mover today + volume        7980          1.33        0.83          0.50           0.65              1.77      2.43
+                     top 10: jumpy (many 5%+ days lately)        3990          2.36        1.73          0.63           1.08              2.29      4.32
+                     top 20: jumpy (many 5%+ days lately)        7980          1.97        1.45          0.51           0.96              2.12      3.60
+                                    top 10: jumpy + surge        3990          2.23        1.38          0.85           1.20              2.17      4.09
+                                    top 20: jumpy + surge        7980          1.77        1.13          0.64           0.86              1.98      3.24
+                       top 10: jumpy + big mover + volume        3990          2.66        1.68          0.98           1.33              2.22      4.87
+                       top 20: jumpy + big mover + volume        7980          1.89        1.24          0.65           0.96              2.04      3.47
+top 10: breakout (20-day gain, near 52-week high, volume)        3990          1.08        0.55          0.53           0.55              1.64      1.97
 top 20: breakout (20-day gain, near 52-week high, volume)        7980          0.95        0.64          0.31           0.40              1.56      1.74
 
 27b) Is the best list ('jumpy (many 5%+ days lately)', top 20) steady by quarter?
         top 20: 8%+ away (%)  all liquid: 8%+ away (%)  stock-days in top 20  lift
 date                                                                              
-2025Q2                  2.50                      0.47                   680   5.3
+2025Q2                  2.42                      0.46                   660   5.3
 2025Q3                  1.09                      0.30                  1280   3.6
 2025Q4                  1.53                      0.33                  1240   4.6
 2026Q1                  2.88                      0.80                  1180   3.6
 2026Q2                  2.83                      0.84                  1200   3.4
 2026Q3                  2.00                      0.49                  1300   4.1
-2026Q4                  1.27                      0.53                  1100   2.4
+2026Q4                  1.25                      0.52                  1120   2.4
 
 28) When do 8%+ days happen? Number of liquid stocks with an 8%+ move, by month (results seasons show up as peaks)
          up  down  trading days  per day
 date                                    
-2025-05  19     1            13     1.54
+2025-05  17     1            12     1.50
 2025-06   8     1            21     0.43
 2025-07   6     5            23     0.48
 2025-08  10     3            19     0.68
@@ -142,11 +142,11 @@ date
 2026-09  10    12            21     1.05
 2026-10  10     6            20     0.80
 2026-11  12    11            19     1.21
-2026-12   7     6            17     0.76
+2026-12   7     7            18     0.78
 
-29) The day AFTER an 8%+ UP day (liquid stocks, 273 cases): does it keep going? Numbers in the direction of the first move
+29) The day AFTER an 8%+ UP day (liquid stocks, 272 cases): does it keep going? Numbers in the direction of the first move
  cases  next-day gap  next-day open-to-close  next day closes further in the same direction (%)  next day another 8%+ (%)  next day gives back 4%+ (%)
-   273          0.48                   -0.37                                              46.89                      2.56                         9.16
+   272          0.47                    -0.4                                              46.32                      2.57                         9.56
 
 29) The day AFTER an 8%+ DOWN day (liquid stocks, 123 cases): does it keep going? Numbers in the direction of the first move
  cases  next-day gap  next-day open-to-close  next day closes further in the same direction (%)  next day another 8%+ (%)  next day gives back 4%+ (%)
