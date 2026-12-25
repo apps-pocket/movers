@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-24",
- "generated_at": "25 Dec 2026, 08:56 AM IST",
+ "generated_at": "26 Dec 2026, 04:33 AM IST",
  "market": {
   "stocks_scanned": 2321,
   "pct_above_50dma": 35.5,
@@ -5793,7 +5793,7 @@
      {
       "symbol": "SBCL",
       "sector": null,
-      "ref": 1249.6,
+      "ref": 3778.63,
       "h1": -0.03,
       "h5": -2.23,
       "h15": null,
@@ -11374,7 +11374,7 @@
       {
        "symbol": "SBCL",
        "sector": null,
-       "ref": 1249.6,
+       "ref": 3778.63,
        "h1": -0.03,
        "h5": -2.23,
        "h15": null,
