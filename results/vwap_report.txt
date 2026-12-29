@@ -1,32 +1,32 @@
-VWAP STRETCH TEST with real 1-minute prices: top 20 picks of each list, 28 trading days, 560 stock-days.
+VWAP STRETCH TEST with real 1-minute prices: top 20 picks of each list, 29 trading days, 580 stock-days.
 Rule: after 09:45, when price is 1% / 1.5% / 2% above (below) the day's VWAP, SELL (BUY) at the next minute's open, aiming back towards VWAP. The stop is 1x or 1.5x the stretch beyond the entry. Target = half of the way back or all the way back to VWAP. Costs 0.1% per trade.
 
-22) Stretch of 1.0% from VWAP: 414 trades in 560 stock-days; sells (price above VWAP) 170, buys (price below VWAP) 244; the distance back to VWAP is typically 1.09% of the price
+22) Stretch of 1.0% from VWAP: 428 trades in 580 stock-days; sells (price above VWAP) 179, buys (price below VWAP) 249; the distance back to VWAP is typically 1.09% of the price
             stop                     rule  trades  avg % net  win %  buy trades avg %  sell trades avg %
-1.0x the stretch      target halfway back     414      -0.12  62.08             -0.15              -0.08
-1.0x the stretch              target VWAP     414      -0.12  49.52             -0.15              -0.08
-1.0x the stretch no target, sell at 15:15     414      -0.08  42.75             -0.08              -0.07
-1.5x the stretch      target halfway back     414      -0.10  66.18             -0.14              -0.04
-1.5x the stretch              target VWAP     414      -0.13  53.14             -0.16              -0.07
-1.5x the stretch no target, sell at 15:15     414      -0.10  46.38             -0.11              -0.08
+1.0x the stretch      target halfway back     428      -0.12  61.92             -0.15              -0.09
+1.0x the stretch              target VWAP     428      -0.13  48.83             -0.15              -0.10
+1.0x the stretch no target, sell at 15:15     428      -0.09  42.29             -0.09              -0.09
+1.5x the stretch      target halfway back     428      -0.10  65.89             -0.14              -0.05
+1.5x the stretch              target VWAP     428      -0.14  52.34             -0.17              -0.10
+1.5x the stretch no target, sell at 15:15     428      -0.11  45.79             -0.12              -0.11
 
-22) Stretch of 1.5% from VWAP: 219 trades in 560 stock-days; sells (price above VWAP) 92, buys (price below VWAP) 127; the distance back to VWAP is typically 1.58% of the price
+22) Stretch of 1.5% from VWAP: 222 trades in 580 stock-days; sells (price above VWAP) 94, buys (price below VWAP) 128; the distance back to VWAP is typically 1.58% of the price
             stop                     rule  trades  avg % net  win %  buy trades avg %  sell trades avg %
-1.0x the stretch      target halfway back     219      -0.14  60.73             -0.18              -0.10
-1.0x the stretch              target VWAP     219      -0.15  48.86             -0.21              -0.06
-1.0x the stretch no target, sell at 15:15     219      -0.10  43.84             -0.13              -0.06
-1.5x the stretch      target halfway back     219      -0.13  62.56             -0.14              -0.13
-1.5x the stretch              target VWAP     219      -0.17  50.23             -0.20              -0.13
-1.5x the stretch no target, sell at 15:15     219      -0.14  45.21             -0.14              -0.14
+1.0x the stretch      target halfway back     222      -0.14  60.81             -0.19              -0.08
+1.0x the stretch              target VWAP     222      -0.16  48.20             -0.22              -0.08
+1.0x the stretch no target, sell at 15:15     222      -0.11  43.24             -0.14              -0.08
+1.5x the stretch      target halfway back     222      -0.14  62.61             -0.16              -0.11
+1.5x the stretch              target VWAP     222      -0.18  50.00             -0.22              -0.13
+1.5x the stretch no target, sell at 15:15     222      -0.15  45.05             -0.16              -0.14
 
-22) Stretch of 2.0% from VWAP: 103 trades in 560 stock-days; sells (price above VWAP) 40, buys (price below VWAP) 63; the distance back to VWAP is typically 2.10% of the price
+22) Stretch of 2.0% from VWAP: 105 trades in 580 stock-days; sells (price above VWAP) 41, buys (price below VWAP) 64; the distance back to VWAP is typically 2.10% of the price
             stop                     rule  trades  avg % net  win %  buy trades avg %  sell trades avg %
-1.0x the stretch      target halfway back     103      -0.23  53.40             -0.23              -0.23
-1.0x the stretch              target VWAP     103      -0.38  41.75             -0.14              -0.76
-1.0x the stretch no target, sell at 15:15     103      -0.39  37.86             -0.18              -0.72
-1.5x the stretch      target halfway back     103      -0.26  53.40             -0.27              -0.25
-1.5x the stretch              target VWAP     103      -0.49  41.75             -0.22              -0.92
-1.5x the stretch no target, sell at 15:15     103      -0.49  37.86             -0.24              -0.89
+1.0x the stretch      target halfway back     105      -0.24  53.33             -0.26              -0.20
+1.0x the stretch              target VWAP     105      -0.37  41.90             -0.17              -0.69
+1.0x the stretch no target, sell at 15:15     105      -0.40  38.10             -0.21              -0.69
+1.5x the stretch      target halfway back     105      -0.28  53.33             -0.32              -0.22
+1.5x the stretch              target VWAP     105      -0.49  41.90             -0.27              -0.85
+1.5x the stretch no target, sell at 15:15     105      -0.50  38.10             -0.28              -0.85
 
-Stability (1.5% stretch, stop 1.5x, target VWAP): first half of the days -0.19% (114 trades), second half -0.16% (105 trades)
+Stability (1.5% stretch, stop 1.5x, target VWAP): first half of the days -0.19% (114 trades), second half -0.18% (108 trades)
    A few weeks of data is a small sample; stocks on the same day move together. Treat this as a first look.

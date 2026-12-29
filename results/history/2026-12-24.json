@@ -412,7 +412,254 @@
    "score": 69.92
   }
  ],
- "outcomes": null,
+ "outcomes": {
+  "next_date": "2026-12-28",
+  "ref": "pc",
+  "rows": {
+   "CGCL": {
+    "gap": -0.55,
+    "oc": -0.53,
+    "cc": -1.07,
+    "range_pct": 4.16,
+    "up": 0.56,
+    "down": -3.58
+   },
+   "PFOCUS": {
+    "gap": -0.34,
+    "oc": -2.89,
+    "cc": -3.22,
+    "range_pct": 4.76,
+    "up": 0.04,
+    "down": -4.71
+   },
+   "ADANIENSOL": {
+    "gap": 0.31,
+    "oc": -0.97,
+    "cc": -0.66,
+    "range_pct": 2.88,
+    "up": 0.45,
+    "down": -2.44
+   },
+   "ADANIGREEN": {
+    "gap": 0.22,
+    "oc": -0.89,
+    "cc": -0.67,
+    "range_pct": 3.55,
+    "up": 0.22,
+    "down": -3.34
+   },
+   "LICHSGFIN": {
+    "gap": 0.04,
+    "oc": -1.7,
+    "cc": -1.66,
+    "range_pct": 3.73,
+    "up": 1.55,
+    "down": -2.19
+   },
+   "MANAPPURAM": {
+    "gap": -1.15,
+    "oc": -0.41,
+    "cc": -1.56,
+    "range_pct": 3.07,
+    "up": 0.27,
+    "down": -2.77
+   },
+   "PVRINOX": {
+    "gap": -0.5,
+    "oc": -0.9,
+    "cc": -1.4,
+    "range_pct": 2.82,
+    "up": 0.2,
+    "down": -2.6
+   },
+   "LODHA": {
+    "gap": 0.0,
+    "oc": 1.43,
+    "cc": 1.43,
+    "range_pct": 2.79,
+    "up": 1.85,
+    "down": -0.94
+   },
+   "DATAPATTNS": {
+    "gap": 1.4,
+    "oc": -2.02,
+    "cc": -0.64,
+    "range_pct": 3.72,
+    "up": 1.96,
+    "down": -1.81
+   },
+   "TECHM": {
+    "gap": 0.4,
+    "oc": 1.11,
+    "cc": 1.52,
+    "range_pct": 2.24,
+    "up": 1.52,
+    "down": -0.73
+   },
+   "AEGISLOG": {
+    "gap": 0.22,
+    "oc": -2.51,
+    "cc": -2.3,
+    "range_pct": 5.13,
+    "up": 0.6,
+    "down": -4.54
+   },
+   "GVT&D": {
+    "gap": -0.2,
+    "oc": 1.96,
+    "cc": 1.75,
+    "range_pct": 2.63,
+    "up": 1.75,
+    "down": -0.87
+   },
+   "WAAREEENER": {
+    "gap": 0.31,
+    "oc": 1.5,
+    "cc": 1.81,
+    "range_pct": 2.05,
+    "up": 1.87,
+    "down": -0.18
+   },
+   "TATAELXSI": {
+    "gap": 0.16,
+    "oc": -0.62,
+    "cc": -0.45,
+    "range_pct": 2.85,
+    "up": 0.61,
+    "down": -2.24
+   },
+   "MPHASIS": {
+    "gap": 0.0,
+    "oc": -0.18,
+    "cc": -0.18,
+    "range_pct": 1.89,
+    "up": 0.92,
+    "down": -0.97
+   },
+   "BOSCHLTD": {
+    "gap": -1.38,
+    "oc": -3.32,
+    "cc": -4.66,
+    "range_pct": 4.02,
+    "up": -1.38,
+    "down": -5.34
+   },
+   "CUPID": {
+    "gap": -0.83,
+    "oc": -7.28,
+    "cc": -8.04,
+    "range_pct": 8.46,
+    "up": -0.09,
+    "down": -8.47
+   },
+   "MAXHEALTH": {
+    "gap": 0.25,
+    "oc": 2.05,
+    "cc": 2.3,
+    "range_pct": 2.7,
+    "up": 2.3,
+    "down": -0.4
+   },
+   "AMBER": {
+    "gap": -0.03,
+    "oc": 0.76,
+    "cc": 0.73,
+    "range_pct": 2.87,
+    "up": 1.07,
+    "down": -1.8
+   },
+   "FORTIS": {
+    "gap": 0.0,
+    "oc": 1.15,
+    "cc": 1.15,
+    "range_pct": 1.6,
+    "up": 1.26,
+    "down": -0.34
+   }
+  },
+  "wide_rows": {
+   "CGCL": {
+    "gap": -0.55,
+    "oc": -0.53,
+    "cc": -1.07,
+    "range_pct": 4.16,
+    "up": 0.56,
+    "down": -3.58
+   },
+   "PFOCUS": {
+    "gap": -0.34,
+    "oc": -2.89,
+    "cc": -3.22,
+    "range_pct": 4.76,
+    "up": 0.04,
+    "down": -4.71
+   },
+   "STYLEBAAZA": {
+    "gap": 0.39,
+    "oc": -2.53,
+    "cc": -2.15,
+    "range_pct": 5.76,
+    "up": 2.16,
+    "down": -3.62
+   },
+   "KIRLOSENG": {
+    "gap": 0.01,
+    "oc": -1.16,
+    "cc": -1.15,
+    "range_pct": 2.42,
+    "up": 0.56,
+    "down": -1.87
+   },
+   "ADANIENSOL": {
+    "gap": 0.31,
+    "oc": -0.97,
+    "cc": -0.66,
+    "range_pct": 2.88,
+    "up": 0.45,
+    "down": -2.44
+   },
+   "ENGINERSIN": {
+    "gap": 0.09,
+    "oc": 1.65,
+    "cc": 1.74,
+    "range_pct": 4.33,
+    "up": 3.33,
+    "down": -1.0
+   },
+   "AEROFLEX": {
+    "gap": -0.58,
+    "oc": -2.95,
+    "cc": -3.51,
+    "range_pct": 4.55,
+    "up": 0.55,
+    "down": -3.97
+   },
+   "VMM": {
+    "gap": 0.08,
+    "oc": 3.35,
+    "cc": 3.43,
+    "range_pct": 3.94,
+    "up": 3.95,
+    "down": 0.01
+   },
+   "CARTRADE": {
+    "gap": 0.0,
+    "oc": -1.89,
+    "cc": -1.89,
+    "range_pct": 4.29,
+    "up": 0.29,
+    "down": -4.01
+   },
+   "ADANIGREEN": {
+    "gap": 0.22,
+    "oc": -0.89,
+    "cc": -0.67,
+    "range_pct": 3.55,
+    "up": 0.22,
+    "down": -3.34
+   }
+  }
+ },
  "wide": [
   {
    "symbol": "CGCL",
