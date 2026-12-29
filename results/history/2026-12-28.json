@@ -412,7 +412,254 @@
    "score": 73.91
   }
  ],
- "outcomes": null,
+ "outcomes": {
+  "next_date": "2026-12-29",
+  "ref": "pc",
+  "rows": {
+   "CUPID": {
+    "gap": 0.9,
+    "oc": 0.74,
+    "cc": 1.65,
+    "range_pct": 7.79,
+    "up": 8.38,
+    "down": 0.52
+   },
+   "SYRMA": {
+    "gap": -0.5,
+    "oc": 0.38,
+    "cc": -0.12,
+    "range_pct": 2.98,
+    "up": 1.26,
+    "down": -1.7
+   },
+   "IIFL": {
+    "gap": 2.31,
+    "oc": -2.21,
+    "cc": 0.05,
+    "range_pct": 5.13,
+    "up": 2.91,
+    "down": -2.34
+   },
+   "AEGISLOG": {
+    "gap": -0.06,
+    "oc": 0.71,
+    "cc": 0.65,
+    "range_pct": 3.68,
+    "up": 3.56,
+    "down": -0.11
+   },
+   "PHOENIXLTD": {
+    "gap": -1.68,
+    "oc": 0.76,
+    "cc": -0.93,
+    "range_pct": 1.3,
+    "up": -0.93,
+    "down": -2.21
+   },
+   "BANKINDIA": {
+    "gap": 0.5,
+    "oc": -0.02,
+    "cc": 0.48,
+    "range_pct": 1.61,
+    "up": 0.5,
+    "down": -1.12
+   },
+   "PFOCUS": {
+    "gap": -0.69,
+    "oc": 0.51,
+    "cc": -0.18,
+    "range_pct": 2.72,
+    "up": 1.45,
+    "down": -1.25
+   },
+   "NAUKRI": {
+    "gap": -0.52,
+    "oc": -0.9,
+    "cc": -1.42,
+    "range_pct": 2.78,
+    "up": 0.77,
+    "down": -2.0
+   },
+   "ADANIENSOL": {
+    "gap": -0.38,
+    "oc": 1.08,
+    "cc": 0.7,
+    "range_pct": 2.42,
+    "up": 1.42,
+    "down": -0.98
+   },
+   "LAURUSLABS": {
+    "gap": 0.04,
+    "oc": 1.08,
+    "cc": 1.12,
+    "range_pct": 1.44,
+    "up": 1.15,
+    "down": -0.29
+   },
+   "MCX": {
+    "gap": 0.32,
+    "oc": 0.76,
+    "cc": 1.08,
+    "range_pct": 2.02,
+    "up": 1.34,
+    "down": -0.69
+   },
+   "ADANIGREEN": {
+    "gap": -0.47,
+    "oc": 0.57,
+    "cc": 0.09,
+    "range_pct": 1.39,
+    "up": 0.16,
+    "down": -1.22
+   },
+   "DIXON": {
+    "gap": 0.23,
+    "oc": -1.89,
+    "cc": -1.66,
+    "range_pct": 2.39,
+    "up": 0.49,
+    "down": -1.91
+   },
+   "DATAPATTNS": {
+    "gap": 0.0,
+    "oc": -2.27,
+    "cc": -2.27,
+    "range_pct": 2.71,
+    "up": 0.0,
+    "down": -2.71
+   },
+   "PVRINOX": {
+    "gap": -0.5,
+    "oc": -0.81,
+    "cc": -1.31,
+    "range_pct": 2.3,
+    "up": 0.85,
+    "down": -1.44
+   },
+   "AZAD": {
+    "gap": -0.31,
+    "oc": -2.19,
+    "cc": -2.5,
+    "range_pct": 2.87,
+    "up": -0.11,
+    "down": -2.97
+   },
+   "PATANJALI": {
+    "gap": 0.7,
+    "oc": 0.0,
+    "cc": 0.7,
+    "range_pct": 2.07,
+    "up": 0.78,
+    "down": -1.31
+   },
+   "BOSCHLTD": {
+    "gap": -0.18,
+    "oc": 1.45,
+    "cc": 1.27,
+    "range_pct": 4.89,
+    "up": 4.16,
+    "down": -0.72
+   },
+   "ATHERENERG": {
+    "gap": 0.0,
+    "oc": 0.0,
+    "cc": 0.0,
+    "range_pct": 2.96,
+    "up": 2.54,
+    "down": -0.42
+   },
+   "ACUTAAS": {
+    "gap": 0.19,
+    "oc": -0.67,
+    "cc": -0.49,
+    "range_pct": 2.34,
+    "up": 1.15,
+    "down": -1.19
+   }
+  },
+  "wide_rows": {
+   "CUPID": {
+    "gap": 0.9,
+    "oc": 0.74,
+    "cc": 1.65,
+    "range_pct": 7.79,
+    "up": 8.38,
+    "down": 0.52
+   },
+   "CYIENT": {
+    "gap": -1.42,
+    "oc": 0.71,
+    "cc": -0.72,
+    "range_pct": 4.59,
+    "up": -0.01,
+    "down": -4.54
+   },
+   "AVALON": {
+    "gap": 0.06,
+    "oc": -0.41,
+    "cc": -0.34,
+    "range_pct": 4.35,
+    "up": 0.26,
+    "down": -4.09
+   },
+   "IIFL": {
+    "gap": 2.31,
+    "oc": -2.21,
+    "cc": 0.05,
+    "range_pct": 5.13,
+    "up": 2.91,
+    "down": -2.34
+   },
+   "STYLEBAAZA": {
+    "gap": -0.05,
+    "oc": -9.95,
+    "cc": -9.99,
+    "range_pct": 12.69,
+    "up": 2.69,
+    "down": -9.99
+   },
+   "SYRMA": {
+    "gap": -0.5,
+    "oc": 0.38,
+    "cc": -0.12,
+    "range_pct": 2.98,
+    "up": 1.26,
+    "down": -1.7
+   },
+   "SHILPAMED": {
+    "gap": -0.8,
+    "oc": -0.1,
+    "cc": -0.9,
+    "range_pct": 3.75,
+    "up": 2.53,
+    "down": -1.18
+   },
+   "CARTRADE": {
+    "gap": 0.0,
+    "oc": 0.55,
+    "cc": 0.55,
+    "range_pct": 4.17,
+    "up": 3.46,
+    "down": -0.72
+   },
+   "INOXWIND": {
+    "gap": -0.09,
+    "oc": -8.08,
+    "cc": -8.16,
+    "range_pct": 8.23,
+    "up": 0.06,
+    "down": -8.16
+   },
+   "AEGISLOG": {
+    "gap": -0.06,
+    "oc": 0.71,
+    "cc": 0.65,
+    "range_pct": 3.68,
+    "up": 3.56,
+    "down": -0.11
+   }
+  }
+ },
  "wide": [
   {
    "symbol": "CUPID",

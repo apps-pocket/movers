@@ -1,58 +1,58 @@
-OPENING RANGE BREAKOUT TEST with real 1-minute prices: top 20 picks of each list, 29 trading days, 580 stock-days.
+OPENING RANGE BREAKOUT TEST with real 1-minute prices: top 20 picks of each list, 30 trading days, 600 stock-days.
 Rule: wait for the first 15 (or 30) minutes. Then go WITH the first 1-minute close beyond the range high (buy) or range low (sell short), entering at the next minute's open. Stop at the other side of the range (or its middle). R = entry-to-stop distance. Costs 0.1% per trade.
 
-20) Opening range of 15 minutes: 541 breakouts in 580 stock-days (93%); buy breakouts 224, sell breakouts 317; typical range 1.7% of price
+20) Opening range of 15 minutes: 560 breakouts in 600 stock-days (93%); buy breakouts 236, sell breakouts 324; typical range 1.6% of price
                 stop at                            rule  trades  avg % net  win %  buy trades avg %  sell trades avg %
-other side of the range                       target 1R     541       0.01  52.68             -0.07               0.07
-other side of the range                       target 2R     541       0.04  49.91             -0.05               0.09
-other side of the range                       target 3R     541       0.05  49.91             -0.03               0.11
-other side of the range                       target 4R     541       0.06  49.91             -0.01               0.12
-other side of the range break-even after +1R, target 3R     541       0.03  46.21             -0.05               0.09
-other side of the range        trail 1R behind the high     541       0.07  46.40             -0.03               0.14
-other side of the range      trail 0.5R behind the high     541      -0.02  39.93             -0.11               0.05
-other side of the range        no target, sell at 15:15     541       0.06  49.91             -0.02               0.12
-    middle of the range                       target 1R     541       0.01  55.27             -0.03               0.05
-    middle of the range                       target 2R     541       0.02  44.18             -0.03               0.06
-    middle of the range                       target 3R     541       0.05  41.96             -0.01               0.08
-    middle of the range                       target 4R     541       0.06  41.77              0.00               0.10
-    middle of the range break-even after +1R, target 3R     541       0.07  36.23              0.02               0.11
-    middle of the range        trail 1R behind the high     541      -0.00  39.56             -0.09               0.06
-    middle of the range      trail 0.5R behind the high     541      -0.03  34.20             -0.09               0.00
-    middle of the range        no target, sell at 15:15     541       0.07  41.77              0.02               0.11
-   Typical R with the stop at the other side of the range: 1.76% of the price
+other side of the range                       target 1R     560      -0.02  51.43             -0.13               0.06
+other side of the range                       target 2R     560      -0.00  48.57             -0.12               0.08
+other side of the range                       target 3R     560       0.01  48.57             -0.10               0.10
+other side of the range                       target 4R     560       0.02  48.57             -0.09               0.10
+other side of the range break-even after +1R, target 3R     560      -0.01  45.00             -0.12               0.08
+other side of the range        trail 1R behind the high     560       0.04  45.36             -0.09               0.13
+other side of the range      trail 0.5R behind the high     560      -0.02  39.64             -0.11               0.04
+other side of the range        no target, sell at 15:15     560       0.02  48.57             -0.09               0.10
+    middle of the range                       target 1R     560      -0.00  54.46             -0.06               0.04
+    middle of the range                       target 2R     560      -0.00  43.21             -0.08               0.05
+    middle of the range                       target 3R     560       0.02  40.89             -0.06               0.07
+    middle of the range                       target 4R     560       0.02  40.71             -0.05               0.08
+    middle of the range break-even after +1R, target 3R     560       0.05  35.36             -0.02               0.10
+    middle of the range        trail 1R behind the high     560      -0.01  39.29             -0.10               0.06
+    middle of the range      trail 0.5R behind the high     560      -0.03  33.75             -0.08              -0.00
+    middle of the range        no target, sell at 15:15     560       0.04  40.71             -0.04               0.10
+   Typical R with the stop at the other side of the range: 1.75% of the price
 
-20) Opening range of 30 minutes: 505 breakouts in 580 stock-days (87%); buy breakouts 199, sell breakouts 306; typical range 1.9% of price
+20) Opening range of 30 minutes: 523 breakouts in 600 stock-days (87%); buy breakouts 208, sell breakouts 315; typical range 1.9% of price
                 stop at                            rule  trades  avg % net  win %  buy trades avg %  sell trades avg %
-other side of the range                       target 1R     505       0.02  50.69             -0.01               0.03
-other side of the range                       target 2R     505       0.04  48.51             -0.01               0.07
-other side of the range                       target 3R     505       0.06  48.51              0.02               0.09
-other side of the range                       target 4R     505       0.06  48.51              0.02               0.08
-other side of the range break-even after +1R, target 3R     505       0.06  47.13              0.01               0.09
-other side of the range        trail 1R behind the high     505       0.05  46.34              0.01               0.07
-other side of the range      trail 0.5R behind the high     505      -0.00  40.79             -0.02               0.01
-other side of the range        no target, sell at 15:15     505       0.06  48.51              0.02               0.08
-    middle of the range                       target 1R     505       0.00  51.88             -0.03               0.02
-    middle of the range                       target 2R     505      -0.00  43.37             -0.03               0.01
-    middle of the range                       target 3R     505      -0.00  41.58             -0.04               0.02
-    middle of the range                       target 4R     505       0.02  41.58             -0.03               0.04
-    middle of the range break-even after +1R, target 3R     505       0.01  36.63             -0.00               0.02
-    middle of the range        trail 1R behind the high     505      -0.02  40.00             -0.04              -0.01
-    middle of the range      trail 0.5R behind the high     505      -0.08  30.10             -0.11              -0.07
-    middle of the range        no target, sell at 15:15     505       0.02  41.58             -0.01               0.04
-   Typical R with the stop at the other side of the range: 2.02% of the price
+other side of the range                       target 1R     523      -0.02  49.52             -0.08               0.02
+other side of the range                       target 2R     523      -0.00  47.42             -0.08               0.05
+other side of the range                       target 3R     523       0.02  47.42             -0.05               0.07
+other side of the range                       target 4R     523       0.02  47.42             -0.05               0.06
+other side of the range break-even after +1R, target 3R     523       0.02  46.08             -0.06               0.07
+other side of the range        trail 1R behind the high     523       0.01  45.32             -0.04               0.05
+other side of the range      trail 0.5R behind the high     523      -0.02  40.54             -0.04              -0.00
+other side of the range        no target, sell at 15:15     523       0.02  47.42             -0.05               0.06
+    middle of the range                       target 1R     523      -0.02  51.24             -0.05               0.00
+    middle of the range                       target 2R     523      -0.03  42.45             -0.08              -0.01
+    middle of the range                       target 3R     523      -0.04  40.73             -0.09               0.00
+    middle of the range                       target 4R     523      -0.01  40.73             -0.08               0.03
+    middle of the range break-even after +1R, target 3R     523      -0.02  35.95             -0.04              -0.00
+    middle of the range        trail 1R behind the high     523      -0.03  39.77             -0.05              -0.02
+    middle of the range      trail 0.5R behind the high     523      -0.08  30.21             -0.11              -0.07
+    middle of the range        no target, sell at 15:15     523      -0.01  40.73             -0.06               0.02
+   Typical R with the stop at the other side of the range: 2.00% of the price
 
 21) 15-minute breakouts (stop at the other side, target 2R): does the opening gap help?
                           trades   avg    win
 aligned                                      
-breakout AGAINST the gap     165  0.16  50.30
-no real gap                  251 -0.06  48.21
-breakout WITH the gap        125  0.05  52.80
+breakout AGAINST the gap     172  0.12  48.26
+no real gap                  261 -0.09  47.13
+breakout WITH the gap        127  0.01  51.97
    ... by time of the breakout
                 trades   avg    win
 tb15                               
-before 10:30       448  0.02  49.33
-10:30 to 11:45      52  0.12  50.00
-after 11:45         41  0.05  56.10
+before 10:30       461 -0.00  47.94
+10:30 to 11:45      55 -0.01  47.27
+after 11:45         44  0.03  56.82
 
-Stability (15-minute range, target 2R): first half of the days +0.04% (261 trades), second half +0.03% (280 trades)
+Stability (15-minute range, target 2R): first half of the days +0.03% (280 trades), second half -0.04% (280 trades)
    A few weeks of data is a small sample; stocks on the same day move together. Treat this as a first look.
