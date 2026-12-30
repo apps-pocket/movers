@@ -412,7 +412,254 @@
    "score": 65.76
   }
  ],
- "outcomes": null,
+ "outcomes": {
+  "next_date": "2026-12-30",
+  "ref": "pc",
+  "rows": {
+   "CUPID": {
+    "gap": 0.13,
+    "oc": -23.1,
+    "cc": -23.0,
+    "range_pct": 28.66,
+    "up": 0.67,
+    "down": -28.03
+   },
+   "IIFL": {
+    "gap": -0.52,
+    "oc": -8.44,
+    "cc": -8.91,
+    "range_pct": 10.06,
+    "up": -0.32,
+    "down": -10.33
+   },
+   "MANAPPURAM": {
+    "gap": 1.66,
+    "oc": -7.59,
+    "cc": -6.05,
+    "range_pct": 7.96,
+    "up": 2.04,
+    "down": -6.05
+   },
+   "BANDHANBNK": {
+    "gap": 0.87,
+    "oc": 1.79,
+    "cc": 2.67,
+    "range_pct": 5.2,
+    "up": 5.25,
+    "down": 0.01
+   },
+   "KAYNES": {
+    "gap": -1.54,
+    "oc": -8.53,
+    "cc": -9.94,
+    "range_pct": 10.96,
+    "up": -0.19,
+    "down": -10.98
+   },
+   "AEGISLOG": {
+    "gap": 0.32,
+    "oc": 3.09,
+    "cc": 3.42,
+    "range_pct": 4.62,
+    "up": 4.64,
+    "down": 0.01
+   },
+   "WELCORP": {
+    "gap": 0.17,
+    "oc": 0.6,
+    "cc": 0.77,
+    "range_pct": 3.95,
+    "up": 2.0,
+    "down": -1.95
+   },
+   "NAUKRI": {
+    "gap": 0.23,
+    "oc": 0.05,
+    "cc": 0.28,
+    "range_pct": 2.51,
+    "up": 1.89,
+    "down": -0.63
+   },
+   "AMBUJACEM": {
+    "gap": 0.75,
+    "oc": -2.69,
+    "cc": -1.96,
+    "range_pct": 7.28,
+    "up": 4.02,
+    "down": -3.32
+   },
+   "UNOMINDA": {
+    "gap": 0.0,
+    "oc": -0.99,
+    "cc": -0.99,
+    "range_pct": 2.89,
+    "up": 1.91,
+    "down": -0.99
+   },
+   "BOSCHLTD": {
+    "gap": 0.0,
+    "oc": 0.18,
+    "cc": 0.18,
+    "range_pct": 2.86,
+    "up": 1.07,
+    "down": -1.79
+   },
+   "KEI": {
+    "gap": -0.14,
+    "oc": -2.56,
+    "cc": -2.7,
+    "range_pct": 6.17,
+    "up": 1.7,
+    "down": -4.46
+   },
+   "ATHERENERG": {
+    "gap": 0.0,
+    "oc": -2.78,
+    "cc": -2.78,
+    "range_pct": 3.39,
+    "up": 0.43,
+    "down": -2.96
+   },
+   "TATACONSUM": {
+    "gap": -0.5,
+    "oc": -3.04,
+    "cc": -3.52,
+    "range_pct": 5.51,
+    "up": 1.96,
+    "down": -3.52
+   },
+   "NETWEB": {
+    "gap": 0.47,
+    "oc": -4.44,
+    "cc": -3.99,
+    "range_pct": 6.42,
+    "up": 1.5,
+    "down": -4.95
+   },
+   "DIXON": {
+    "gap": -10.0,
+    "oc": 4.51,
+    "cc": -5.94,
+    "range_pct": 12.1,
+    "up": -2.83,
+    "down": -13.72
+   },
+   "KALYANKJIL": {
+    "gap": 0.55,
+    "oc": -2.05,
+    "cc": -1.52,
+    "range_pct": 2.31,
+    "up": 0.81,
+    "down": -1.52
+   },
+   "PATANJALI": {
+    "gap": -0.67,
+    "oc": -22.56,
+    "cc": -23.08,
+    "range_pct": 26.75,
+    "up": 0.34,
+    "down": -26.23
+   },
+   "PFOCUS": {
+    "gap": -0.27,
+    "oc": -2.49,
+    "cc": -2.75,
+    "range_pct": 6.93,
+    "up": 3.43,
+    "down": -3.49
+   },
+   "UPL": {
+    "gap": 0.27,
+    "oc": -3.39,
+    "cc": -3.13,
+    "range_pct": 3.59,
+    "up": 0.47,
+    "down": -3.13
+   }
+  },
+  "wide_rows": {
+   "CUPID": {
+    "gap": 0.13,
+    "oc": -23.1,
+    "cc": -23.0,
+    "range_pct": 28.66,
+    "up": 0.67,
+    "down": -28.03
+   },
+   "IIFL": {
+    "gap": -0.52,
+    "oc": -8.44,
+    "cc": -8.91,
+    "range_pct": 10.06,
+    "up": -0.32,
+    "down": -10.33
+   },
+   "HSCL": {
+    "gap": -0.04,
+    "oc": -3.74,
+    "cc": -3.78,
+    "range_pct": 6.59,
+    "up": 2.11,
+    "down": -4.48
+   },
+   "CYIENT": {
+    "gap": -0.32,
+    "oc": 2.01,
+    "cc": 1.69,
+    "range_pct": 3.9,
+    "up": 2.99,
+    "down": -0.89
+   },
+   "SAMMAANCAP": {
+    "gap": 0.06,
+    "oc": -2.23,
+    "cc": -2.17,
+    "range_pct": 4.65,
+    "up": 0.64,
+    "down": -4.02
+   },
+   "MANAPPURAM": {
+    "gap": 1.66,
+    "oc": -7.59,
+    "cc": -6.05,
+    "range_pct": 7.96,
+    "up": 2.04,
+    "down": -6.05
+   },
+   "FINCABLES": {
+    "gap": 0.03,
+    "oc": -5.97,
+    "cc": -5.94,
+    "range_pct": 8.57,
+    "up": 0.99,
+    "down": -7.58
+   },
+   "TFCILTD": {
+    "gap": 0.52,
+    "oc": -20.11,
+    "cc": -19.7,
+    "range_pct": 21.67,
+    "up": 1.78,
+    "down": -20.0
+   },
+   "CARTRADE": {
+    "gap": 0.0,
+    "oc": -0.67,
+    "cc": -0.67,
+    "range_pct": 4.19,
+    "up": 2.14,
+    "down": -2.05
+   },
+   "BANDHANBNK": {
+    "gap": 0.87,
+    "oc": 1.79,
+    "cc": 2.67,
+    "range_pct": 5.2,
+    "up": 5.25,
+    "down": 0.01
+   }
+  }
+ },
  "wide": [
   {
    "symbol": "CUPID",
