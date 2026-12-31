@@ -637,7 +637,7 @@ def build_dashboard(latest, B):
 
 
 def build_view(latest):
-    """The simple structure the dashboard shows: two lists of 10, the 52-week-high list, the swing tracker and the index figures."""
+    """What the dashboard shows: the scan list, the manual-selection universe, the 52-week-high list, the swing tracker, indices, scans and push settings."""
     def lite(m, i):
         return {"rank": i, "symbol": m["symbol"], "sector": m.get("sector") or SECTORS_ALL.get(m["symbol"]), "close": m.get("close"), "today_ret": m.get("today_ret"),
                 "usual_move": m.get("avg_range_pct"), "volume_x": m.get("vol_ratio"), "why": _why(m.get("avg_range_pct"), m.get("vol_ratio"))}
@@ -645,16 +645,32 @@ def build_view(latest):
     wide = (latest.get("sector_picks") or [])[:10]
     tier = CFG["sector_min_median_turnover_cr"]
     idx = latest.get("indices") or {}
-    return {"lists": {"wide": {"title": "More movement", "sub": "Small and mid-size stocks that can move more. Riskier, because fewer people trade them.",
-                               "note": f"All NSE stocks that trade Rs {tier:g} crore or more a day", "picks": wide or easy},
-                      "easy": {"title": "Easy to trade", "sub": "Large stocks, less risky. Easy to buy and sell.",
-                               "note": f"Nifty 500 stocks that trade Rs {CFG['min_median_turnover_cr']:g} crore or more a day", "picks": easy}},
+    st = {}
+    f = OUT / "scan_tests.json"
+    if f.exists():
+        try:
+            st = json.loads(f.read_text())
+        except Exception:
+            st = {}
+    items = []
+    for sc in SCANS:
+        t = (st.get("scans") or {}).get(sc["id"], {})
+        today = (latest.get("scans_today") or {}).get(sc["id"], [])
+        if sc["id"] == "B" and (st.get("today") or {}).get("B") is not None:
+            today = st["today"]["B"]
+        items.append({"id": sc["id"], "name": sc["name"], "kind": sc["kind"], "plain": sc["plain"], "today": today, "test": t.get("test"), "verdict": t.get("verdict"), "note": t.get("note")})
+    view = {"lists": {"wide": {"title": "More movement", "sub": "", "note": f"Traded Rs {tier:g} crore or more a day", "picks": wide or easy}},
+            "universe": latest.get("universe") or {"sectors": [], "rows": []}, "moves": latest.get("moves") or {},
             "high52_note": f"Rs {CFG['screen_min_median_turnover_cr']:g} crore or more a day",
             "high52": [{"rank": i, "symbol": x["symbol"], "sector": x.get("sector"), "close": x.get("close"), "today_ret": x.get("today_ret"),
                         "usual_move": x.get("avg_range_pct"), "volume_x": x.get("vol_ratio"), "why": " · ".join(x.get("tags") or [])}
                        for i, x in enumerate((latest.get("screens") or {}).get("high52", [])[:10], 1)],
             "swing": latest.get("swing") or {"summary": {}, "lists": []},
-            "indices": {"asof": latest.get("asof"), "main": idx.get("main", []), "sectors": idx.get("sectors", []), "baskets": latest.get("baskets", [])}}
+            "indices": {"asof": latest.get("asof"), "main": idx.get("main", []), "sectors": idx.get("sectors", []), "baskets": latest.get("baskets", [])},
+            "scans": {"items": items, "meta": st.get("meta")}}
+    if os.environ.get("ONESIGNAL_APP_ID", "").strip():
+        view["push"] = {"appId": os.environ["ONESIGNAL_APP_ID"].strip()}
+    return view
 
 
 def _access_grants(K):
@@ -680,7 +696,9 @@ def _access_grants(K):
             kek = hashlib.sha256(b"mv-access-v1" + eph.exchange(ec.ECDH(), pub)).digest()
             iv = os.urandom(12)
             epk = eph.public_key().public_bytes(serialization.Encoding.X962, serialization.PublicFormat.UncompressedPoint)
-            out.append({"id": base64.urlsafe_b64encode(hashlib.sha256(raw).digest()[:6]).decode().rstrip("="),
+            _id = base64.urlsafe_b64encode(hashlib.sha256(raw).digest()[:6]).decode().rstrip("=")
+            print(f"  friend device {line.split('|')[0].strip() if '|' in line else '(no name)'}: id {_id}")
+            out.append({"id": _id,
                         "e": base64.b64encode(epk).decode(), "i": base64.b64encode(iv).decode(), "c": base64.b64encode(AESGCM(kek).encrypt(iv, K, None)).decode()})
         except Exception as e:
             print("Skipped an access code that could not be read:", code[:14] + "...", str(e)[:60])
@@ -1933,6 +1951,7 @@ def _sec_panel(P, tier_min=25):
         f["atlim"] = (near & (((ret > 0) & (d.c >= d.h * 0.9995)) | ((ret < 0) & (d.c <= d.l * 1.0005)))).astype(bool)
         f["n_ret"], f["n_gap"], f["n_oc"] = ret.shift(-1), f.gap.shift(-1), f.oc.shift(-1)
         f["n_range"] = ((d.h - d.l) / d.o * 100).shift(-1)
+        f["n_hi"], f["n_lo"] = ((d.h / pc - 1) * 100).shift(-1), ((d.l / pc - 1) * 100).shift(-1)
         frames.append(f[ok])
     return pd.concat(frames, ignore_index=True)
 
@@ -2202,7 +2221,8 @@ def write_phone_app_files():
     (d / "manifest.webmanifest").write_text(json.dumps({"name": "Tomorrow's Movers", "short_name": "Movers", "start_url": "./", "scope": "./", "display": "standalone",
         "background_color": "#f2f5fa", "theme_color": "#2563eb", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
         {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}, indent=1))
-    (d / "sw.js").write_text("""const C='mv-v1';
+    (d / "sw.js").write_text("""try{importScripts('https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js')}catch(e){}
+const C='mv-v1';
 self.addEventListener('install',e=>self.skipWaiting());
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET'||!r.url.startsWith(self.location.origin))return;
@@ -2676,6 +2696,367 @@ def screen_study(sp, dates, n=400):
     return txt
 
 
+# ======================= Scanner tests (Chartink-style scans) =======================
+def _rsi_series(c, n=14):
+    d = c.diff()
+    ag, al = d.clip(lower=0).ewm(alpha=1 / n, adjust=False).mean(), (-d).clip(lower=0).ewm(alpha=1 / n, adjust=False).mean()
+    return 100 - 100 / (1 + ag / al.where(al > 0))
+
+
+def _tf_now(c, freq):
+    """Weekly ('W-FRI') or monthly ('M') RSI(14), MACD histogram(12,26,9), SMA200 and EMA200, where the unfinished current bar closes at today's close."""
+    per = c.index.to_period(freq)
+    wc = c.groupby(per).last()
+    d = wc.diff()
+    ag = d.clip(lower=0).ewm(alpha=1 / 14, adjust=False).mean()
+    al = (-d).clip(lower=0).ewm(alpha=1 / 14, adjust=False).mean()
+    e12, e26 = wc.ewm(span=12, adjust=False).mean(), wc.ewm(span=26, adjust=False).mean()
+    mac = e12 - e26
+    sig = mac.ewm(span=9, adjust=False).mean()
+    e200, s199 = wc.ewm(span=200, adjust=False).mean(), wc.rolling(199).sum()
+    p = wc.index.get_indexer(per) - 1
+    ok = p >= 0
+    take = lambda s: np.where(ok, s.values[np.clip(p, 0, None)], np.nan)
+    pcl, ag_, al_, e12_, e26_, sig_, e200_, s199_ = take(wc), take(ag), take(al), take(e12), take(e26), take(sig), take(e200), take(s199)
+    x = c.values.astype(float)
+    dl = x - pcl
+    agn, aln = (13 * ag_ + np.clip(dl, 0, None)) / 14, (13 * al_ + np.clip(-dl, 0, None)) / 14
+    with np.errstate(divide="ignore", invalid="ignore"):
+        rsi = np.where(aln > 0, 100 - 100 / (1 + agn / aln), np.where(agn > 0, 100.0, np.nan))
+    e12n, e26n = e12_ + (2 / 13) * (x - e12_), e26_ + (2 / 27) * (x - e26_)
+    macn = e12n - e26n
+    hist = macn - (sig_ + (2 / 10) * (macn - sig_))
+    pos = p + 1  # number of finished periods before this one
+    out = pd.DataFrame({"rsi": rsi, "macdh": hist, "sma200": (s199_ + x) / 200, "ema200": e200_ + (2 / 201) * (x - e200_)}, index=c.index)
+    out.loc[pos < 35, ["rsi", "macdh"]] = np.nan
+    out.loc[pos < 200, "ema200"] = np.nan
+    return out
+
+
+def _scan_flags(df, long=False):
+    """True/False for each day: does the stock pass scanner A, B, C, D at that day's close? df has o,h,l,c,v on a date index."""
+    c, o, h, l, v = df.c, df.o, df.h, df.l, df.v
+    sma = lambda n: c.rolling(n).mean()
+    rsi = _rsi_series(c)
+    wk = _tf_now(c, "W-FRI")
+    s10, s20, s50 = sma(10), sma(20), sma(50)
+    low10 = c.rolling(10).min()
+    out = pd.DataFrame(index=df.index)
+    out["A"] = (wk.rsi > 50) & (s10 < c) & (s10.shift(5) > c.shift(5)) & (c.shift(1) < o.shift(1)) & (c > o)
+    out["C"] = (rsi > 55) & (c > 1.08 * low10)
+    out["D"] = ((c > s20) & (s20 > s50) & (rsi > 55) & (wk.rsi > 55) & (v > 1.3 * v.rolling(20).mean()) & (c > 0.95 * h.rolling(60).max())
+                & (c > 0.90 * h.rolling(260).max()) & (c > o) & (c > 1.02 * low10) & (c > 0.98 * h.rolling(20).max()))
+    if long:
+        mo = _tf_now(c, "M")
+        d200, e200 = sma(200), c.ewm(span=200, adjust=False).mean()
+        e200 = e200.where(c.expanding().count() >= 200)
+        mrsi, mh = mo.rsi, mo.macdh
+        out["B"] = ((c > d200) & (c > e200) & (c > wk.sma200) & (c > wk.ema200) & (c > mo.ema200) & (rsi > 51) & (wk.rsi > 51) & (mrsi > 51)
+                    & (_macd_hist(c) > 0) & (wk.macdh > 0) & (mh > 0) & (c > h.shift(200)))
+    return out.fillna(False).astype(bool)
+
+
+def _macd_hist(c):
+    m = c.ewm(span=12, adjust=False).mean() - c.ewm(span=26, adjust=False).mean()
+    return m - m.ewm(span=9, adjust=False).mean()
+
+
+SCANS = [
+    {"id": "A", "name": "Bounce back into an uptrend", "kind": "Swing", "plain": [
+        "Weekly RSI above 50 (the trend is up)", "Closed above its 10-day average, after being below it 5 days ago",
+        "Red candle yesterday, green candle today", "Large stocks only (Nifty 500)"]},
+    {"id": "B", "name": "Strong long-term trend", "kind": "Swing", "plain": [
+        "Above the 200-day average on daily, weekly and monthly charts", "RSI above 51 and MACD positive on all three charts",
+        "Price higher than 200 days ago"]},
+    {"id": "C", "name": "RSI 55+ and up 8% from the recent low", "kind": "Swing", "plain": [
+        "RSI above 55", "Closed 8% or more above the lowest close of the last 10 days"]},
+    {"id": "D", "name": "Breakout near highs with volume", "kind": "Swing", "plain": [
+        "Above its 20-day average, which is above the 50-day average", "RSI above 55 on daily and weekly charts",
+        "Volume 1.3 times normal, green candle", "Within 2% of its 20-day high and 5% of its 60-day high"]}]
+
+
+def _sim_exit(o, h, l, c, i, stop, tgt, cap, trail=False):
+    """Buy at the open of day i. Return (result %, days held). Stop is checked before target (cautious). trail: stop follows the highest close."""
+    ent = o[i]
+    if not ent > 0:
+        return None
+    hi_close = ent
+    for j in range(i, min(i + cap, len(c))):
+        st = (hi_close if trail else ent) * (1 - stop / 100)
+        if l[j] <= st:
+            return (st / ent - 1) * 100, j - i + 1
+        if tgt and h[j] >= ent * (1 + tgt / 100):
+            return tgt, j - i + 1
+        hi_close = max(hi_close, c[j])
+    j = min(i + cap, len(c)) - 1
+    return (c[j] / ent - 1) * 100, j - i + 1
+
+
+def scan_backtest(frames, flags, sid, cost_intraday=0.1, cost_swing=0.3):
+    """Signal at the close of day t, buy at the open of day t+1. Compare with the average of all liquid stocks over the same days."""
+    rows, base = [], {h: [] for h in (1, 5, 10, 20)}
+    for sym, df in frames.items():
+        fl = flags.get(sym)
+        if fl is None or len(df) < 60:
+            continue
+        o, h, l, c = (df[k].values.astype(float) for k in ("o", "h", "l", "c"))
+        n = len(df)
+        idx = np.where(fl[sid].values[:n - 21])[0]
+        for i in idx:
+            e = i + 1
+            if not o[e] > 0:
+                continue
+            r = {"sym": sym, "date": df.index[i], "r1": (c[e] / o[e] - 1) * 100 - cost_intraday}
+            for hz in (5, 10, 20):
+                r[f"r{hz}"] = (c[e + hz - 1] / o[e] - 1) * 100 - cost_swing
+            for nm, (s, t, cap, tr) in {"x1": (5, 10, 20, False), "x2": (5, 15, 20, False), "x3": (7, 0, 30, True)}.items():
+                z = _sim_exit(o, h, l, c, e, s, t, cap, tr)
+                r[nm], r[nm + "d"] = (z[0] - cost_swing, z[1]) if z else (np.nan, np.nan)
+            z = _sim_exit(o, h, l, c, e, 1.5, 3.0, 1, False)
+            r["i1"] = (z[0] - cost_intraday) if z else np.nan
+            z = _sim_exit(o, h, l, c, e, 1.5, 4.5, 1, False)
+            r["i2"] = (z[0] - cost_intraday) if z else np.nan
+            rows.append(r)
+    if not rows:
+        return None
+    x = pd.DataFrame(rows)
+    # the same measure for the average stock on the same days (all stocks, no scan)
+    allr = {1: [], 5: [], 10: [], 20: []}
+    dates = set(x.date)
+    for sym, df in frames.items():
+        o, c = df.o.values.astype(float), df.c.values.astype(float)
+        n = len(df)
+        if n < 60:
+            continue
+        di = df.index[:n - 21]
+        m = np.array([d in dates for d in di])
+        for hz in allr:
+            ret = (c[hz: n - 21 + hz] / o[1: n - 20] - 1) * 100 - (cost_intraday if hz == 1 else cost_swing)
+            allr[hz].append(pd.Series(ret[m], index=di[m]))
+    avg = {}
+    for hz, lst in allr.items():
+        s = pd.concat(lst) if lst else pd.Series(dtype=float)
+        avg[hz] = s.groupby(level=0).mean() if len(s) else pd.Series(dtype=float)
+    out = {"signals": int(len(x)), "stocks": int(x.sym.nunique()), "days": int(x.date.nunique()), "from": str(x.date.min().date()), "to": str(x.date.max().date())}
+    for hz, col in ((1, "r1"), (5, "r5"), (10, "r10"), (20, "r20")):
+        b = x.date.map(avg[hz]).astype(float) if len(avg[hz]) else pd.Series(0.0, index=x.index)
+        out[f"h{hz}"] = {"avg": round(float(x[col].mean()), 2), "win": round(float((x[col] > 0).mean() * 100), 0), "vs_all": round(float((x[col] - b).mean()), 2)}
+    out["exits"] = [{"rule": nm, "avg": round(float(x[c].mean()), 2), "win": round(float((x[c] > 0).mean() * 100), 0), "days": round(float(x[c + "d"].mean()), 1) if c + "d" in x else (10 if c == "r10" else 1)}
+                    for nm, c in (("Sell after 10 days", "r10"), ("Stop 5%, target 10%", "x1"), ("Stop 5%, target 15%", "x2"), ("Trailing stop 7%", "x3"),
+                                  ("Next day: stop 1.5%, target 3%", "i1"), ("Next day: stop 1.5%, target 4.5%", "i2"))]
+    xs = x.sort_values("date")
+    half = len(xs) // 2
+    out["halves"] = [round(float(xs.r10.iloc[:half].mean()), 2), round(float(xs.r10.iloc[half:].mean()), 2)] if half > 5 else None
+    return out
+
+
+def scan_verdict(t):
+    if not t or t["signals"] < 100:
+        return "Too few signals to judge."
+    e, hv = t["h10"]["vs_all"], t.get("halves")
+    steady = hv and hv[0] > 0 and hv[1] > 0
+    if e >= 0.5 and steady:
+        return "Did better than an average stock after 10 days, in both halves of the test. Worth watching."
+    if e > 0.2:
+        return "Slightly better than an average stock, but not steady enough to trust yet."
+    if e >= -0.2:
+        return "About the same as an average stock. No clear edge."
+    return "Did worse than an average stock."
+
+
+def scans_today(frames_last, flags_last, P, asof):
+    """Stocks that pass each scan on the latest day."""
+    out = {}
+    for sid in ("A", "B", "C", "D"):
+        lst = []
+        for sym, fl in flags_last.items():
+            if sid in fl.index and bool(fl[sid]):
+                a = P.get(sym)
+                if a is None:
+                    continue
+                c = a["c"]
+                lst.append({"symbol": sym, "sector": SECTORS_ALL.get(sym), "close": round(float(c[-1]), 2), "today_ret": round(float((c[-1] / c[-2] - 1) * 100), 2) if len(c) > 1 else None,
+                            "tv": round(float(np.median(a["tv"][-60:])), 1)})
+        lst.sort(key=lambda z: -z["tv"])
+        out[sid] = lst[:30]
+    return out
+
+
+def _frames_from_P(P, min_cr=25):
+    """Daily frames for every stock that is liquid enough, from our own NSE data."""
+    fr = {}
+    for sym, a in P.items():
+        if len(a["c"]) < 270 or any(w in sym for w in CFG["exclude_words"]):
+            continue
+        if np.median(a["tv"][-60:]) < min_cr:
+            continue
+        fr[sym] = pd.DataFrame({"o": a["o"], "h": a["h"], "l": a["l"], "c": a["c"], "v": a["v"]}, index=pd.to_datetime(a["date"]))
+    return fr
+
+
+def run_scan_tests(P, long_frames=None, quick=False):
+    """Backtest A, C, D (and B when long history exists). Returns the dict saved to results/scan_tests.json."""
+    nifty = len(SECTORS) >= 300
+    frames = long_frames if long_frames else _frames_from_P(P)
+    res, flags, today = {}, {}, {}
+    for sym, df in frames.items():
+        fl = _scan_flags(df, long=bool(long_frames))
+        if long_frames:  # about Rs 10 crore a day and price Rs 50+, so thin or penny stocks do not count
+            liq = ((df.c * df.v).rolling(20).mean() >= 1e8) & (df.c >= 50)
+            for col in fl.columns:
+                fl[col] = fl[col] & liq
+        elif nifty and sym not in SECTORS:
+            fl["A"] = False
+        flags[sym] = fl
+    if long_frames:
+        lst = []
+        for sym, fl in flags.items():
+            if bool(fl["B"].iloc[-1]):
+                df = frames[sym]
+                lst.append({"symbol": sym, "sector": SECTORS_ALL.get(sym), "close": round(float(df.c.iloc[-1]), 2), "today_ret": round(float((df.c.iloc[-1] / df.c.iloc[-2] - 1) * 100), 2),
+                            "tv": round(float((df.c * df.v).tail(60).median() / 1e7), 1)})
+        lst.sort(key=lambda z: -z["tv"])
+        today["B"] = lst[:30]
+    for sc in SCANS:
+        if sc["id"] == "B" and not long_frames:
+            res["B"] = {"test": None, "note": "Needs 10 to 16 years of data. Run the Scanner tests workflow once to download it."}
+            continue
+        t = scan_backtest(frames, flags, sc["id"])
+        res[sc["id"]] = {"test": t, "verdict": scan_verdict(t)}
+    meta = {"source": "Nifty 500 stocks, long history from Yahoo" if long_frames else "our own NSE data (about 2 years)", "made": str(date.today())}
+    print("Scan tests:", {k: (v["test"] or {}).get("signals") for k, v in res.items()})
+    return {"meta": meta, "scans": res, "today": today}
+
+
+LONGHIST = BASE / "data" / "longhist.pkl.gz"
+
+
+def download_longhist(years=12):
+    """One-time download of long daily history for the Nifty 500 (needed for the 200-week and 200-month averages of scan B)."""
+    import gzip, pickle
+    import yfinance as yf
+    syms = sorted(SECTORS)
+    if not syms:
+        raise SystemExit("The Nifty 500 list is not available.")
+    frames = {}
+    for i in range(0, len(syms), 40):
+        b = syms[i:i + 40]
+        try:
+            df = yf.download([s + ".NS" for s in b], period=f"{years}y", interval="1d", auto_adjust=True, progress=False, group_by="ticker", threads=True)
+        except Exception as e:
+            print("  batch failed:", str(e)[:80])
+            continue
+        for s in b:
+            try:
+                sub = df[s + ".NS"][["Open", "High", "Low", "Close", "Volume"]].dropna()
+            except Exception:
+                continue
+            if len(sub) >= 300:
+                sub.columns = ["o", "h", "l", "c", "v"]
+                frames[s] = sub
+        print(f"  {min(i + 40, len(syms))}/{len(syms)} asked, {len(frames)} usable")
+    LONGHIST.parent.mkdir(exist_ok=True)
+    with gzip.open(LONGHIST, "wb") as fh:
+        pickle.dump(frames, fh)
+    return frames
+
+
+def load_longhist():
+    import gzip, pickle
+    if not LONGHIST.exists():
+        return None
+    with gzip.open(LONGHIST, "rb") as fh:
+        return pickle.load(fh)
+
+
+def scans_update(P, asof, latest):
+    """Tonight: which stocks pass each scan. Tests are redone every 14 days (or when the file is missing)."""
+    frames = _frames_from_P(P)
+    nifty = len(SECTORS) >= 300
+    last = {}
+    for sym, df in frames.items():
+        fl = _scan_flags(df).iloc[-1].copy()
+        if nifty and sym not in SECTORS:
+            fl["A"] = False
+        last[sym] = fl
+    latest["scans_today"] = scans_today(frames, last, P, asof)
+    f = OUT / "scan_tests.json"
+    if not f.exists() or time.time() - f.stat().st_mtime > 14 * 86400:
+        f.write_text(json.dumps(run_scan_tests(P)))
+
+
+def build_universe(pn, asof, P, floor=25):
+    """Every genuinely traded stock (Rs 25 crore+), ranked, in a compact form for the Manual selection screen."""
+    d0 = pd.Timestamp(asof)
+    day = pn[(pn.date == d0) & (pn.med_tv >= floor) & pn.ret.notna() & ~pn.atlim].dropna(subset=["avg_range_pct", "vol_ratio", "range_ratio"]).copy()
+    if day.empty:
+        return {"sectors": [], "rows": []}
+    r = lambda c: day[c].rank(pct=True)
+    day["score"] = (2 * r("avg_range_pct") + r("vol_ratio") + r("range_ratio")) / 4 * 100
+    secs = sorted(str(s) for s in day.sector.dropna().unique())
+    si = {s: i for i, s in enumerate(secs)}
+    rows = []
+    for x in day.sort_values("score", ascending=False).itertuples():
+        a = P.get(x.symbol)
+        if a is None or len(a["c"]) < 5:
+            continue
+        rows.append({"s": x.symbol, "k": si.get(x.sector, -1), "t": round(float(x.med_tv), 1), "q": round(float(x.score), 1), "r": round(float(x.ret), 2),
+                     "u": round(float(x.avg_range_pct), 2), "v": round(float(x.vol_ratio), 2), "c": round(float(x.close), 2),
+                     "sp": [round(float(v), 2) for v in a["c"][-30:]], "lo": round(float(np.min(a["l"][-250:])), 2), "hi": round(float(np.max(a["h"][-250:])), 2)})
+    return {"sectors": secs, "rows": rows}
+
+
+def build_moves(pn, asof, days=10, floor=25):
+    """What each stock did on the day AFTER each of the last days list days: [open gap, high, low, close], all in % of the list day's close."""
+    ds = sorted(d for d in pn.date.unique() if pd.Timestamp(d) < pd.Timestamp(asof))[-days:]
+    out = {}
+    for d in ds:
+        x = pn[(pn.date == d) & (pn.med_tv >= floor) & pn.n_ret.notna() & pn.n_gap.notna() & pn.n_hi.notna() & pn.n_lo.notna()]
+        out[str(pd.Timestamp(d).date())] = {r.symbol: [round(float(r.n_gap), 2), round(float(r.n_hi), 2), round(float(r.n_lo), 2), round(float(r.n_ret), 2)] for r in x.itertuples()}
+    return out
+
+
+def _next_trading_day(d):
+    d = d + timedelta(days=1)
+    while d.weekday() >= 5 or d.isoformat() in HOLIDAYS:
+        d += timedelta(days=1)
+    return d
+
+
+def send_notifications(latest, force=False):
+    """Push messages through OneSignal: one now (tomorrow's list is ready) and one scheduled for 8:45 AM before the next market open."""
+    import uuid
+    app, key = os.environ.get("ONESIGNAL_APP_ID", "").strip(), os.environ.get("ONESIGNAL_API_KEY", "").strip()
+    if not (app and key):
+        print("Notifications skipped: ONESIGNAL_APP_ID and ONESIGNAL_API_KEY are not set.")
+        return
+    mark = OUT / ".notified"
+    asof = latest["asof"]
+    if not force and mark.exists() and mark.read_text().strip() == asof:
+        print("Notifications already sent for", asof)
+        return
+    picks = ((latest.get("view") or {}).get("lists", {}).get("wide", {}).get("picks")) or latest.get("sector_picks") or []
+    names = ", ".join(p["symbol"] for p in picks[:5])
+    if not names:
+        print("Notifications skipped: no list.")
+        return
+    url = os.environ.get("SITE_URL", "https://apps-pocket.github.io/movers/")
+    nxt = _next_trading_day(date.fromisoformat(asof))
+    msgs = [("Tomorrow's list is ready", f"Stocks that can move on {nxt.strftime('%a %d %b')}: {names}", None),
+            ("Today's stocks", f"From last night's scan: {names}", f"{nxt.isoformat()} 08:45:00 GMT+0530")]
+    for head, body, when in msgs:
+        payload = {"app_id": app, "target_channel": "push", "included_segments": ["Subscribed Users"], "headings": {"en": head}, "contents": {"en": body}, "url": url,
+                   "idempotency_key": str(uuid.uuid5(uuid.NAMESPACE_URL, f"movers-{asof}-{head}"))}
+        if when:
+            payload["send_after"] = when
+        try:
+            r = requests.post("https://api.onesignal.com/notifications?c=push", json=payload, headers={"Authorization": f"Key {key}", "Content-Type": "application/json"}, timeout=30)
+            print(f"Notification '{head}': HTTP {r.status_code} {r.text[:120]}")
+        except Exception as e:
+            print("Notification failed:", str(e)[:100])
+    mark.write_text(asof)
+
+
 def ensure_rules(P, dates):
     """When the scoring rules change, rebuild the last 60 saved lists once so History matches the new rules."""
     f = OUT / "rules.txt"
@@ -2710,6 +3091,17 @@ def nightly(P, dates):
             wide_history(P, pn, dates)
     except Exception as e:
         print("More movement history skipped:", str(e)[:120])
+    try:
+        if pn is not None:
+            latest["universe"] = build_universe(pn, asof, P)
+            latest["moves"] = build_moves(pn, asof)
+            print(f"Manual selection: {len(latest['universe']['rows'])} stocks, next-day moves for {len(latest['moves'])} days.")
+    except Exception as e:
+        print("Manual selection data skipped:", str(e)[:100])
+    try:
+        scans_update(P, asof, latest)
+    except Exception as e:
+        print("Scanner tests skipped:", str(e)[:120])
     try:
         latest["indices"] = fetch_indices(asof)
     except Exception as e:
@@ -3025,6 +3417,10 @@ if __name__ == "__main__":
                     help="which closing price to use: last traded price (default) or NSE official close")
     ap.add_argument("--backfill", type=int, default=0, help="save movers lists for the last N past days (fills History)")
     ap.add_argument("--access", action="store_true", help="rebuild the dashboard from saved results (used when access.txt changes)")
+    ap.add_argument("--notify", action="store_true", help="send the push notifications for the latest scan (after the site is updated)")
+    ap.add_argument("--longhist", action="store_true", help="download long Nifty 500 history (one time, for scan B)")
+    ap.add_argument("--scantests", action="store_true", help="run the scanner backtests")
+    ap.add_argument("--long", action="store_true", help="use the long history for --scantests")
     ap.add_argument("--screens", action="store_true", help="NR7, 52-week high and 52-65% pullback screens with their study")
     ap.add_argument("--sectors", action="store_true", help="sector picks: today's list and the study of sector-confirmed movers")
     ap.add_argument("--bigmoves", action="store_true", help="research: stocks that move 8% to 20% in one day, how often and what comes before")
@@ -3039,12 +3435,26 @@ if __name__ == "__main__":
                     help="trading days of NSE data to keep, e.g. 750 for a longer backtest")
     ap.add_argument("--source", choices=["auto", "nse", "yahoo"], default="auto")
     a = ap.parse_args()
+    if a.notify:
+        latest = json.loads((OUT / "latest.json").read_text())
+        send_notifications(latest)
+        sys.exit()
+    if a.longhist:
+        load_sectors(fetch=not a.offline)
+        fr = download_longhist()
+        print(f"Saved long history for {len(fr)} stocks to {LONGHIST}")
+        sys.exit()
     if a.access:
         latest = json.loads((OUT / "latest.json").read_text())
         bj = json.loads((OUT / "breadth.json").read_text())
         B = pd.DataFrame(bj)
         B.index = pd.to_datetime(B.pop("date"))
-        latest.setdefault("view", build_view(latest))
+        nv = build_view(latest)
+        v = latest.get("view") or nv
+        v["scans"] = nv["scans"]
+        if "push" in nv:
+            v["push"] = nv["push"]
+        latest["view"] = v
         build_dashboard(latest, B)
         sys.exit()
     CLOSE_FIELD = a.close
@@ -3065,7 +3475,15 @@ if __name__ == "__main__":
     P = prep(data)
     dates = sorted(data["date"].dt.date.unique())
     load_sectors(fetch=not a.offline)
-    if a.screens:
+    if a.scantests:
+        lf = load_longhist() if a.long else None
+        if a.long and not lf:
+            raise SystemExit("No long history found. Run --longhist first.")
+        res = run_scan_tests(P, lf)
+        OUT.mkdir(exist_ok=True)
+        (OUT / "scan_tests.json").write_text(json.dumps(res))
+        print("Saved results/scan_tests.json")
+    elif a.screens:
         _sp = _scr_panel(P)
         _r = screen_pick(_sp, dates[-1])
         for k_, v_ in _r["screens"].items():
