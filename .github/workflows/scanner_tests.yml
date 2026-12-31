@@ -1,0 +1,51 @@
+name: Scanner tests
+on:
+  workflow_dispatch:      # run it once, then again whenever you add or change a scan
+concurrency:
+  group: nightly-scan
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - uses: actions/cache@v4
+        with:
+          path: data/bhav
+          key: bhav-${{ github.run_id }}
+          restore-keys: bhav-
+      - uses: actions/cache@v4
+        with:
+          path: data/longhist.pkl.gz
+          key: longhist-${{ github.run_id }}
+          restore-keys: longhist-
+      - name: Download long Nifty 500 history (only if missing or older than 30 days)
+        run: |
+          if [ ! -f data/longhist.pkl.gz ] || [ -n "$(find data/longhist.pkl.gz -mtime +30)" ]; then python scanner.py --longhist; fi
+      - name: Test the scans on the long history
+        run: python scanner.py --scantests --long --history 300
+      - name: Rebuild the dashboard with the new results
+        env:
+          DASH_PASSWORD: ${{ secrets.DASH_PASSWORD }}
+          ONESIGNAL_APP_ID: ${{ secrets.ONESIGNAL_APP_ID }}
+        run: python scanner.py --access
+      - name: Prepare website files
+        run: |
+          mkdir -p docs
+          cp results/dashboard.html docs/index.html
+          cp results/data.json docs/data.json
+      - name: Save
+        run: |
+          git config user.name "scanner-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add results docs
+          git commit -m "Scanner tests" || echo "nothing new to save"
+          git pull --rebase origin main
+          git push

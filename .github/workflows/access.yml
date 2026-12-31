@@ -22,6 +22,7 @@ jobs:
       - name: Rebuild the dashboard with the current access list
         env:
           DASH_PASSWORD: ${{ secrets.DASH_PASSWORD }}
+          ONESIGNAL_APP_ID: ${{ secrets.ONESIGNAL_APP_ID }}
         run: python scanner.py --access
       - name: Prepare website files
         run: |
