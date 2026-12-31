@@ -412,7 +412,254 @@
    "score": 71.93
   }
  ],
- "outcomes": null,
+ "outcomes": {
+  "next_date": "2026-12-31",
+  "ref": "pc",
+  "rows": {
+   "PATANJALI": {
+    "gap": 0.68,
+    "oc": 10.43,
+    "cc": 11.18,
+    "range_pct": 14.52,
+    "up": 12.93,
+    "down": -1.69
+   },
+   "CUPID": {
+    "gap": -0.02,
+    "oc": -32.14,
+    "cc": -32.15,
+    "range_pct": 32.16,
+    "up": 0.0,
+    "down": -32.15
+   },
+   "DIXON": {
+    "gap": 0.87,
+    "oc": 1.74,
+    "cc": 2.62,
+    "range_pct": 3.92,
+    "up": 3.18,
+    "down": -0.78
+   },
+   "KAYNES": {
+    "gap": 0.39,
+    "oc": -1.12,
+    "cc": -0.73,
+    "range_pct": 4.27,
+    "up": 3.13,
+    "down": -1.16
+   },
+   "LAURUSLABS": {
+    "gap": 2.0,
+    "oc": 0.11,
+    "cc": 2.12,
+    "range_pct": 3.31,
+    "up": 2.31,
+    "down": -1.07
+   },
+   "SYRMA": {
+    "gap": -3.45,
+    "oc": 0.09,
+    "cc": -3.36,
+    "range_pct": 3.27,
+    "up": -2.5,
+    "down": -5.66
+   },
+   "GVT&D": {
+    "gap": 2.47,
+    "oc": -0.38,
+    "cc": 2.08,
+    "range_pct": 2.88,
+    "up": 3.38,
+    "down": 0.43
+   },
+   "SAILIFE": {
+    "gap": 0.59,
+    "oc": -2.64,
+    "cc": -2.07,
+    "range_pct": 4.41,
+    "up": 0.67,
+    "down": -3.77
+   },
+   "LODHA": {
+    "gap": -0.43,
+    "oc": 5.36,
+    "cc": 4.91,
+    "range_pct": 6.96,
+    "up": 4.91,
+    "down": -2.02
+   },
+   "MANAPPURAM": {
+    "gap": 0.02,
+    "oc": 1.21,
+    "cc": 1.23,
+    "range_pct": 3.21,
+    "up": 2.47,
+    "down": -0.74
+   },
+   "AMBUJACEM": {
+    "gap": 0.11,
+    "oc": -0.33,
+    "cc": -0.22,
+    "range_pct": 1.85,
+    "up": 0.41,
+    "down": -1.45
+   },
+   "LTF": {
+    "gap": 0.31,
+    "oc": 2.25,
+    "cc": 2.57,
+    "range_pct": 2.89,
+    "up": 2.57,
+    "down": -0.33
+   },
+   "IIFL": {
+    "gap": 1.55,
+    "oc": 3.32,
+    "cc": 4.92,
+    "range_pct": 4.72,
+    "up": 5.62,
+    "down": 0.83
+   },
+   "NATIONALUM": {
+    "gap": 2.82,
+    "oc": 1.61,
+    "cc": 4.48,
+    "range_pct": 4.5,
+    "up": 7.18,
+    "down": 2.56
+   },
+   "ACUTAAS": {
+    "gap": 0.55,
+    "oc": 0.76,
+    "cc": 1.31,
+    "range_pct": 2.73,
+    "up": 1.69,
+    "down": -1.05
+   },
+   "CHENNPETRO": {
+    "gap": -0.17,
+    "oc": -0.87,
+    "cc": -1.04,
+    "range_pct": 2.41,
+    "up": 0.41,
+    "down": -2.0
+   },
+   "PHOENIXLTD": {
+    "gap": 0.28,
+    "oc": 0.23,
+    "cc": 0.51,
+    "range_pct": 3.23,
+    "up": 1.66,
+    "down": -1.59
+   },
+   "AEGISLOG": {
+    "gap": -0.15,
+    "oc": 2.71,
+    "cc": 2.56,
+    "range_pct": 5.37,
+    "up": 3.05,
+    "down": -2.31
+   },
+   "ADANIENSOL": {
+    "gap": 0.5,
+    "oc": 1.76,
+    "cc": 2.27,
+    "range_pct": 3.31,
+    "up": 3.16,
+    "down": -0.17
+   },
+   "BOSCHLTD": {
+    "gap": 0.0,
+    "oc": 1.78,
+    "cc": 1.78,
+    "range_pct": 3.03,
+    "up": 1.78,
+    "down": -1.25
+   }
+  },
+  "wide_rows": {
+   "PATANJALI": {
+    "gap": 0.68,
+    "oc": 10.43,
+    "cc": 11.18,
+    "range_pct": 14.52,
+    "up": 12.93,
+    "down": -1.69
+   },
+   "CUPID": {
+    "gap": -0.02,
+    "oc": -32.14,
+    "cc": -32.15,
+    "range_pct": 32.16,
+    "up": 0.0,
+    "down": -32.15
+   },
+   "SBC": {
+    "gap": 3.51,
+    "oc": -22.7,
+    "cc": -19.99,
+    "range_pct": 23.73,
+    "up": 4.57,
+    "down": -19.99
+   },
+   "KAYNES": {
+    "gap": 0.39,
+    "oc": -1.12,
+    "cc": -0.73,
+    "range_pct": 4.27,
+    "up": 3.13,
+    "down": -1.16
+   },
+   "V2RETAIL": {
+    "gap": -0.67,
+    "oc": 4.86,
+    "cc": 4.16,
+    "range_pct": 6.31,
+    "up": 4.3,
+    "down": -1.96
+   },
+   "DIXON": {
+    "gap": 0.87,
+    "oc": 1.74,
+    "cc": 2.62,
+    "range_pct": 3.92,
+    "up": 3.18,
+    "down": -0.78
+   },
+   "LLOYDSME": {
+    "gap": 0.62,
+    "oc": 2.45,
+    "cc": 3.09,
+    "range_pct": 3.45,
+    "up": 3.09,
+    "down": -0.38
+   },
+   "FINCABLES": {
+    "gap": 2.64,
+    "oc": 0.72,
+    "cc": 3.38,
+    "range_pct": 3.56,
+    "up": 6.05,
+    "down": 2.39
+   },
+   "CPPLUS": {
+    "gap": -0.84,
+    "oc": -1.82,
+    "cc": -2.64,
+    "range_pct": 5.12,
+    "up": -0.5,
+    "down": -5.58
+   },
+   "TFCILTD": {
+    "gap": 0.9,
+    "oc": -20.71,
+    "cc": -20.0,
+    "range_pct": 21.51,
+    "up": 1.71,
+    "down": -20.0
+   }
+  }
+ },
  "wide": [
   {
    "symbol": "PATANJALI",

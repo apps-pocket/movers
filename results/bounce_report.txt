@@ -1,116 +1,116 @@
-BOUNCE TEST with real 1-minute prices: liquid Nifty 500 stocks (median Rs 100+ crore a day) that opened 2% or more BELOW the previous close. 97 stock-days on 33 trading days. Costs 0.1% per round trip.
+BOUNCE TEST with real 1-minute prices: liquid Nifty 500 stocks (median Rs 100+ crore a day) that opened 2% or more BELOW the previous close. 103 stock-days on 34 trading days. Costs 0.1% per round trip.
 Long = buy at the entry time and sell at 15:15. This is for learning; the sample grows week by week (Yahoo keeps about 4 weeks of 1-minute data).
 
 14) Does the bounce survive a realistic entry time?
            entry time  trades  avg % (net)  median % (net)  win %
-09:15 (official open)      97         0.09            0.39  55.67
-                09:20      97         0.22            0.15  54.64
-                09:30      97         0.31            0.26  54.64
-                09:45      97         0.25            0.04  50.52
-                10:15      97         0.26            0.15  54.64
+09:15 (official open)     103         0.11            0.39  56.31
+                09:20     103         0.30            0.33  57.28
+                09:30     103         0.36            0.40  57.28
+                09:45     103         0.29            0.12  52.43
+                10:15     103         0.28            0.19  55.34
 
 15) With a stop-loss below the entry
 entry  stop %  trades  avg % (net)  win %  stopped out %
-09:20     1.0      97         0.08  39.18          53.61
-09:20     1.5      97         0.28  48.45          39.18
-09:20     2.0      97         0.29  52.58          26.80
-09:30     1.0      97         0.16  39.18          46.39
-09:30     1.5      97         0.21  46.39          32.99
-09:30     2.0      97         0.28  49.48          26.80
+09:20     1.0     103         0.17  42.72          50.49
+09:20     1.5     103         0.36  51.46          36.89
+09:20     2.0     103         0.37  55.34          25.24
+09:30     1.0     103         0.21  41.75          44.66
+09:30     1.5     103         0.27  49.51          31.07
+09:30     2.0     103         0.33  52.43          25.24
 
 16) Long at 09:20, by how the whole market opened (median gap of liquid stocks that day)
                     trades  avg % (net)  win %
 mgap                                          
 market opened down    38.0         0.91  73.68
-normal                53.0        -0.23  41.51
+normal                59.0        -0.04  47.46
 market opened up       6.0        -0.21  50.00
 
 17) Long at 09:20, by how the stock moved the day before
                          trades  avg % (net)  win %
 prev_ret                                           
 fell 4%+ the day before     6.0        -0.74  33.33
-fell 0-4%                  47.0         0.49  61.70
-rose                       44.0         0.06  50.00
+fell 0-4%                  48.0         0.55  62.50
+rose                       49.0         0.19  55.10
 
-Stability, long at 09:20 (net): first half of the days +0.13% (62 trades), second half +0.38% (35 trades)
+Stability, long at 09:20 (net): first half of the days +0.13% (63 trades), second half +0.58% (40 trades)
 
 18) How much of the bounce do you keep? Long entered at 09:30, sold at different times
                                                   all gap-down cases  market opened down
-cases                                                          73.00               16.00
-best point reached (avg %)                                      1.83                1.83
-worst point reached (avg %)                                    -1.68               -0.56
-result if sold at 11:00 (avg % net)                            -0.03                0.50
-result if sold at 12:00 (avg % net)                            -0.05                0.92
-result if sold at 13:00 (avg % net)                            -0.18                0.90
-result if sold at 14:00 (avg % net)                            -0.14                0.64
-result if sold at 15:15 (avg % net)                             0.02                0.75
-day's high came before 11:00 (%)                               50.68               31.25
-median minutes after the open when the high came               98.00              187.00
+cases                                                          79.00               16.00
+best point reached (avg %)                                      1.82                1.83
+worst point reached (avg %)                                    -1.59               -0.56
+result if sold at 11:00 (avg % net)                            -0.01                0.50
+result if sold at 12:00 (avg % net)                            -0.04                0.92
+result if sold at 13:00 (avg % net)                            -0.13                0.90
+result if sold at 14:00 (avg % net)                            -0.09                0.64
+result if sold at 15:15 (avg % net)                             0.11                0.75
+day's high came before 11:00 (%)                               48.10               31.25
+median minutes after the open when the high came              115.00              187.00
 
 18) How much of the bounce do you keep? Long entered at 09:20, sold at different times
                                                   all gap-down cases  market opened down
-cases                                                          73.00               16.00
-best point reached (avg %)                                      1.91                1.87
-worst point reached (avg %)                                    -1.92               -0.71
-result if sold at 11:00 (avg % net)                            -0.06                0.52
-result if sold at 12:00 (avg % net)                            -0.07                0.93
-result if sold at 13:00 (avg % net)                            -0.20                0.92
-result if sold at 14:00 (avg % net)                            -0.17                0.65
-result if sold at 15:15 (avg % net)                            -0.01                0.76
-day's high came before 11:00 (%)                               52.05               31.25
-median minutes after the open when the high came               95.00              187.00
+cases                                                          79.00               16.00
+best point reached (avg %)                                      1.93                1.87
+worst point reached (avg %)                                    -1.80               -0.71
+result if sold at 11:00 (avg % net)                            -0.00                0.52
+result if sold at 12:00 (avg % net)                            -0.03                0.93
+result if sold at 13:00 (avg % net)                            -0.12                0.92
+result if sold at 14:00 (avg % net)                            -0.09                0.65
+result if sold at 15:15 (avg % net)                             0.12                0.76
+day's high came before 11:00 (%)                               49.37               31.25
+median minutes after the open when the high came              114.00              187.00
 
-19) Stops, targets and trailing, long entered at 09:30. R = distance from entry to the stop. Typical R for 'below the morning low' is 0.99% of the price (fixed stops: 1% and 1.5%).
+19) Stops, targets and trailing, long entered at 09:30. R = distance from entry to the stop. Typical R for 'below the morning low' is 1.08% of the price (fixed stops: 1% and 1.5%).
                  stop                                    rule  cases  avg % net  win %  market-down cases  avg % net (mkt down)  win % (mkt down)
-below the morning low                               target 1R     73      -0.09  49.32                 16                  0.23             62.50
-below the morning low                               target 2R     73       0.12  41.10                 16                  0.55             62.50
-below the morning low                               target 3R     73       0.12  36.99                 16                  0.54             62.50
-below the morning low                               target 4R     73       0.12  34.25                 16                  0.56             62.50
-below the morning low stop to break-even after +1R, target 3R     73       0.10  31.51                 16                  0.48             56.25
-below the morning low                trail 1R behind the high     73       0.01  39.73                 16                  0.70             56.25
-below the morning low              trail 0.5R behind the high     73       0.01  39.73                 16                  0.30             56.25
-below the morning low                no target, sell at 15:15     73       0.11  32.88                 16                  0.61             62.50
-             fixed 1%                               target 1R     73       0.01  53.42                 16                  0.43             75.00
-             fixed 1%                               target 2R     73      -0.01  38.36                 16                  0.68             68.75
-             fixed 1%                               target 3R     73       0.05  36.99                 16                  0.87             68.75
-             fixed 1%                               target 4R     73       0.03  36.99                 16                  0.73             68.75
-             fixed 1% stop to break-even after +1R, target 3R     73       0.10  31.51                 16                  0.89             68.75
-             fixed 1%                trail 1R behind the high     73       0.17  42.47                 16                  0.72             62.50
-             fixed 1%              trail 0.5R behind the high     73      -0.02  38.36                 16                  0.28             56.25
-             fixed 1%                no target, sell at 15:15     73       0.01  36.99                 16                  0.68             68.75
-           fixed 1.5%                               target 1R     73      -0.07  46.58                 16                  0.58             68.75
-           fixed 1.5%                               target 2R     73       0.06  42.47                 16                  0.86             68.75
-           fixed 1.5%                               target 3R     73       0.03  42.47                 16                  0.67             68.75
-           fixed 1.5%                               target 4R     73       0.08  42.47                 16                  0.67             68.75
-           fixed 1.5% stop to break-even after +1R, target 3R     73       0.02  39.73                 16                  0.67             68.75
-           fixed 1.5%                trail 1R behind the high     73      -0.01  38.36                 16                  0.70             68.75
-           fixed 1.5%              trail 0.5R behind the high     73       0.01  39.73                 16                  0.64             62.50
-           fixed 1.5%                no target, sell at 15:15     73       0.01  42.47                 16                  0.67             68.75
+below the morning low                               target 1R     79      -0.02  53.16                 16                  0.23             62.50
+below the morning low                               target 2R     79       0.19  45.57                 16                  0.55             62.50
+below the morning low                               target 3R     79       0.20  41.77                 16                  0.54             62.50
+below the morning low                               target 4R     79       0.21  39.24                 16                  0.56             62.50
+below the morning low stop to break-even after +1R, target 3R     79       0.14  34.18                 16                  0.48             56.25
+below the morning low                trail 1R behind the high     79       0.02  41.77                 16                  0.70             56.25
+below the morning low              trail 0.5R behind the high     79       0.03  40.51                 16                  0.30             56.25
+below the morning low                no target, sell at 15:15     79       0.19  37.97                 16                  0.61             62.50
+             fixed 1%                               target 1R     79       0.08  56.96                 16                  0.43             75.00
+             fixed 1%                               target 2R     79       0.05  41.77                 16                  0.68             68.75
+             fixed 1%                               target 3R     79       0.12  40.51                 16                  0.87             68.75
+             fixed 1%                               target 4R     79       0.11  40.51                 16                  0.73             68.75
+             fixed 1% stop to break-even after +1R, target 3R     79       0.15  34.18                 16                  0.89             68.75
+             fixed 1%                trail 1R behind the high     79       0.20  45.57                 16                  0.72             62.50
+             fixed 1%              trail 0.5R behind the high     79      -0.03  37.97                 16                  0.28             56.25
+             fixed 1%                no target, sell at 15:15     79       0.09  40.51                 16                  0.68             68.75
+           fixed 1.5%                               target 1R     79       0.02  50.63                 16                  0.58             68.75
+           fixed 1.5%                               target 2R     79       0.15  46.84                 16                  0.86             68.75
+           fixed 1.5%                               target 3R     79       0.13  46.84                 16                  0.67             68.75
+           fixed 1.5%                               target 4R     79       0.16  46.84                 16                  0.67             68.75
+           fixed 1.5% stop to break-even after +1R, target 3R     79       0.11  43.04                 16                  0.67             68.75
+           fixed 1.5%                trail 1R behind the high     79       0.07  41.77                 16                  0.70             68.75
+           fixed 1.5%              trail 0.5R behind the high     79       0.02  40.51                 16                  0.64             62.50
+           fixed 1.5%                no target, sell at 15:15     79       0.11  46.84                 16                  0.67             68.75
 
-19) Stops, targets and trailing, long entered at 09:20. R = distance from entry to the stop. Typical R for 'below the morning low' is 0.84% of the price (fixed stops: 1% and 1.5%).
+19) Stops, targets and trailing, long entered at 09:20. R = distance from entry to the stop. Typical R for 'below the morning low' is 0.81% of the price (fixed stops: 1% and 1.5%).
                  stop                                    rule  cases  avg % net  win %  market-down cases  avg % net (mkt down)  win % (mkt down)
-below the morning low                               target 1R     73      -0.10  52.05                 16                  0.13             75.00
-below the morning low                               target 2R     73      -0.03  42.47                 16                  0.34             62.50
-below the morning low                               target 3R     73       0.07  39.73                 16                  0.45             62.50
-below the morning low                               target 4R     73       0.07  36.99                 16                  0.60             62.50
-below the morning low stop to break-even after +1R, target 3R     73       0.03  31.51                 16                  0.43             56.25
-below the morning low                trail 1R behind the high     73       0.01  36.99                 16                  0.23             50.00
-below the morning low              trail 0.5R behind the high     73       0.07  38.36                 16                  0.10             43.75
-below the morning low                no target, sell at 15:15     73       0.23  36.99                 16                  0.53             62.50
-             fixed 1%                               target 1R     73       0.04  57.53                 16                  0.35             75.00
-             fixed 1%                               target 2R     73      -0.06  39.73                 16                  0.60             68.75
-             fixed 1%                               target 3R     73      -0.02  38.36                 16                  0.80             68.75
-             fixed 1%                               target 4R     73       0.02  38.36                 16                  0.87             68.75
-             fixed 1% stop to break-even after +1R, target 3R     73       0.06  32.88                 16                  0.81             68.75
-             fixed 1%                trail 1R behind the high     73       0.24  45.21                 16                  0.68             62.50
-             fixed 1%              trail 0.5R behind the high     73       0.02  35.62                 16                  0.22             43.75
-             fixed 1%                no target, sell at 15:15     73      -0.01  38.36                 16                  0.68             68.75
-           fixed 1.5%                               target 1R     73      -0.06  50.68                 16                  0.42             68.75
-           fixed 1.5%                               target 2R     73      -0.09  43.84                 16                  0.72             68.75
-           fixed 1.5%                               target 3R     73      -0.02  43.84                 16                  0.77             68.75
-           fixed 1.5%                               target 4R     73      -0.02  43.84                 16                  0.59             68.75
-           fixed 1.5% stop to break-even after +1R, target 3R     73       0.04  42.47                 16                  0.77             68.75
-           fixed 1.5%                trail 1R behind the high     73       0.16  43.84                 16                  0.65             62.50
-           fixed 1.5%              trail 0.5R behind the high     73       0.17  49.32                 16                  0.63             62.50
-           fixed 1.5%                no target, sell at 15:15     73       0.09  43.84                 16                  0.59             68.75
+below the morning low                               target 1R     79      -0.09  53.16                 16                  0.13             75.00
+below the morning low                               target 2R     79      -0.01  43.04                 16                  0.34             62.50
+below the morning low                               target 3R     79       0.09  40.51                 16                  0.45             62.50
+below the morning low                               target 4R     79       0.09  37.97                 16                  0.60             62.50
+below the morning low stop to break-even after +1R, target 3R     79       0.05  31.65                 16                  0.43             56.25
+below the morning low                trail 1R behind the high     79       0.03  39.24                 16                  0.23             50.00
+below the morning low              trail 0.5R behind the high     79       0.10  40.51                 16                  0.10             43.75
+below the morning low                no target, sell at 15:15     79       0.25  37.97                 16                  0.53             62.50
+             fixed 1%                               target 1R     79       0.11  60.76                 16                  0.35             75.00
+             fixed 1%                               target 2R     79       0.05  44.30                 16                  0.60             68.75
+             fixed 1%                               target 3R     79       0.10  43.04                 16                  0.80             68.75
+             fixed 1%                               target 4R     79       0.15  43.04                 16                  0.87             68.75
+             fixed 1% stop to break-even after +1R, target 3R     79       0.11  34.18                 16                  0.81             68.75
+             fixed 1%                trail 1R behind the high     79       0.26  48.10                 16                  0.68             62.50
+             fixed 1%              trail 0.5R behind the high     79       0.03  36.71                 16                  0.22             43.75
+             fixed 1%                no target, sell at 15:15     79       0.12  43.04                 16                  0.68             68.75
+           fixed 1.5%                               target 1R     79       0.04  54.43                 16                  0.42             68.75
+           fixed 1.5%                               target 2R     79       0.04  48.10                 16                  0.72             68.75
+           fixed 1.5%                               target 3R     79       0.11  48.10                 16                  0.77             68.75
+           fixed 1.5%                               target 4R     79       0.11  48.10                 16                  0.59             68.75
+           fixed 1.5% stop to break-even after +1R, target 3R     79       0.15  45.57                 16                  0.77             68.75
+           fixed 1.5%                trail 1R behind the high     79       0.26  46.84                 16                  0.65             62.50
+           fixed 1.5%              trail 0.5R behind the high     79       0.16  49.37                 16                  0.63             62.50
+           fixed 1.5%                no target, sell at 15:15     79       0.21  48.10                 16                  0.59             68.75
    Stocks that gap down on the same day often fall together, so the real number of independent cases is smaller than it looks.
